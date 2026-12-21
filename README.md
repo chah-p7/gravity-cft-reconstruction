@@ -21,6 +21,10 @@ $$
 
 ## 新增推导
 
+[相对自由环上的 BV 推前](notes/elliptic-loop-bv.md)把连续椭圆变形复形的环挠率化为有限维上同调上的行列式比。对紧群的所有环和非共振扭转，删零模长恒为一当且仅当等变指标为零。文中还给出分次对称空间上到单个真空的收缩，说明何种连续系数不改变有限群胚的环权重。
+
+[任意维 Einstein 线性复形](notes/einstein-york.md)在 $n\ge3$ 的紧致黎曼背景上验证上述相消，包括固定边界共形类和平均曲率的 York 问题。四维平直环面的通常引力一圈积分仍保留逆行列式。[常值环的周期 BV 泛函](notes/formal-loop-trace.md)则在给定零移位 Poisson 数据后直接构造局部闭泛函，给出显式同伦及去掉周期变量的障碍。
+
 [从填充的自同构到 Ising 真空权重](notes/filling-trace.md)用辅助圆柱的环迹和同一 Heegaard 截断下的闭体归一，分别推出每条真空射线的系数 $d_g/N_g$。前者在有限商加细下相容，后者给出多边界的精确因子化。对真实三维填充，即使允许有限可加性，全重标记不变的正平均也无法定义在所有有界函数上。
 
 [AdS₃ 的带源重建](notes/ads-sources.md)证明，中心荷 $c>1$ 的紧致模不变酉 CFT 中，只用 Virasoro 和热核的圆环代数必有无限维交换子。带源球面的 Gram 矩阵和一个环面热迹可检验源是否生成全部态。另给出 $c=1/2$ 时的方形环面谱判据及 Ising 三点系数的推导。
@@ -54,7 +58,7 @@ $$
 python -B -m unittest discover -s tests -v
 ```
 
-[四个精确算术测试](tests/test_examples.py)核对反对称化后的正性、水平六的模不变配对、前 300 个水平的 ADE 秩，以及格点理论 Casimir 四次矩的差 $2\,559\,836\,160$。另有[四项 Cartan 检验](tests/test_cartan.py)，覆盖参数逆变换、曲率与挠率、作用配对及二阶 Maurer–Cartan 障碍。[六项缝合检验](tests/test_descent.py)核对亏格二反例、高亏格反例族、Euler 因子、Fourier 模式、有限谱投影与正图的缩放。[五项 AdS 与 Ising 检验](tests/test_ads.py)独立枚举前三个亏格的真空支撑和相位群，并检验环面误差容限、零向量指数、带源制备态的热迹差。[六项填充检验](tests/test_filling_trace.py)比较环迹与普通积分，枚举环面模群的两个有限像，并检查空边界归一化。测试验证具体算例。一般命题的证明在笔记中。
+[四个精确算术测试](tests/test_examples.py)核对反对称化后的正性、水平六的模不变配对、前 300 个水平的 ADE 秩，以及格点理论 Casimir 四次矩的差 $2\,559\,836\,160$。另有[四项 Cartan 检验](tests/test_cartan.py)，覆盖参数逆变换、曲率与挠率、作用配对及二阶 Maurer–Cartan 障碍。[六项缝合检验](tests/test_descent.py)核对亏格二反例、高亏格反例族、Euler 因子、Fourier 模式、有限谱投影与正图的缩放。[五项 AdS 与 Ising 检验](tests/test_ads.py)独立枚举前三个亏格的真空支撑和相位群，并检验环面误差容限、零向量指数、带源制备态的热迹差。[六项填充检验](tests/test_filling_trace.py)比较环迹与普通积分，枚举环面模群的两个有限像，并检查空边界归一化。[八项环与 BV 检验](tests/test_loop_bv.py)核对谱截断、两个挠率例子、Fock 收缩、周期链映射、Einstein 内部与边界符号以及平直环面计数。测试验证具体算例。一般命题的证明在笔记中。
 
 ## 还要证明什么
 
