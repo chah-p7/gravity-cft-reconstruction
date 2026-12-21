@@ -4,6 +4,16 @@
 
 Can closed amplitudes recover a unitary field theory and its symmetries? How much of a gravitational bulk survives at the boundary? These notes give a reconstruction argument for a collared bosonic sewing system, a classical gravity comparison and a quantum obstruction. The general equivalence between quantum gravity and full CFT remains open.
 
+## [任意导出叠上的 BV 结构与万有迹](notes/derived-stack-bv-trace.md)
+
+如果场空间有非平凡稳定子、奇点或无限多个分支，如何定义 BV 结构和相容的量子取值？[研究报告](notes/derived-stack-bv-trace.md)区分背景参数与场方向，在任意导出叠上构造相对 BV 无穷范畴、量子化提升空间和线性 Ward 取值的 Pro 余表示。
+
+- 第 1–2 节证明相对单子性和下降，给出绝对括号无法沿任意映射拉回的反例。
+- 第 3–4 节将 BV–Hochschild 消解推广到叠，证明万有迹的复合、切除、投影公式和基变换，并解释全局 Pro 对象与逐仿射系统的差别。
+- 第 5–6 节构造高斯 BV 推前，证明离散群的自由环扇区如何合成交叉积代数的 Hochschild 链。
+
+**范围。** 无条件成立的是相容线性取值的泛性质。非退化量子化、归一化积分及实际 BFV 边界作用仍有各自的存在条件。
+
 ## 从万有迹到无穷范畴重构
 
 **[研究总纲与局部到整体判据](notes/infinity-framework.md)**
@@ -98,6 +108,8 @@ $$
 
 ## 可复现检验
 
+[六项叠上 BV 检验](tests/test_stack_bv.py)用精确算术检验截断塔的 Tor 过渡、高斯收缩、接触与归一化、独立高斯对的积分顺序、交叉积与扭转 Hochschild 链。
+
 [四项 BV 重构检验](tests/test_bv_reconstruction.py)核对经典临界环、源的二重交换子、单变量 Wick 势的矩反演和二阶群的正规化 bar 链。单变量计算只检验系数和符号。
 
 [七项点源和场论检验](tests/test_point_sources.py)用精确算术核对 Koszul 收缩、四维调和多极矩的秩、四次势的缝合障碍及修正、量子梯度作用、Wick 配对数、反射 Gram 矩阵和高阶传播子的负方向。
@@ -114,7 +126,7 @@ python -B -m unittest discover -s tests -v
 
 ## 还要证明什么
 
-无穷范畴方向的下一步见[总纲第 6 节](notes/infinity-framework.md)。体边对应还须完成以下步骤。
+任意背景的线性取值已有[Pro 表示](notes/derived-stack-bv-trace.md)。有规范场的椭圆模型与边界推前见[总纲第 6 节](notes/infinity-framework.md)。体边对应还须完成以下步骤。
 
 1. 独立构造一个体量子理论对所有带源闭边界几何的振幅，并验证几何缝合、正性、有限性和不交并乘法。
 2. 检验边界振幅能否区分体理论的同构类，检验体到边界的自同构群映射。
