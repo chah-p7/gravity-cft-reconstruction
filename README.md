@@ -21,6 +21,10 @@ $$
 
 ## 新增推导
 
+[从万有迹到二维 Yang–Mills 的配边函子](notes/yang-mills-trace.md)显式收缩紧群的连续 Hochschild 链，从共轭平均得到圆周态空间。用把手缝合和单面热核分别计算配分函数，并验证面积场论公理、Cardy 型恒等式和 Wilson 面积律。
+
+[二维四次标量场的 Ward 商](notes/scalar-trace.md)证明有限区域内连续归一化取值的唯一性，区分代数同调、自由场 Hilbert 闭商和无限体积的外部定理。
+
 [万有迹与 BV 积分的分解](notes/universal-trace.md)区分 Ward 恒等式给出的万有商与范畴迹，给出积分分解的障碍判据。纯四次势的带源态生成全部三阶 Schwinger–Dyson 形式解。扭曲 HKR 比较说明这些类何时落在负循环同调中。
 
 [一次 Q 流形上的引力](notes/q-gravity.md)给出奇切丛上度规的严格对应，在带平行模线截面的李代数胚上推导 Einstein 方程，并为幺模李代数上的有限度规模型构造精确的形式量子主方程解。另一个带负次源的例子计算了非零三重 Massey 积。
@@ -63,6 +67,8 @@ $$
 一个具体障碍来自 $E_8\oplus E_8$ 与 $D_{16}^+$。两个格点理论具有相同中心荷、相同环面特征标和相同的 TV 拓扑数据，权一流代数却不同。张量上任意固定的 $SU(2)_k$ 模型后，这一反例仍成立。[计算与原始文献](notes/bulk-boundary.md)解释了亏格五缝合如何检出差别。
 
 ## 可复现检验
+
+[三个精确算例](tests/test_trace_models.py)用有限群 $S_3$ 检验链收缩和把手权重，并按微扰阶检验单模态四次 Wick 势的 Ward 关系。可运行 `python tests/test_trace_models.py`。
 
 只需要 Python 3 标准库。在仓库根目录运行
 
