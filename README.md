@@ -21,6 +21,10 @@ $$
 
 ## 新增推导
 
+[从量子 BV 缝合到相对环迹](notes/sewing-loop-trace.md)从两片缝合推出 BFV 超迹，对相容插入构造 Hochschild 迹泛函。若一个导出完备的圆柱核可对偶、缝合幂等且经典约化可逆，则所有形式量子阶都等价于单位核。识别为自由环还需要切口范畴的几何模型。
+
+[引力中的检验和反例](notes/gravity-trace-tests.md)在平直 Lorentz 圆柱上证明经典 BFV 端点的形式等价，计算引力波传播与齐次引力的约束积分。有限二阶规范理论说明，即使圆柱精确幂等，也不能把整个填充的积分普遍替换成该填充叠的无权环积分。
+
 [相对自由环上的 BV 推前](notes/elliptic-loop-bv.md)把连续椭圆变形复形的环挠率化为有限维上同调上的行列式比。对紧群的所有环和非共振扭转，删零模长恒为一当且仅当等变指标为零。文中还给出分次对称空间上到单个真空的收缩，说明何种连续系数不改变有限群胚的环权重。
 
 [任意维 Einstein 线性复形](notes/einstein-york.md)在 $n\ge3$ 的紧致黎曼背景上验证上述相消，包括固定边界共形类和平均曲率的 York 问题。四维平直环面的通常引力一圈积分仍保留逆行列式。[常值环的周期 BV 泛函](notes/formal-loop-trace.md)则在给定零移位 Poisson 数据后直接构造局部闭泛函，给出显式同伦及去掉周期变量的障碍。
@@ -58,7 +62,7 @@ $$
 python -B -m unittest discover -s tests -v
 ```
 
-[四个精确算术测试](tests/test_examples.py)核对反对称化后的正性、水平六的模不变配对、前 300 个水平的 ADE 秩，以及格点理论 Casimir 四次矩的差 $2\,559\,836\,160$。另有[四项 Cartan 检验](tests/test_cartan.py)，覆盖参数逆变换、曲率与挠率、作用配对及二阶 Maurer–Cartan 障碍。[六项缝合检验](tests/test_descent.py)核对亏格二反例、高亏格反例族、Euler 因子、Fourier 模式、有限谱投影与正图的缩放。[五项 AdS 与 Ising 检验](tests/test_ads.py)独立枚举前三个亏格的真空支撑和相位群，并检验环面误差容限、零向量指数、带源制备态的热迹差。[六项填充检验](tests/test_filling_trace.py)比较环迹与普通积分，枚举环面模群的两个有限像，并检查空边界归一化。[八项环与 BV 检验](tests/test_loop_bv.py)核对谱截断、两个挠率例子、Fock 收缩、周期链映射、Einstein 内部与边界符号以及平直环面计数。测试验证具体算例。一般命题的证明在笔记中。
+[四个精确算术测试](tests/test_examples.py)核对反对称化后的正性、水平六的模不变配对、前 300 个水平的 ADE 秩，以及格点理论 Casimir 四次矩的差 $2\,559\,836\,160$。另有[四项 Cartan 检验](tests/test_cartan.py)，覆盖参数逆变换、曲率与挠率、作用配对及二阶 Maurer–Cartan 障碍。[六项缝合检验](tests/test_descent.py)核对亏格二反例、高亏格反例族、Euler 因子、Fourier 模式、有限谱投影与正图的缩放。[五项 AdS 与 Ising 检验](tests/test_ads.py)独立枚举前三个亏格的真空支撑和相位群，并检验环面误差容限、零向量指数、带源制备态的热迹差。[六项填充检验](tests/test_filling_trace.py)比较环迹与普通积分，枚举环面模群的两个有限像，并检查空边界归一化。[八项环与 BV 检验](tests/test_loop_bv.py)核对谱截断、两个挠率例子、Fock 收缩、周期链映射、Einstein 内部与边界符号以及平直环面计数。[九项量子缝合检验](tests/test_sewing_loop.py)覆盖链同伦、Hochschild 边界、幂等核、有限规范模型、Einstein 传播与约束积分。测试验证具体算例。一般命题的证明在笔记中。
 
 ## 还要证明什么
 
