@@ -4,6 +4,22 @@
 
 Can closed amplitudes recover a unitary field theory and its symmetries? How much of a gravitational bulk survives at the boundary? These notes give a reconstruction argument for a collared bosonic sewing system, a classical gravity comparison and a quantum obstruction. The general equivalence between quantum gravity and full CFT remains open.
 
+## 从万有迹到无穷范畴重构
+
+**[研究总纲与局部到整体判据](notes/infinity-framework.md)**
+
+从可观测量反推场论时，哪些数据可以忘掉？两个理论即使具有逐层等价的线性单纯消解，经典临界环仍可不同。保留源算符的作用后，我们在有限形式坐标模型中重构了 BV 乘法、作用量和参数化多输入映射。总纲用提升空间、映射空间和下降分别检验存在性、唯一性与高阶相容性。
+
+| 阅读路径 | 主要结果 |
+|---|---|
+| [1 · 从导出对偶到反射正性](notes/reflection-positivity.md) | 对有理二点函数给出有限正性检验，区分传播主部与标量取值 |
+| [2 · 切口振幅与最小边界态空间](notes/minimal-boundary-sewing.md) | 从制备态的配对重构最小表示，检验未被探测的扇区 |
+| [3 · 相互作用圆柱上的 BV 积分](notes/cylinder-bv.md) | 从标记边界动力学到局域接触项、链级缝合和周期热迹 |
+| [4 · 万有 BV 取值与 Hochschild 链](notes/bv-hochschild-comparison.md) | 严格 BV 的单纯消解、连续多切口比较和旋转等变性的反例 |
+| [5 · 从局域算符重构 BV 理论](notes/bv-reconstruction.md) | 不可重构反例、带源等价、二维相互作用标量场的逆问题与 Weiss 下降 |
+
+**范围。** 固定自由参考与 Wick 方案，在已知势至多四次的二维环面模型中，任意非空开集内至多六点的全部精确分离关联函数足以确定非常数耦合。此结论需要各阶对任意允许测试函数的取值。向无穷维规范场推广带源等价仍是研究目标。
+
 ## 引力、共形场论与缝合重建
 
 最直接的问题是，若已知每个闭曲面在所有允许背景下的配分函数，能否从中产生 Hilbert 空间、全部配边算子和理论的对称性？
@@ -82,6 +98,8 @@ $$
 
 ## 可复现检验
 
+[四项 BV 重构检验](tests/test_bv_reconstruction.py)核对经典临界环、源的二重交换子、单变量 Wick 势的矩反演和二阶群的正规化 bar 链。单变量计算只检验系数和符号。
+
 [七项点源和场论检验](tests/test_point_sources.py)用精确算术核对 Koszul 收缩、四维调和多极矩的秩、四次势的缝合障碍及修正、量子梯度作用、Wick 配对数、反射 Gram 矩阵和高阶传播子的负方向。
 
 [三个精确算例](tests/test_trace_models.py)用有限群 $S_3$ 检验链收缩和把手权重，并按微扰阶检验单模态四次 Wick 势的 Ward 关系。可运行 `python tests/test_trace_models.py`。
@@ -95,6 +113,8 @@ python -B -m unittest discover -s tests -v
 [四个精确算术测试](tests/test_examples.py)核对反对称化后的正性、水平六的模不变配对、前 300 个水平的 ADE 秩，以及格点理论 Casimir 四次矩的差 $2\,559\,836\,160$。另有[四项 Cartan 检验](tests/test_cartan.py)，覆盖参数逆变换、曲率与挠率、作用配对及二阶 Maurer–Cartan 障碍。[六项缝合检验](tests/test_descent.py)核对亏格二反例、高亏格反例族、Euler 因子、Fourier 模式、有限谱投影与正图的缩放。[五项 AdS 与 Ising 检验](tests/test_ads.py)独立枚举前三个亏格的真空支撑和相位群，并检验环面误差容限、零向量指数、带源制备态的热迹差。[六项填充检验](tests/test_filling_trace.py)比较环迹与普通积分，枚举环面模群的两个有限像，并检查空边界归一化。[八项环与 BV 检验](tests/test_loop_bv.py)核对谱截断、两个挠率例子、Fock 收缩、周期链映射、Einstein 内部与边界符号以及平直环面计数。[九项量子缝合检验](tests/test_sewing_loop.py)覆盖链同伦、Hochschild 边界、幂等核、有限规范模型、Einstein 传播与约束积分。[四项形式态检验](tests/test_formal_bv_state.py)计算高斯矩、四次项、带源方程和二阶障碍。[四项 Q 流形检验](tests/test_q_gravity.py)核对秩六曲率、表示迹、Stokes 障碍和带源量子主方程。测试验证具体算例。一般命题的证明在笔记中。
 
 ## 还要证明什么
+
+无穷范畴方向的下一步见[总纲第 6 节](notes/infinity-framework.md)。体边对应还须完成以下步骤。
 
 1. 独立构造一个体量子理论对所有带源闭边界几何的振幅，并验证几何缝合、正性、有限性和不交并乘法。
 2. 检验边界振幅能否区分体理论的同构类，检验体到边界的自同构群映射。
