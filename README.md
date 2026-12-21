@@ -1,0 +1,57 @@
+# Gravity, CFT and reconstruction from sewing
+
+**Research notes · 研究草稿 · 2026-12-22**
+
+Can closed amplitudes recover a unitary field theory and its symmetries? How much of a gravitational bulk survives at the boundary? These notes give a reconstruction argument for a collared bosonic sewing system, a classical gravity comparison and a quantum obstruction. The general equivalence between quantum gravity and full CFT remains open.
+
+## 引力、共形场论与缝合重建
+
+最直接的问题是，若已知每个闭曲面在所有允许背景下的配分函数，能否从中产生 Hilbert 空间、全部配边算子和理论的对称性？
+
+在[本文的缝合模型](notes/reconstruction.md)中，答案是肯定的。取有正宽领圈的有向玻色配边，要求闭振幅有限、归一、乘法、反射相容，满足圆柱长度连续性和任意多切口反射正性。对每个允许的振幅 $\zeta$，从热谱得到逐能级换基群 $K_\zeta$，从闭图收缩得到张量方程解空间 $X_\zeta$。则有普通群胚的等价
+
+$$
+\coprod_{\zeta\in\mathcal P}[X_\zeta/K_\zeta]
+\simeq \mathcal T_{\rm sew}^{\simeq}.
+$$
+
+其中 $\mathcal P$ 是合乎上述条件的标量振幅集合，右侧是相应算子理论及幺正幺半自然同构。等价诱导神经上的切片 $\infty$-拓扑斯等价。保留作用群胚至关重要，单独的标量集合不会记录自同构。
+
+证明从多根圆柱的置换开始，先推出整数谱重数，再用有限维不变量论和正泛函构造张量。由此不必提前假定已有某个 Hilbert 空间实现。
+
+## 结果与范围
+
+| 问题 | 本仓库给出的结果 | 尚未包含的内容 |
+|---|---|---|
+| [闭振幅与量子算子](notes/reconstruction.md) | 正宽配边模型中的存在、唯一性、实现群胚和解析依赖判据 | 连续谱、未消除的引力反常、完整导出族 |
+| [三维真空引力](notes/foundations.md) | 任意符号宇宙学常数下，限制为形式等价当且仅当相对伴随上同调消失 | 任意边界条件及非微扰度规积分 |
+| [三维拓扑模型和 WZW](notes/bulk-boundary.md) | TV 曲面态空间与手征共形块自同态空间的对应 | 完整解析 CFT 和纯 Einstein 量子引力 |
+| [高阶缺陷与有理 CFT](notes/foundations.md) | 中心缺陷结合子、仿射手征代数识别和 ADE 分支判据 | 从裸模叠唯一选出物理作用量与左右配对 |
+
+一个具体障碍来自 $E_8\oplus E_8$ 与 $D_{16}^+$。两个格点理论具有相同中心荷、相同环面特征标和相同的 TV 拓扑数据，权一流代数却不同。张量上任意固定的 $SU(2)_k$ 模型后，这一反例仍成立。[计算与原始文献](notes/bulk-boundary.md)解释了亏格五缝合如何检出差别。
+
+## 可复现检验
+
+只需要 Python 3 标准库。在仓库根目录运行
+
+```sh
+python -B -m unittest discover -s tests -v
+```
+
+[四个精确算术测试](tests/test_examples.py)核对反对称化后的正性、水平六的模不变配对、前 300 个水平的 ADE 秩，以及格点理论 Casimir 四次矩的差 $2\,559\,836\,160$。测试验证具体算例。一般命题的证明在笔记中。
+
+## 还要证明什么
+
+1. 独立构造一个体量子理论对所有带源闭边界几何的振幅，并验证几何缝合、正性、有限性和不交并乘法。
+2. 检验边界振幅能否区分体理论的同构类，检验体到边界的自同构群映射。
+3. 对指定的边界理论子类证明体实现的存在性，再在参数族与高阶态射上验证下降。
+
+[比较判据](notes/bulk-boundary.md)解释了这三步与整个体边等价的关系。文中列出的定理依各自假设成立。研究草稿未经同行评审，文献中的已知结果和本项目给出的推导在各篇中分别注明。
+
+## 文献入口
+
+- [McNamara–Wang，反射正性与重建](https://arxiv.org/abs/2607.01322)，2026 年预印本。
+- [Canepa–Schiavina，三维引力的扩展 BV–BFV](https://arxiv.org/abs/1905.09333)。
+- [Turaev–Virelizier，三维量子不变量的两种构造](https://arxiv.org/abs/1006.3501)。
+- [Andersen–Ueno，WRT 与 WZW 模函子](https://arxiv.org/abs/1110.5027)。
+- [Gaberdiel–Volpato，高亏格配分函数](https://arxiv.org/abs/0903.4107)。
