@@ -694,3 +694,9 @@ $\Delta_F(xy)=\langle Bx_0,y_0\rangle$ 和在零、一次部分为零确定。�
 8. Christopher Brav, Nick Rozenblyum, [The cyclic Deligne conjecture and Calabi–Yau structures](https://arxiv.org/pdf/2305.10323)，定理 1.0.1、§4.3.1 与定理 4.3.4。
 9. Alain Connes, [Non-commutative differential geometry](https://alainconnes.org/wp-content/uploads/noncommutative_differential_geometry.pdf)，引理 45。
 10. Andrei Căldăraru, Junwu Tu, [Effective Categorical Enumerative Invariants](https://arxiv.org/pdf/2404.01499)，§1.2、§4.1、引理 6.11 与 7.2。
+
+---
+
+[第 2 卷 · 从主方程到取值障碍](../proofs/02-quantization.md) · [详证索引](README.md) · [总纲](../README.md)
+
+本卷下一篇　[万有迹的缝合与 BV 接触项](bv-contact-sewing.md)

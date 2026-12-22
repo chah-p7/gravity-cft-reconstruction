@@ -1,0 +1,31 @@
+# 可复现检验
+
+[总纲](../README.md) · [证明集](../proofs/README.md) · [专题原稿](../notes/README.md)
+
+在仓库根目录运行。只依赖 Python 3 标准库。
+
+```sh
+python -B -m unittest discover -s tests -v
+```
+
+单独复查[相对迹定理](../proofs/03-relative-trace.md)中的有限算例可运行 `python -B tests/test_relative_bv_trace.py`。它检查各阶反场的收缩符号、非交换群的单纯面、自由商与积分、非中心权重的失败、整数平移的有限支撑模拟和截断的挠元。程序不验证层论伴随、无限维分析或一般量子引力。
+
+| 主线 | 文件 | 项数 | 检查内容 |
+|---|---|---:|---|
+| 1、3 | [test_intrinsic_sewing.py](test_intrinsic_sewing.py) | 3 | Čech 收缩、绕数与扭转闭合 |
+| 1、2 | [test_stack_bv.py](test_stack_bv.py) | 6 | Pro 截断、Gaussian 收缩与交叉积 |
+| 2 | [test_formal_bv_state.py](test_formal_bv_state.py) | 4 | 形式源、平坦联络、主方程 |
+| 2、3 | [test_trace_models.py](test_trace_models.py) | 3 | 四次势矩与有限群的把手权重 |
+| 3 | [test_relative_bv_trace.py](test_relative_bv_trace.py) | 6 | 半密度符号、群链面、商积分、非中心权重、周期化与形式挠元 |
+| 3 | [test_sewing_loop.py](test_sewing_loop.py) | 9 | BFV 缝合、形式幂等与有限规范场 |
+| 3、6 | [test_loop_bv.py](test_loop_bv.py) | 8 | 等变环迹、Fock 收缩、Einstein 线性复形 |
+| 4 | [test_point_sources.py](test_point_sources.py) | 7 | 点源、接触项、反射型及高阶反例 |
+| 5 | [test_bv_reconstruction.py](test_bv_reconstruction.py) | 4 | 临界环、二重交换子与 Wick 矩 |
+| 5、6 | [test_descent.py](test_descent.py) | 6 | 亏格、Euler 因子与谱投影 |
+| 5、6 | [test_ads.py](test_ads.py) | 5 | Gram 矩阵、AdS 与 Ising 条件 |
+| 6 | [test_cartan.py](test_cartan.py) | 4 | Cartan 形式、曲率及提升 |
+| 6 | [test_examples.py](test_examples.py) | 4 | 格点、模配对与反对称化 |
+| 6 | [test_filling_trace.py](test_filling_trace.py) | 6 | 有限商、填充归一化及真空支撑 |
+| 6 | [test_q_gravity.py](test_q_gravity.py) | 4 | Q 流形、有限主方程与 Massey 积 |
+
+当前共 15 个测试文件、79 项检验。

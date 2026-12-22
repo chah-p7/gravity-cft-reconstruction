@@ -88,3 +88,9 @@ $$
 由第 3 节，得到的全部涂抹 Schwinger 函数逐区域等于标准构造性模型。对足够小的正 $g/m^2$，采用标准矩形穷竭并引用 [Glimm–Jaffe–Spencer](https://doi.org/10.2307/1970959) 与上述综述第 3.1 节的无限体积及聚类定理。极限满足 OS 重建所需条件，产生具有唯一真空和质量间隙的相对论场论。非平凡散射另见 [Eckmann–Epstein–Fröhlich](https://www.numdam.org/item/AIHPA_1976__25_1_1_0/)。这里没有声称无限体积密度在自由 $L^2$ 中收敛。
 
 **范围。** 这是对固定 Wick 方案的解析零次迹商的检验。它没有构造全部相互作用的连续 Hochschild 链等价，也没有证明局域同伦推出自动选出这一方案或保证正性。
+
+---
+
+[第 2 卷 · 从主方程到取值障碍](../proofs/02-quantization.md) · [详证索引](README.md) · [总纲](../README.md)
+
+下一卷　[BV 积分何时是相对迹](../proofs/03-relative-trace.md)

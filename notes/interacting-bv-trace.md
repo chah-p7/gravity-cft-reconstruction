@@ -660,3 +660,9 @@ $$
 10. Barry Simon, [A Feynman–Kac Formula for Unbounded Semigroups](https://arxiv.org/pdf/math-ph/9907022)，定理 1.1。这里只使用势连续且有下界的情形。
 11. Adrien Saumard, Jon A. Wellner, [Log-concavity and strong log-concavity](https://arxiv.org/pdf/1404.5886)，定理 3.3、3.8。对数凹性与取边缘。
 12. Jon Johnsen, [On the spectral properties of Witten-Laplacians, their range projections and Brascamp–Lieb's inequality](https://arxiv.org/pdf/1703.10011)。Yuxin Yang, [Itô–Wiener chaos and the Hodge decomposition on an abstract Wiener space](https://arxiv.org/pdf/1111.1295)。分别作为有限维加权估计和自由高斯情形的背景，第 8 节给出本文所用的极限论证。
+
+---
+
+[第 2 卷 · 从主方程到取值障碍](../proofs/02-quantization.md) · [详证索引](README.md) · [总纲](../README.md)
+
+本卷下一篇　[从万有迹的导出连续对偶重构 BV 理论](bv-dual-trace-reconstruction.md)

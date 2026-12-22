@@ -581,3 +581,9 @@ $$
 9. [Ara–Cortiñas，Tensor products of Leavitt path algebras，定理 3.1 与注 3.2](https://arxiv.org/pdf/1108.0352)。Lorenz 的交叉积 Hochschild 分解。
 
 [精确算例](../tests/test_stack_bv.py)对截断塔、高斯收缩、扭转闭合和群商作有限检验。它们检验符号、方向和系数，不替代上述一般证明。
+
+---
+
+[第 1 卷 · 局域操作怎样决定万有迹](../proofs/01-local.md) · [详证索引](README.md) · [总纲](../README.md)
+
+下一卷　[从主方程到取值障碍](../proofs/02-quantization.md)

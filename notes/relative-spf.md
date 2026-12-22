@@ -315,3 +315,9 @@ $$
 6. Cacciatori 等，[Chern–Simons formulation of three-dimensional gravity with torsion and nonmetricity](https://arxiv.org/abs/hep-th/0507200)，§3。
 7. Meusburger–Schroers，[Generalised Chern–Simons actions for 3d gravity and kappa-Poincaré symmetry](https://arxiv.org/abs/0805.3318)，§2。
 8. Canepa–Schiavina，[Fully extended BV-BFV description of General Relativity in three dimensions](https://arxiv.org/abs/1905.09333)，定理 31、§5。
+
+---
+
+[第 6 卷 · 从边界数据检验体理论](../proofs/06-gravity.md) · [详证索引](README.md) · [总纲](../README.md)
+
+本卷下一篇　[一次 Q 流形上的 Einstein 作用量与有限量子模型](q-gravity.md)

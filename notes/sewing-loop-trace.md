@@ -172,3 +172,9 @@ $$
 - [实际引力检验与反例](gravity-trace-tests.md)说明何处能验证假设，以及为何无权环公式不能对所有填充成立。
 
 本文给出的是形式量子核与具备上述数据的 BV–BFV 理论的条件定理。经典几何对应可逆、量子核有对偶、圆柱无反常幂等、标签能几何化、解析推前存在，这几件事需要分别证明。
+
+---
+
+[第 3 卷 · BV 积分何时是相对迹](../proofs/03-relative-trace.md) · [详证索引](README.md) · [总纲](../README.md)
+
+本卷下一篇　[万有 BV 取值何时由 Hochschild 链表示？](bv-hochschild-comparison.md)

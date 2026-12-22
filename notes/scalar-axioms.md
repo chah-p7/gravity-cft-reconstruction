@@ -193,3 +193,9 @@ $$
 - [Fewster–Rejzner, Algebraic Quantum Field Theory](https://arxiv.org/abs/1904.04051) 讨论代数量子场论的公理、表示与自由场。
 - [Gwilliam–Rejzner, Relating nets and factorization algebras of observables](https://arxiv.org/abs/1711.06674) 比较自由理论的可观测量网与因子化代数。
 - [可复现测试](../tests/test_point_sources.py) 中的有限模 Gram 矩阵只检验收缩系数与时间半群。连续反射正性的证明见第 1 至 3 节。
+
+---
+
+[第 4 卷 · 反射正性怎样产生物理态](../proofs/04-positivity.md) · [详证索引](README.md) · [总纲](../README.md)
+
+本卷下一篇　[算子乘积的奇性与接触项](ope-singularities.md)

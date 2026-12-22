@@ -618,3 +618,9 @@ $$
 12. S. Carpi、Y. Kawahigashi、R. Longo、M. Weiner，[From Vertex Operator Algebras to Conformal Nets and Back](https://arxiv.org/pdf/1503.01260)，§4 式 (78)–(80)。
 
 **文献说明。** 第四节的联合盘分类是在 [2,3] 基础上的推导，第八节的有限重构是本系列研究稿根据 [11] 中的模式恒等式给出的论证。以上两条均在正文中写明了各自所需的假设。
+
+---
+
+[第 1 卷 · 局域操作怎样决定万有迹](../proofs/01-local.md) · [详证索引](README.md) · [总纲](../README.md)
+
+本卷下一篇　[万有迹与 BV 积分的分解](universal-trace.md)

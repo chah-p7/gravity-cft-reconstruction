@@ -686,3 +686,9 @@ $$
 7. J. Francis、D. Gaitsgory，[Chiral Koszul duality](https://arxiv.org/pdf/1103.5803)，§§2.4、3.2.6、4.3.2、6.1–6.4。特别参见命题 6.1.2、命题 6.3.6、推论 6.4.3–6.4.4、注 6.4.5–6.4.7。
 8. J. van Ekeren、R. Heluani，[Chiral Homology of Elliptic Curves and the Zhu Algebra](https://arxiv.org/pdf/1804.00017)，§1。
 9. T. A. N. Weelinck，[Equivariant factorization homology of global quotient orbifolds](https://arxiv.org/pdf/1810.12021)，定理 4.26、定义 4.29 及定理 4.33。
+
+---
+
+[第 1 卷 · 局域操作怎样决定万有迹](../proofs/01-local.md) · [详证索引](README.md) · [总纲](../README.md)
+
+本卷下一篇　[内禀万有迹与相对 Čech 缝合](intrinsic-sewing.md)

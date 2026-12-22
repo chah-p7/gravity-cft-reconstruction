@@ -144,3 +144,9 @@ $$
 在球面令外侧 $a_2\to\infty$。连通性保证只剩平凡表示，正面积热迹控制极限，$N_{RS}^{\mathbf1}=\delta_{R,S^\vee}$，分母中的 $Z\to1$。故平面面积律为 $\exp(-a_1E_S)$。
 
 **范围。** 此处计算的是先用 holonomy 约化后的连续 Hochschild 链。一般重整化推出、完整 Yang–Mills BV 复形与此模型之间的拟同构仍待证明。即使固定同一个 $P$，把 $E_R$ 换成 $E_R^2$ 仍可满足定理 2，却改变圆柱谱。动力学不能由裸万有迹唯一恢复。
+
+---
+
+[第 3 卷 · BV 积分何时是相对迹](../proofs/03-relative-trace.md) · [详证索引](README.md) · [总纲](../README.md)
+
+本卷下一篇　[相对自由环上的线性 BV 推前与等变指标](elliptic-loop-bv.md)

@@ -689,3 +689,9 @@ $$
 10. Francesca Arici 等，[Reflection positivity in higher derivative scalar theories](https://arxiv.org/pdf/1712.04308)，定理 3.7。有理协方差的反射正性判据。
 11. Mee Seong Im, Mikhail Khovanov, Victor Ostrik, [Universal construction in monoidal and non-monoidal settings, the Brauer envelope, and pseudocharacters](https://arxiv.org/pdf/2303.02696)。从闭图取值到态射配对的普遍构造。
 12. Hans Halvorson, [Algebraic Quantum Field Theory](https://arxiv.org/pdf/math-ph/0602036)，Michael Müger 的附录 A、B，特别是定义 A.33、A.43，引理 A.44，定理 B.2、B.6、B.11。第 6 节使用对称保伴随纤维函子的存在、唯一性与紧群重构。
+
+---
+
+[第 4 卷 · 反射正性怎样产生物理态](../proofs/04-positivity.md) · [详证索引](README.md) · [总纲](../README.md)
+
+下一卷　[振幅究竟能恢复什么](../proofs/05-reconstruction.md)

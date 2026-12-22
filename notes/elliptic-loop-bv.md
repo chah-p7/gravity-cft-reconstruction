@@ -254,3 +254,9 @@ $$
 在族上，点值的相消也不保证原始系数复形的行列式线有平行单位。例如在 $\mathbb{CP}^1\times B\to B$ 上取纤维 Dolbeault 复形并张量一条从 $B=\mathbb{CP}^1$ 拉回的 $\mathcal O(1)$。每个纤维的热超迹均为一，但原始族指标是 $\mathcal O(1)$。对整个环锥的虚行列式，正负两份仍互相抵消。关于量子测度还应检验定向、行列式联络的曲率和整体 holonomy，参见 [Freed 的行列式线公式](https://arxiv.org/abs/dg-ga/9505002)。
 
 [精确测试](../tests/test_loop_bv.py)核对有限复形、单值、挠率、边界符号和引力的模式计数。它们不代替无穷维证明。
+
+---
+
+[第 3 卷 · BV 积分何时是相对迹](../proofs/03-relative-trace.md) · [详证索引](README.md) · [总纲](../README.md)
+
+本卷下一篇　[常值相对环附近的周期 BV 泛函](formal-loop-trace.md)

@@ -185,3 +185,9 @@ $$
 三重 Massey 积 $\langle[t],[s],[u]\rangle$ 的代表为 $\pm[z]$，不定性为 $(t,u)H^{-1}(R)$，故不含零。这是一个非形式的源代数，单独记录分次上同调环仍会遗漏数据。
 
 [算术检验](../tests/test_q_gravity.py)包含六维曲率、表示迹、顶次 Stokes 障碍与相对量子主方程。
+
+---
+
+[第 6 卷 · 从边界数据检验体理论](../proofs/06-gravity.md) · [详证索引](README.md) · [总纲](../README.md)
+
+本卷下一篇　[从微分同胚到配边的相对障碍](diff-descent.md)

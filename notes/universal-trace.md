@@ -174,3 +174,9 @@ $$
 - [Efimov, Cyclic homology of categories of matrix factorizations](https://arxiv.org/abs/1212.2859)。第 1.4 定理比较混合复形。
 - [Hoyois–Scherotzke–Sibilla, Higher traces, noncommutative motives, and the categorified Chern character](https://arxiv.org/abs/1511.03589)。范畴迹、圆作用与 Chern 特征。
 - [Cattaneo–Mnev–Reshetikhin, Perturbative quantum gauge theories on manifolds with boundary](https://arxiv.org/abs/1507.01221)。边界态、残余场和 BV 推前。
+
+---
+
+[第 1 卷 · 局域操作怎样决定万有迹](../proofs/01-local.md) · [详证索引](README.md) · [总纲](../README.md)
+
+本卷下一篇　[同伦缝合与万有迹](homotopy-sewing.md)

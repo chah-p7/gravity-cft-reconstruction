@@ -190,3 +190,9 @@ python -B -m unittest discover -s tests -p 'test_intrinsic_sewing.py' -v
 1. D. Ayala、J. Francis，[Factorization homology of topological manifolds](https://arxiv.org/pdf/1206.5522)，§2.2、引理 3.18、定理 3.19、注 3.29。盘嵌入、领圈切除、圆周计算与光滑版本。
 2. J. Lurie，[Kerodon，命题 10.2.4.17](https://kerodon.net/tag/04XV)，空间的商映射与连通分支满射。
 3. S. Glasman，[Day convolution for infinity-categories](https://arxiv.org/pdf/1308.4940)，命题 2.14 与 §3，对称幺半 Yoneda 嵌入。
+
+---
+
+[第 1 卷 · 局域操作怎样决定万有迹](../proofs/01-local.md) · [详证索引](README.md) · [总纲](../README.md)
+
+本卷下一篇　[任意导出叠上的 BV 结构与万有迹](derived-stack-bv-trace.md)

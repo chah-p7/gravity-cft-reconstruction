@@ -271,3 +271,9 @@ $$
 1. D. Ayala、J. Francis，[Factorization homology of topological manifolds](https://arxiv.org/pdf/1206.5522)，引理 3.18、定理 3.19。领圈切除与圆周闭合。
 2. J. C. Morton，[Cohomological Twisting of 2-Linearization and Extended TQFT](https://arxiv.org/pdf/1003.5603)，§2 及后续的群胚对应复合。本文第 5 节只用未扭曲权重的群胚积分，几何粘合映射可以非平凡。
 3. D. Ben-Zvi、J. Francis、D. Nadler，[Integral Transforms and Drinfeld Centers in Derived Algebraic Geometry](https://arxiv.org/pdf/0805.0157)，定理 1.2。完美叠纤维积的范畴公式。
+
+---
+
+[第 1 卷 · 局域操作怎样决定万有迹](../proofs/01-local.md) · [详证索引](README.md) · [总纲](../README.md)
+
+本卷下一篇　[万有迹的公理、切除与重构](universal-trace-theory.md)

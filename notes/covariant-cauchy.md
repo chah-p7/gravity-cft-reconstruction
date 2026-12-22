@@ -125,3 +125,9 @@ $$
 - [Getzler，Lie theory for nilpotent L-infinity algebras](https://arxiv.org/abs/math/0404003) 命题 4.9 给出形式模问题的幂零比较。
 - [Brunetti–Fredenhagen–Rejzner](https://arxiv.org/abs/1306.1058) 在重整化 BV 微扰引力中研究相对 Cauchy 演化和无穷小背景独立性。它与固定背景内的 Cauchy 等价是两个问题。
 - [Ben-Zvi–Nadler，Nonlinear Traces](https://arxiv.org/abs/1305.7175) 命题 4.1 说明自对应的几何迹与导出不动点叠的关系。
+
+---
+
+[第 6 卷 · 从边界数据检验体理论](../proofs/06-gravity.md) · [详证索引](README.md) · [总纲](../README.md)
+
+本卷下一篇　[任意维 Einstein 线性 BV 复形的环相消](einstein-york.md)

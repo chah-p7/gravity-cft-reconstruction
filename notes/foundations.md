@@ -610,3 +610,9 @@ $$
 24. Canepa–Schiavina，[Fully extended BV-BFV description of General Relativity in three dimensions](https://arxiv.org/abs/1905.09333)，定理 31、§5。
 25. Costello，[Topological conformal field theories and Calabi–Yau categories](https://arxiv.org/abs/math/0412149)，定理 A。
 26. Calaque–Grivaux，[Formal moduli problems and formal derived stacks](https://arxiv.org/abs/1802.09556)，特征零形式模问题与 dg 李代数。
+
+---
+
+[第 6 卷 · 从边界数据检验体理论](../proofs/06-gravity.md) · [详证索引](README.md) · [总纲](../README.md)
+
+[回到研究问题与结论](../proofs/README.md)

@@ -144,3 +144,9 @@ $$
 于是射线稳定子保持模 $p$ 子午线拉格朗日子空间。由[辛表示满射定理](https://euclid.nmu.edu/~joshthom/teaching/ma589/farbmarg.pdf)（定理 6.4）及辛初等变换模 $p$ 约化，映射类群在这些子空间上传递。把第 3 节的计数换为 $\mathbb F_p$，即得整除性。最后，固定的有限标号集和融合重数使 $d_g$ 至多随 $g$ 指数增长，可直接对裤分解的 $O(g)$ 条边和顶点计数。然而 $N_g\ge p^{g(g+1)/2}$。取迹已足以排除 $C\lambda^{2-2g}N_g=d_g$ 对一切 $g$ 成立。$\square$
 
 [精确算术及小亏格枚举](../tests/test_ads.py)检查拉格朗日空间、相位群和比例。对应的解析边界判据在[带源球面与环面](ads-sources.md)中。
+
+---
+
+[第 6 卷 · 从边界数据检验体理论](../proofs/06-gravity.md) · [详证索引](README.md) · [总纲](../README.md)
+
+本卷下一篇　[从填充的自同构到 Ising 真空权重](filling-trace.md)

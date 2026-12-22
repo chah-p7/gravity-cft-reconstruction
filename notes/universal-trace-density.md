@@ -636,3 +636,9 @@ def series(n,ns):
 assert a==series(N,[m for m in range(1,N+1) if m%5 in (2,3)])
 print("all checks passed")
 ```
+
+---
+
+[第 5 卷 · 振幅究竟能恢复什么](../proofs/05-reconstruction.md) · [详证索引](README.md) · [总纲](../README.md)
+
+本卷下一篇　[从万有迹到场论的无穷范畴重构](infinity-framework.md)
