@@ -4,6 +4,10 @@
 
 Can closed amplitudes recover a unitary field theory and its symmetries? How much of a gravitational bulk survives at the boundary? These notes give a reconstruction argument for a collared bosonic sewing system, a classical gravity comparison and a quantum obstruction. The general equivalence between quantum gravity and full CFT remains open.
 
+## [内禀万有迹与相对 Čech 缝合](notes/intrinsic-sewing.md)
+
+怎样忘掉人工切口，同时保留真实绕数和边界扭转？从标架盘嵌入的构型预层出发，用同伦余端定义万有迹。第 3–4 节证明单切口下降与多切口相容性，第 5–6 节用圆周和环面映射环面区分呈现无关性、领圈切除与物理扭转。
+
 ## [任意导出叠上的 BV 结构与万有迹](notes/derived-stack-bv-trace.md)
 
 如果场空间有非平凡稳定子、奇点或无限多个分支，如何定义 BV 结构和相容的量子取值？[研究报告](notes/derived-stack-bv-trace.md)区分背景参数与场方向，在任意导出叠上构造相对 BV 无穷范畴、量子化提升空间和线性 Ward 取值的 Pro 余表示。
@@ -107,6 +111,8 @@ $$
 一个具体障碍来自 $E_8\oplus E_8$ 与 $D_{16}^+$。两个格点理论具有相同中心荷、相同环面特征标和相同的 TV 拓扑数据，权一流代数却不同。张量上任意固定的 $SU(2)_k$ 模型后，这一反例仍成立。[计算与原始文献](notes/bulk-boundary.md)解释了亏格五缝合如何检出差别。
 
 ## 可复现检验
+
+[三项内禀缝合检验](tests/test_intrinsic_sewing.py)核对增广 Čech 链收缩、绕数的单纯面关系及有限规范场的扭转闭合。
 
 [六项叠上 BV 检验](tests/test_stack_bv.py)用精确算术检验截断塔的 Tor 过渡、高斯收缩、接触与归一化、独立高斯对的积分顺序、交叉积与扭转 Hochschild 链。
 
