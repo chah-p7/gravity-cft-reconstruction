@@ -18,7 +18,7 @@ $\mathbb U$ 表示相容线性取值的万有迹。$Z_M$ 是一次具体取值�
 - **从物理入门**　[切开路径积分以后（18 页讲义）](research/papers/QFT_from_Cuts_zh.pdf) → [Klein–Gordon 场的完整计算](research/papers/KG_Marked_Reconstruction.pdf)。[讲义源码、研究稿与分主题目录](research/README.md)。
 
 - **从例子入门**　[圆周与 Ward 商](proofs/01-local.md) → [高斯和四次势](proofs/02-quantization.md) → [相对迹的圆周算例](proofs/03-relative-trace.md#circle)。
-- **从 BV 积分入手**　直接读[第 3 篇](proofs/03-relative-trace.md)。先看 §2 的余单位，再看 §4 的切口比较。两种证明使用不同输入。续读 [3A · 分两次取迹](proofs/03a-relative-composition.md)，比较高斯势与四次势，检验哪些插入可由背景响应恢复。
+- **从 BV 积分入手**　直接读[第 3 篇](proofs/03-relative-trace.md)。先看 §2 的余单位，再看 §4 的切口比较。两种证明使用不同输入。续读 [3A · 分两次取迹](proofs/03a-relative-composition.md)，比较高斯势与四次势，检验哪些插入可由背景响应恢复。再读 [3B · 相对模类与反常匹配](proofs/03b-relative-anomaly.md)，看积掉一部分场后，测度的变换如何进入 Ward 恒等式。
 - **从引力与 CFT 入手**　先算[制备态遗漏的热迹](proofs/05-reconstruction.md)，再看[填充、环与体边比较](proofs/06-gravity.md)。
 
 ## 研究纲领与证明
