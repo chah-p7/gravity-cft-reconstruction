@@ -17,7 +17,7 @@
 为明确原猜想
 
 $$
-\widehat{\mathbb{HH}}_{\rm loc}\simeq\mathbb T_{\rm BV}
+\widehat{\mathbb{HH}}_{\rm loc}\simeq\mathbb U_{\rm BV}
 $$
 
 的含义，第 2 节从已有 BV 数据构造带同点合并关系的消解，第 4、5 节则以切口代数和区段双模为输入。后者把右端独立定义为周期路径上的 Ward 复形，把左端定义为切口 bar 图的导出余极限。两项结论的输入不同。若已指定其他局域 Hochschild 模型，须逐一比较，第 6.3 节给出判据。全文 $\mathbb{HH}$ 指 Hochschild 链对象，用上链分次书写。控制结合乘法变形的 Hochschild 上链是另一个对象。
@@ -43,7 +43,7 @@ $$
 \begin{aligned}
 \operatorname{Traces}(R)
 &=\lim_{i\in\mathcal I^{op}}\operatorname{Map}(C_i,R),\\
-\mathbb T_{\rm BV}
+\mathbb U_{\rm BV}
 &=\operatorname*{colim}_{i\in\mathcal I} C_i .
 \end{aligned}
 $$
@@ -449,7 +449,7 @@ $$
 \widehat{\mathbb{HH}}_{\rm loc}(\beta)
 :=\operatorname*{colim}_{\mathcal P\in\mathcal R_\beta}D_{\mathcal P}
 \xrightarrow{\ \sim\ }\mathcal C_{\rm per}
-=:\mathbb T_{\rm BV}(\beta).
+=:\mathbb U_{\rm BV}(\beta).
 $$
 
 比较由各层的 $j\tau_{\mathcal P}$ 诱导。即使不假设任意 Banach 图都有余极限，本图的这一余极限也存在，因为上式之前的映射空间等价已验证它的泛性质。比较只针对固定参数化圆，尚未对整个圆周旋转群取同伦商。

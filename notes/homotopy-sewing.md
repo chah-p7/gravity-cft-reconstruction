@@ -129,7 +129,7 @@ $$
 
 $$
 \boxed{
-\mathbb T_u(X,L)=
+\mathbb U_u(X,L)=
 \int^{b\in B}K_X(u b,b)
 \simeq\operatorname*{colim}_{x\in X^{\rm cl}_u}L(x).
 }

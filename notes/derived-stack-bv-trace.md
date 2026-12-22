@@ -8,7 +8,7 @@
 |---|---|---|
 | A. 相对 BV 的单子性和下降 | $\mathbf{BV}(X)$ | 任意导出叠，可逐阶完成 |
 | B. 场方向的量子化模空间 | $\mathrm{Quant}_X$ | 任意导出叠，非退化提升可能不存在 |
-| C. 线性万有迹 | $\mathbb T_{X/S}(B)\in\operatorname{Pro}(\operatorname{QCoh}(S))$ | 任意 $X\to S$，任意相干 Ward 图 |
+| C. 线性万有迹 | $\mathbb U_{X/S}(B)\in\operatorname{Pro}(\operatorname{QCoh}(S))$ | 任意 $X\to S$，任意相干 Ward 图 |
 | D. 缝合和基变换 | 仿射图上的相容 Pro 系统 | 全局 Pro 对象有仿射基变换，分图系统有任意基变换 |
 | E. 相对积分 | 高斯对的收缩与 Fubini 公式 | 任意背景，指定二次模型 |
 | F. 环上闭合 | 带单值变换的 Hochschild 链 | 任意叠上的含系数构造，离散群商上与交叉积比较 |
@@ -169,7 +169,7 @@ $$
 
 再取函数得第一式。对 $S\to Y'$，两次拉回与直接拉回由纤维积的结合律识别。大站点上的限制仅改变探针的标记，故层、运算和相容同伦均可限制。层的下降也应用于模、操作子代数和相容的截断塔。取核心与同伦纤维均保极限，故提升空间满足下降。零括号时将原交换代数扩标到每个 $R_n$ 并保留原微分即可。证毕。
 
-这一定理对任意 $X$ 给出可检验的量子化问题，并不宣称每个 $X$ 有天然非退化量子化。当 $L_X$ 存在且可对偶时，可另行要求经典结构诱导 $\mathbb T_X\simeq L_X[-1]$，并验证闭性及与该模型的比较。若只有 Pro 余切复形，须先规定连续对偶范畴。关于带线丛与右微分模数据的另一种量子化问题，见 [6]。
+这一定理对任意 $X$ 给出可检验的量子化问题，并不宣称每个 $X$ 有天然非退化量子化。当 $\mathbb L_X$ 存在且可对偶时，可另行要求经典结构诱导 $\mathbb T_X\simeq \mathbb L_X[-1]$，并验证闭性及与该模型的比较。若只有 Pro 余切复形，须先规定连续对偶范畴。关于带线丛与右微分模数据的另一种量子化问题，见 [6]。
 
 ### 2.4 非平凡的形式叠和归一化障碍
 
@@ -212,12 +212,12 @@ $$
 
 ### 3.2 定理 C
 
-存在自然的对象 $\mathbb T_{X/S}(E)$，由以下等价唯一刻画到可缩选择：
+存在自然的对象 $\mathbb U_{X/S}(E)$，由以下等价唯一刻画到可缩选择：
 
 $$
 \boxed{
 \operatorname{Map}_{\operatorname{Pro}(\operatorname{QCoh}(S))}
-   (\mathbb T_{X/S}(E),V)
+   (\mathbb U_{X/S}(E),V)
 \simeq\mathcal W_{X/S}(E;V).
 }
 $$
@@ -225,7 +225,7 @@ $$
 右侧 $V$ 在左边按常 Pro 对象理解。记单对象情形的构造为 $p_!^{\rm pro}$。于是
 
 $$
-\mathbb T_{X/S}(E)=p_!^{\rm pro}W_X(E).
+\mathbb U_{X/S}(E)=p_!^{\rm pro}W_X(E).
 $$
 
 定义中的万有性是一个表示同构。在代表物是严格逆系统时，映入常目标给出过滤余极限，不能用逆系统的普通逆极限替换。
@@ -332,11 +332,11 @@ $$
 对 $X_a\to X_b$，取值由 $X_b$ 限到 $X_a$，故余表示箭头从 $a$ 到 $b$。测试任意 $V$，右侧给出 $\lim_{J^{op}}\operatorname{Map}_{X_a}(W_a,p_a^*V)$。准凝聚范畴下降与映射空间按极限计算，将它识别为左端的测试函子。取 Čech 神经得到几何实现。取推出 $X=X_1\amalg_{X_0} X_2$，得到稳定范畴的切除列
 
 $$
-\mathbb T_0\xrightarrow{(i_1,-i_2)}
-\mathbb T_1\oplus\mathbb T_2\longrightarrow\mathbb T_X .
+\mathbb U_0\xrightarrow{(i_1,-i_2)}
+\mathbb U_1\oplus\mathbb U_2\longrightarrow\mathbb U_X .
 $$
 
-此处各 $\mathbb T$ 用同一 $S$ 和相容限制。只有实际的叠推出才能这样计算。物理切割若给出的是场叠的拉回，需另外给出相对张量积或核的比较，不可直接套用此式。
+此处各 $\mathbb U$ 用同一 $S$ 和相容限制。只有实际的叠推出才能这样计算。物理切割若给出的是场叠的拉回，需另外给出相对张量积或核的比较，不可直接套用此式。
 
 **投影公式。** 若 $K$ 在 $\operatorname{QCoh}(S)$ 中可对偶，则
 
@@ -378,10 +378,10 @@ $$
 \operatorname{Pro}(\operatorname{Mod}_A).
 $$
 
-在每个仿射 $U\to S$ 上取 $T_U=(p_U)_!^{\rm pro}W_U$。探针之间的映射均仿射，上一式使这些 $T_U$ 构成 $\mathcal P(S)$ 的对象 $\mathbf T$。每次 $S'\to S$ 只需限制探针，故该分图系统与任意基变换相容。对真正的准凝聚目标 $V$ 仍有
+在每个仿射 $U\to S$ 上取 $\mathbb U_{X_U/U}=(p_U)_!^{\rm pro}W_U$。探针之间的映射均仿射，上一式使这些 $\mathbb U_{X_U/U}$ 构成 $\mathcal P(S)$ 的对象 $\mathbb U^{\rm aff}$。每次 $S'\to S$ 只需限制探针，故该分图系统与任意基变换相容。对真正的准凝聚目标 $V$ 仍有
 
 $$
-\operatorname{Map}_{\mathcal P(S)}(\mathbf T,V)
+\operatorname{Map}_{\mathcal P(S)}(\mathbb U^{\rm aff},V)
 \simeq \lim_U\operatorname{Map}_{X_U}(W_U,p_U^*V_U)
 \simeq\operatorname{Map}_X(W,p^*V).
 $$
@@ -469,7 +469,7 @@ $$
 \begin{aligned}
 \mathcal H_X(A)&=\mathbb{HH}_{L_SX}(C;C_\alpha)
 =C_\alpha\otimes^{\mathbb L}_{C^e} C,\\
-\mathbb T^{\rm loop}_{X/S}(A)&=(pe)_!^{\rm pro}\mathcal H_X(A).
+\mathbb U^{\rm loop}_{X/S}(A)&=(pe)_!^{\rm pro}\mathcal H_X(A).
 \end{aligned}
 $$
 
@@ -493,7 +493,7 @@ $$
 
 $$
 \boxed{
-\mathbb T^{\rm loop}_{BG/k}(A)
+\mathbb U^{\rm loop}_{BG/k}(A)
 \simeq
 \left(\bigoplus_{g\in G}\mathbb{HH}_k(A;A_g)\right)_{hG}
 \simeq\mathbb{HH}_k(A\rtimes G).
@@ -536,7 +536,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb T^{\rm loop}_{B\mathbb Z/k}(k)&\simeq
+\mathbb U^{\rm loop}_{B\mathbb Z/k}(k)&\simeq
 \bigoplus_{m\in\mathbb Z}\big(k\oplus k[1]\big),\\
 \mathrm R\Gamma(LB\mathbb Z,\mathcal O)&\simeq
 \prod_{m\in\mathbb Z}\big(k\oplus k[-1]\big).

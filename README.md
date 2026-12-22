@@ -4,6 +4,32 @@
 
 Can closed amplitudes recover a unitary field theory and its symmetries? How much of a gravitational bulk survives at the boundary? These notes give a reconstruction argument for a collared bosonic sewing system, a classical gravity comparison and a quantum obstruction. The general equivalence between quantum gravity and full CFT remains open.
 
+## 统一记号
+
+旧稿中表示万有迹的黑板体 T 和花体 T 统一写作 $\mathbb U$（universal trace）。几何中的 $\mathbb T$ 专指切复形。先看一次插入如何得到标量振幅。
+
+$$
+\mathrm{Obs}(M)\xrightarrow{\;\tau_M\;}\mathbb U_\hbar(M)
+\xrightarrow{\;Z_M\;}R,\qquad R=k[[\hbar]].
+$$
+
+这里 $\tau_M$ 是万有迹映射，$Z_M$ 是选定的取值。给定可观测量 $O$，相应的振幅是 $Z_M(\tau_M(O))$。这个写法不预设经典取值，也不保证满足物理公理的 $Z_M$ 存在或唯一。
+
+| 记号 | 含义 |
+| --- | --- |
+| $\mathbb U(M)$、$\mathbb U_A(M)$ | 时空 $M$ 上的万有迹对象。下标 $A$ 标出所用的局部代数数据 |
+| $\mathbb U_{X/S}(M)$ | 基底 $S$ 上的相对万有迹。时空已固定时简写为 $\mathbb U_{X/S}$ |
+| $\mathbb U^{\rm aff}$、$\mathbb U_{X_U/U}$ | 仿射探针上的相容族及其在 $U\to S$ 上的分量 |
+| $\mathbb U^{\rm loop}$、$\mathbb U^{\rm conf}$ | 环空间模型、构型空间模型 |
+| $\mathbb U_{\rm BV}$、$\mathbb U_{\rm Lag}$、$\mathbb U_{\rm op}$ | BV、拉格朗日和算符模型。模型间的比较需满足各章假设 |
+| $\mathbb U_\hbar(M)$ | 系数为 $R$ 的量子万有迹。逐阶提升问题中 $\mathbb U_n$ 表示模 $\hbar^{n+1}$ 的导出约化 |
+| $\mathbb U^\vee(M)$ | 万有迹的导出连续对偶。量子族取 $\mathbf R\operatorname{Hom}^{\rm cont}_R(\mathbb U_\hbar(M),R)$ |
+| $\mathfrak Z_{\mathbb U}$ | 振幅的模函子，约束随所选公理指定 |
+| $\mathcal Z_a(\mathbb U)$ | 固定部分取值 $a$ 后的相对提升空间，包含相容同伦 |
+| $\mathsf{UTr}_\infty$ | 万有迹理论的 $\infty$-范畴。讨论时须指定保留的结构与态射 |
+| $\mathbb T_X$、$\mathbb L_X$ | 导出叠 $X$ 的切复形、余切复形 |
+| $\operatorname{Tr}$ | 普通迹或上下文指定的范畴迹 |
+
 ## 万有迹、同伦缝合与 BV 对偶
 
 可以从圆周上的算符乘积读起，再按需要进入无穷范畴与分析部分。

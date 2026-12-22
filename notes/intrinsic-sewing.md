@@ -48,7 +48,7 @@ $$
 $$
 \boxed{
 \overline A(F)=\int^{D\in\mathcal D_n} F(D)\odot A(D),
-\qquad \mathbb T_A(M)=\overline A(\mathcal E_M).
+\qquad \mathbb U_A(M)=\overline A(\mathcal E_M).
 }
 $$
 
@@ -58,8 +58,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb T_A(M)&\simeq\operatorname*{colim}_{(D\hookrightarrow M)}A(D),\\
-\operatorname{Map}(\mathbb T_A(M),V)
+\mathbb U_A(M)&\simeq\operatorname*{colim}_{(D\hookrightarrow M)}A(D),\\
+\operatorname{Map}(\mathbb U_A(M),V)
 &\simeq\operatorname{Map}_{\mathcal X_n}
 (\mathcal E_M,\,D\mapsto\operatorname{Map}_{\mathcal V}(A(D),V)).
 \end{aligned}
@@ -84,13 +84,13 @@ $$
 
 $$
 \boxed{\left|[q]\mapsto\overline A(C_q(f))\right|
-\xrightarrow{\sim}\mathbb T_A(M).}
+\xrightarrow{\sim}\mathbb U_A(M).}
 $$
 
 相应的 Ward 取值空间由右侧各层的映射空间作余单纯全化得到，即
 
 $$
-\operatorname{Map}(\mathbb T_A(M),V)
+\operatorname{Map}(\mathbb U_A(M),V)
 \simeq\operatorname{Tot}_{[q]\in\Delta}
 \operatorname{Map}(\overline A(C_q(f)),V).
 $$
@@ -138,7 +138,7 @@ $$
 这还只是一个盘上的计算。取平凡盘代数 $A(D)=k$，包含空盘且所有箭头为恒等。盘系到 $S^1$ 的切片中空盘是始对象，故指标的分类空间可缩。于是
 
 $$
-\mathbb T_k(S^1)\simeq k.
+\mathbb U_k(S^1)\simeq k.
 $$
 
 单盘上的 $S^1$ 并不要求最终结果含 $k[1]$。对一般结合代数，整个配对给出 $\mathbb{HH}(A)$ [1]。若还要对真实旋转取同伦轨道，须另行指定这个等变问题。
@@ -154,17 +154,17 @@ $$
 \mathcal E_M
 &\simeq\left|[q]\mapsto
 \mathcal E_{M_-\sqcup C^{\sqcup q}\sqcup M_+}\right|,\\
-\mathbb T_A(M)
+\mathbb U_A(M)
 &\simeq\left|[q]\mapsto
-\mathbb T_A(M_-\sqcup C^{\sqcup q}\sqcup M_+)\right|.
+\mathbb U_A(M_-\sqcup C^{\sqcup q}\sqcup M_+)\right|.
 \end{aligned}
 $$
 
 第二式只使用 $\overline A$ 保实现。若 $A$ 强幺半且目标张量分别保余极限，便进一步得到
 
 $$
-\mathbb T_A(M)\simeq
-\mathbb T_A(M_-)\otimes^{\mathbb L}_{\mathbb T_A(C)}\mathbb T_A(M_+).
+\mathbb U_A(M)\simeq
+\mathbb U_A(M_-)\otimes^{\mathbb L}_{\mathbb U_A(C)}\mathbb U_A(M_+).
 $$
 
 两种单纯图分别增广到同一个全局对象。这里证明的是实现后的比较，未断言两个图逐层等价。

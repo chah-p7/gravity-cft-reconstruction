@@ -40,14 +40,14 @@ $$
 
 $$
 \begin{aligned}
-\mathbb T_{X/S}(M)&=p_!^{\rm pro}W_X(M),\\
+\mathbb U_{X/S}(M)&=p_!^{\rm pro}W_X(M),\\
 \mathbb H_{\rm Ward}(M;V)
 &=\operatorname{RHom}_{\mathcal Q_X}(W_X(M),p^*V),\\
-H^a_{\rm Ward}(M;V)&=\pi_0\operatorname{Map}_{\mathcal P_S}(\mathbb T_{X/S}(M),V[a]).
+H^a_{\rm Ward}(M;V)&=\pi_0\operatorname{Map}_{\mathcal P_S}(\mathbb U_{X/S}(M),V[a]).
 \end{aligned}
 $$
 
-$\operatorname{RHom}$ 在此为 $k$ 线性映射复形，$V$ 按常 Pro 对象嵌入。对于一般 Pro 对象不先取逆极限再对偶。若 $\mathbb T=\{T_\alpha\}$，映入常目标时取各 $\operatorname{RHom}(T_\alpha,V)$ 的过滤余极限。
+$\operatorname{RHom}$ 在此为 $k$ 线性映射复形，$V$ 按常 Pro 对象嵌入。对于一般 Pro 对象不先取逆极限再对偶。若 $\mathbb U=\{\mathbb U_\alpha\}$，映入常目标时取各 $\operatorname{RHom}(\mathbb U_\alpha,V)$ 的过滤余极限。
 
 ### 定理 1　余表示、基变换和系数的唯一性
 
@@ -55,7 +55,7 @@ $\operatorname{RHom}$ 在此为 $k$ 线性映射复形，$V$ 按常 Pro 对象�
 
 $$
 \boxed{
-\operatorname{Map}_{\mathcal P_S}(\mathbb T_{X/S}(M),V)\simeq
+\operatorname{Map}_{\mathcal P_S}(\mathbb U_{X/S}(M),V)\simeq
 \mathcal W(M;V)
 }
 $$
@@ -124,7 +124,7 @@ $$
 逆函子由下式给出
 
 $$
-\mathbb T_\rho(M)=
+\mathbb U_\rho(M)=
 \operatorname*{colim}_{(U\hookrightarrow M)\in(\mathcal D_n)_{/M}}\rho(U).
 $$
 
@@ -132,7 +132,7 @@ $$
 
 $$
 \operatorname{Map}_{\operatorname{Fun}(\mathcal M_n,\mathcal V)}
-(\mathbb T_\rho,\mathbb T_\sigma)
+(\mathbb U_\rho,\mathbb U_\sigma)
 \simeq
 \operatorname{Map}_{\operatorname{Fun}(\mathcal D_n,\mathcal V)}
 (\rho,\sigma).
@@ -145,7 +145,7 @@ Y(M)=\operatorname*{colim}_{U\hookrightarrow M}y(U)
 \simeq\operatorname{Emb}^{\rm fr}(-,M)|_{\mathcal D_n}.
 $$
 
-第二个识别来自预层的元素范畴与 Yoneda 稠密性。$Y$ 是强幺半函子。故其张量切除中的双边 bar 第 $q$ 项恰好为 $Y(M_-\sqcup C^{\sqcup q}\sqcup M_+)$。因预层的自由余完备性，$\rho$ 唯一延拓为保余极限的 $\bar\rho:\mathcal P(\mathcal D_n)\to\mathcal V$。对上式作用 $\bar\rho$，它保几何实现。于是 $\mathbb T_\rho=\bar\rho Y$ 满足领圈切除。这里没有假定 $\bar\rho$ 保卷积。
+第二个识别来自预层的元素范畴与 Yoneda 稠密性。$Y$ 是强幺半函子。故其张量切除中的双边 bar 第 $q$ 项恰好为 $Y(M_-\sqcup C^{\sqcup q}\sqcup M_+)$。因预层的自由余完备性，$\rho$ 唯一延拓为保余极限的 $\bar\rho:\mathcal P(\mathcal D_n)\to\mathcal V$。对上式作用 $\bar\rho$，它保几何实现。于是 $\mathbb U_\rho=\bar\rho Y$ 满足领圈切除。这里没有假定 $\bar\rho$ 保卷积。
 
 对穷尽，在一个 $r$ 盘系上检验 $Y$ 即可。标架盘嵌入空间由有序构型空间计算，取中心和标架导数，缩小源盘得到等价的芽模型，标架使线性标架选择的同伦纤维可缩。任意紧参数族的有限构型都落在某个 $M_i$ 中，同伦也一样。因此 $\operatorname{colim}_iY(M_i)\simeq Y(M)$，再作用 $\bar\rho$。局部归一化由 $j$ 全忠实得到。
 
@@ -163,16 +163,16 @@ $$
 
 $$
 \rho_A(U)=p_!^{\rm pro}(A(U)),\qquad
-\mathbb T_{X/S}(M;A)=p_!^{\rm pro}\left(\int_M A\right).
+\mathbb U_{X/S}(M;A)=p_!^{\rm pro}\left(\int_M A\right).
 $$
 
 于是
 
 $$
 \boxed{
-\mathbb T_{X/S}(M;A)
+\mathbb U_{X/S}(M;A)
 \simeq\operatorname*{colim}_{U\hookrightarrow M} \rho_A(U)
-\simeq\mathbb T_{\rho_A}(M).
+\simeq\mathbb U_{\rho_A}(M).
 }
 $$
 
@@ -180,7 +180,7 @@ $$
 
 $$
 \boxed{
-\mathbb T_{X/S}(M;A)
+\mathbb U_{X/S}(M;A)
 \simeq
 \left|[q]\mapsto
 p_!^{\rm pro}\left(E_-\otimes B^{\otimes q}\otimes E_+\right)
@@ -194,7 +194,7 @@ $$
 
 $$
 \boxed{
-\mathbb T_{X/S}(M;A)\simeq
+\mathbb U_{X/S}(M;A)\simeq
 \operatorname*{colim}_{D\hookrightarrow M}
 \operatorname*{colim}_{U\to X}
 \operatorname*{colim}_{P\to A(D)|_U}
@@ -208,28 +208,28 @@ $$
 
 $$
 \iota_e:A(D)\longrightarrow \int_M A,\qquad
-j_e:\rho_A(D)\longrightarrow\mathbb T_{X/S}(M;A).
+j_e:\rho_A(D)\longrightarrow\mathbb U_{X/S}(M;A).
 $$
 
-任意相容的 $V$ 值线性取值都唯一到可缩选择地分解为 $j_e$ 后接同一个 $\lambda:\mathbb T_{X/S}(M;A)\to V$，这里相容性要求作用在全部盘系上。对 $S=X=*$ 上集中在零次的普通结合代数和标准标架圆周，单区间的 $\iota_e$ 就是 $a\mapsto a\in C_0(A)$。一条将两个有序插入绕过切口的链给出
+任意相容的 $V$ 值线性取值都唯一到可缩选择地分解为 $j_e$ 后接同一个 $\lambda:\mathbb U_{X/S}(M;A)\to V$，这里相容性要求作用在全部盘系上。对 $S=X=*$ 上集中在零次的普通结合代数和标准标架圆周，单区间的 $\iota_e$ 就是 $a\mapsto a\in C_0(A)$。一条将两个有序插入绕过切口的链给出
 
 $$
 b(a_0\otimes a_1)=a_0a_1-a_1a_0,
-\qquad H_0(\mathbb T(S^1;A))=A/[A,A].
+\qquad H_0(\mathbb U(S^1;A))=A/[A,A].
 $$
 
 因此普通迹来自零次商，高次链记录这些关系的相容同伦。圆周闭合的普遍性属于整族插入映射。附加旋转等变性后才出现下文的循环版本。
 
 **三条推论。**
 
-1. 若 $A$ 为 $E_1$ 代数，采用标准标架圆周 [2, 定理 3.19]，则 $\mathbb T_{X/S}(S^1;A)\simeq p_!^{\rm pro}\mathbb{HH}_X(A)$。给切口单独指定双模 $N$ 时，闭合的系数模型为 $p_!^{\rm pro}(N\otimes_{A^e}^{\mathbb L} A)$。后一式要求真的有这个双模，普通带系数的链未必有旋转作用。
+1. 若 $A$ 为 $E_1$ 代数，采用标准标架圆周 [2, 定理 3.19]，则 $\mathbb U_{X/S}(S^1;A)\simeq p_!^{\rm pro}\mathbb{HH}_X(A)$。给切口单独指定双模 $N$ 时，闭合的系数模型为 $p_!^{\rm pro}(N\otimes_{A^e}^{\mathbb L} A)$。后一式要求真的有这个双模，普通带系数的链未必有旋转作用。
 2. 对带给定圆周作用的 $C$ 及平凡目标，$\operatorname{Map}_{S^1}(C,\operatorname{triv}V)\simeq\operatorname{Map}(C_{hS^1},V)$。反向的等变映射满足 $\operatorname{Map}_{S^1}(\operatorname{triv}V,C)\simeq\operatorname{Map}(V,C^{hS^1})$。普通 Hochschild 链上的这两种构造分别给循环链和负循环链 [4]。轨道可在 Pro 推前前后交换，不动点一般不能这样交换。
-3. 对满足标准乘积推前假设的有限型标架乘积 $M\times N$，令 $A_N(U)=\int_{U\times N} A$。则 $\mathbb T_{X/S}(M\times N;A)\simeq p_!^{\rm pro}\int_M A_N$。这是 [2] 命题 3.23 的应用。它不同于把两个独立计算的万有迹直接相乘。
+3. 对满足标准乘积推前假设的有限型标架乘积 $M\times N$，令 $A_N(U)=\int_{U\times N} A$。则 $\mathbb U_{X/S}(M\times N;A)\simeq p_!^{\rm pro}\int_M A_N$。这是 [2] 命题 3.23 的应用。它不同于把两个独立计算的万有迹直接相乘。
 
 **接入 BV。** 若给定盘系上的 $BD_0$ 代数图 $\mathcal B$，其底层量子复形由不交运算组成盘代数 $A$，则把 $p$ 取在 $k[\hbar]$ 上，在严格代数性模型下还可写成
 
 $$
-\mathbb T_{X/S}(M;\mathcal B)
+\mathbb U_{X/S}(M;\mathcal B)
 \simeq
 \left|[q]\mapsto
 \operatorname*{colim}_{U\hookrightarrow M}
@@ -244,7 +244,7 @@ $$
 ### 3.1 对偶的 Ward 上同调公理及计算
 
 对任意 $\rho:\mathcal D_n\to\mathcal P_S$ 定义
-$\mathbb H_\rho(M;V)=\operatorname{RHom}_{\mathcal P_S}(\mathbb T_\rho(M),V)$。对常目标按第 1 节的过滤余极限取值。该理论有以下性质。
+$\mathbb H_\rho(M;V)=\operatorname{RHom}_{\mathcal P_S}(\mathbb U_\rho(M),V)$。对常目标按第 1 节的过滤余极限取值。该理论有以下性质。
 
 1. **系数正合性。** 对 $V$ 的余纤维序列得到上同调长正合列。对联合盘系函子的逐点余纤维序列也得到长正合列，方向反转。这后一项针对线性盘系数据，对代数范畴中的推出图需另行检验底层线性图是否正合。
 2. **相对上同调。** 对标架嵌入 $L\hookrightarrow M$，定义 $\mathbb H_\rho(M,L;V)=\operatorname{fib}(\mathbb H_\rho(M;V)\to\mathbb H_\rho(L;V))$。对 $J\hookrightarrow L\hookrightarrow M$，依次得到 $\mathbb H_\rho(M,L;V)\to\mathbb H_\rho(M,J;V)\to\mathbb H_\rho(L,J;V)$ 的纤维序列。
@@ -309,7 +309,7 @@ $$
 
 $$
 \boxed{
-\mathbb T_{BG/k}(S^1;A)
+\mathbb U_{BG/k}(S^1;A)
 \simeq k\oplus
 \bigoplus_{r\ge1}
 \left(W_{2r}[2r-1]\oplus W_{2r}[2r]\right).
@@ -343,7 +343,7 @@ $$
 
 $$
 \boxed{
-\mathbb T_{BG/k}(S^1;A)_{hS^1}
+\mathbb U_{BG/k}(S^1;A)_{hS^1}
 \simeq
 \bigoplus_{j\ge0}k[2j]\oplus
 \bigoplus_{r\ge1}W_{2r}[2r-1].
@@ -588,7 +588,7 @@ $$
 
 $$
 \boxed{
-\mathbb T^{\rm conf}_{Y/S}(K)=r_!^{\rm pro}K
+\mathbb U^{\rm conf}_{Y/S}(K)=r_!^{\rm pro}K
 \simeq
 \operatorname*{colim}_{I\in\mathrm{Fin}_{\rm surj}^{op}}
 (r_I)_!^{\rm pro}K_I ,
@@ -598,10 +598,10 @@ $$
 其中 $r_I:Y_S^I\to S$。若 $U_\bullet$ 是 $Y$ 的有效满射图册的 Čech 神经，则
 
 $$
-\mathbb T^{\rm conf}_{Y/S}(K)
+\mathbb U^{\rm conf}_{Y/S}(K)
 \simeq
 \left|[q]\mapsto
-\mathbb T^{\rm conf}_{U_q/S}
+\mathbb U^{\rm conf}_{U_q/S}
 \big(K|_{\mathcal R_S(U_q)}\big)\right|.
 $$
 
@@ -615,7 +615,7 @@ $$
 
 ### 9.1 两种独立的障碍
 
-**全局迹的比较。** 给定独立的全局候选 $F$ 和全部盘系上的变换 $\rho\to j^*F$，由伴随得到 $\alpha:\mathbb T_\rho\to F$。在稳定目标里定义
+**全局迹的比较。** 给定独立的全局候选 $F$ 和全部盘系上的变换 $\rho\to j^*F$，由伴随得到 $\alpha:\mathbb U_\rho\to F$。在稳定目标里定义
 
 $$
 \mathbb O(M)=\operatorname{cofib}(\alpha_M).
@@ -623,16 +623,16 @@ $$
 
 若两侧都满足定理 2 的切除和连续性，则 $\mathbb O$ 也满足它们，因为几何实现和穷尽余极限在稳定范畴中保持余纤维。只要在所有有限盘系上障碍消失，便在所有流形上消失。对 Weiss 模型可将盘系换成第 6 节的基底。若模型不满足切除，余纤维仍能检验给定比较，但不再能仅从盘上检验推断全局。
 
-**特定物理态的存在。** 固定目标 $V$ 和一个归一化条件。把单位插入或其他已知取值写为 $i:K\to\mathbb T$ 与 $\nu:K\to V$。在背景存在时，$K$ 可取投影后的空配置值，它不必等于 $k$。令 $C=\operatorname{cofib}(i)$。则全体满足条件的取值形成空间
+**特定物理态的存在。** 固定目标 $V$ 和一个归一化条件。把单位插入或其他已知取值写为 $i:K\to\mathbb U$ 与 $\nu:K\to V$。在背景存在时，$K$ 可取投影后的空配置值，它不必等于 $k$。令 $C=\operatorname{cofib}(i)$。则全体满足条件的取值形成空间
 
 $$
 \mathcal N_\nu=\operatorname{hofib}_\nu
 \left(
-\operatorname{Map}(\mathbb T,V)\to\operatorname{Map}(K,V)
+\operatorname{Map}(\mathbb U,V)\to\operatorname{Map}(K,V)
 \right).
 $$
 
-由纤维序列 $K\to\mathbb T\to C\xrightarrow{\delta} K[1]$，
+由纤维序列 $K\to\mathbb U\to C\xrightarrow{\delta} K[1]$，
 
 $$
 \boxed{

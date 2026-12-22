@@ -76,8 +76,8 @@ $$
 在线性部分选择容许所需余极限的稳定无穷范畴 $\mathcal C$。设 $B:I\to\mathcal C$ 是给定的插入与关系图。将多输入的张量积列为图中的对象，先保留线性约束。定义
 
 $$
-\mathbb T=\operatorname*{colim}_{i\in I} B_i,\qquad
-\operatorname{Map}(\mathbb T,R)
+\mathbb U=\operatorname*{colim}_{i\in I} B_i,\qquad
+\operatorname{Map}(\mathbb U,R)
 \simeq\lim_{i\in I^{op}}\operatorname{Map}(B_i,R).
 $$
 

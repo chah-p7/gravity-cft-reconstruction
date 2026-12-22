@@ -15,10 +15,10 @@
 
 ## 1　真正的延拓问题
 
-设 $\mathcal T$ 是带有联合插入、Ward 关系及相容同伦的万有迹复形。一个线性取值是 $\lambda:\mathcal T\to k$。零映射永远存在。物理上往往已经指定了部分振幅，要求在真空、边界或较低阶数据上保持这些值。记指定部分为
+设 $\mathbb U$ 是带有联合插入、Ward 关系及相容同伦的万有迹复形。一个线性取值是 $\lambda:\mathbb U\to k$。零映射永远存在。物理上往往已经指定了部分振幅，要求在真空、边界或较低阶数据上保持这些值。记指定部分为
 
 $$
-J\xrightarrow{u}\mathcal T,\qquad a:J\to k.
+J\xrightarrow{u}\mathbb U,\qquad a:J\to k.
 $$
 
 例如要求真空归一化时，取 $J=k$，$u(1)=\mathbf1$，$a=\mathrm{id}_k$。$u$ 本身必须是相干的闭插入。写
@@ -33,9 +33,9 @@ $$
 定义
 
 $$
-\mathcal Z_a(\mathcal T)=
+\mathcal Z_a(\mathbb U)=
 \operatorname{hofib}_{a}\left(
-\operatorname{Map}(\mathcal T,k)\longrightarrow\operatorname{Map}(J,k)
+\operatorname{Map}(\mathbb U,k)\longrightarrow\operatorname{Map}(J,k)
 \right).
 $$
 
@@ -48,9 +48,9 @@ o(a)=[C\longrightarrow J[1]\xrightarrow{a[1]}k[1]]
 }
 $$
 
-其消失等价于 $\mathcal Z_a(\mathcal T)$ 非空。选一个解后，此空间等价于 $\operatorname{Map}(C,k)$。因此解的同伦类是 $H^0\mathcal W$ 上的挠集，在任一解处 $\pi_i=H^{-i}\mathcal W$，$i\ge1$。
+其消失等价于 $\mathcal Z_a(\mathbb U)$ 非空。选一个解后，此空间等价于 $\operatorname{Map}(C,k)$。因此解的同伦类是 $H^0\mathcal W$ 上的挠集，在任一解处 $\pi_i=H^{-i}\mathcal W$，$i\ge1$。
 
-**证明。** 对余纤维三角 $J\to\mathcal T\to C\to J[1]$ 施加 $\mathbf R\operatorname{Hom}(-,k)$。长正合列中 $[a]$ 的连接像即所写障碍。取映射空间的同伦纤维同时保留延拓与指定相容同伦。用一个解平移到零纤维得到余下断言。证毕。
+**证明。** 对余纤维三角 $J\to\mathbb U\to C\to J[1]$ 施加 $\mathbf R\operatorname{Hom}(-,k)$。长正合列中 $[a]$ 的连接像即所写障碍。取映射空间的同伦纤维同时保留延拓与指定相容同伦。用一个解平移到零纤维得到余下断言。证毕。
 
 在普通 $D(k)$ 中，任意向量空间短正合列分裂，故
 
@@ -58,13 +58,13 @@ $$
 H^j\mathcal W=\operatorname{Hom}_k(H^{-j}(C),k).
 $$
 
-归一化解存在当且仅当 $[\mathbf1]\ne0\in H^0(\mathcal T)$。若单位为边界，闭泛函必须杀死它。反之可在零次上同调上扩充单位成一组基并定义泛函。这个结论对无限维代数向量空间也成立，但没有推出连续性、局域性或正性。对于连续对偶、同变对象或层，必须在相应目标中计算导出 Hom。
+归一化解存在当且仅当 $[\mathbf1]\ne0\in H^0(\mathbb U)$。若单位为边界，闭泛函必须杀死它。反之可在零次上同调上扩充单位成一组基并定义泛函。这个结论对无限维代数向量空间也成立，但没有推出连续性、局域性或正性。对于连续对偶、同变对象或层，必须在相应目标中计算导出 Hom。
 
 还要区分归一化期望与原始配分函数。对给定时空 $M$，未归一化振幅可能满足 $\lambda_M(\mathbf1)=Z(M)$，甚至可能为零。通常只有空时空的单位先被规定为一。对每个 $M$ 都规定归一化会丢掉整体真空因子。
 
 ## 2　把路径积分看成逐阶取值的提升
 
-令 $R=k[[\hbar]]$，$R_n=R/(\hbar^{n+1})$。设 $J_R\to\mathcal T_R$ 是给定的量子族，部分取值 $a_R:J_R\to R$ 已指定。下标 $n$ 表示与 $R_n$ 作导出张量，特别地 $0$ 表示经典约化。置 $C_R=\operatorname{cofib}(J_R\to\mathcal T_R)$。先固定经典取值和它对 $a_0$ 的相容同伦。
+令 $R=k[[\hbar]]$，$R_n=R/(\hbar^{n+1})$。设 $J_R\to\mathbb U_\hbar$ 是给定的量子族，部分取值 $a_R:J_R\to R$ 已指定。下标 $n$ 表示与 $R_n$ 作导出张量，特别地 $0$ 表示经典约化。置 $C_R=\operatorname{cofib}(J_R\to\mathbb U_\hbar)$。先固定经典取值和它对 $a_0$ 的相容同伦。
 
 ### 定理 2　逐阶障碍及自动提升的情形
 
@@ -80,7 +80,7 @@ $$
 
 消失时，提升的同伦类受同一复形的 $H^0$ 张量该理想自由传递作用。更高自同伦由负次上同调给出。
 
-**证明。** 在 $D(R)$ 内记 $A_n=\mathbf R\operatorname{Hom}_R(\mathcal T_R,R_n)$，$B_n=\mathbf R\operatorname{Hom}_R(J_R,R_n)$。提升等于把指定点提升过
+**证明。** 在 $D(R)$ 内记 $A_n=\mathbf R\operatorname{Hom}_R(\mathbb U_\hbar,R_n)$，$B_n=\mathbf R\operatorname{Hom}_R(J_R,R_n)$。提升等于把指定点提升过
 
 $$
 A_{n+1}\longrightarrow A_n\times^h_{B_n} B_{n+1}.
@@ -96,7 +96,7 @@ $$
 
 右边杀死单位且对 $D_0$ 闭。这由低阶方程及 $D^2=0$ 展开得到。在商掉单位的对偶复形中，它的类就是障碍，整体符号随连接映射的约定而定。第一阶在 $D_0$ 闭的 $x$ 上检测 $\lambda_0(D_1x)$。
 
-**推论。** 若 $H^{-1}(C_0)=0$，每个已指定的经典相对取值均可提升到所有阶。特别地，若 $\mathcal T_0$ 真的是集中在零次的非零含幺代数的消解，且单位类非零，则归一化取值没有逐阶线性障碍。这不要求相互作用很小，也不要求场空间有限维。所需前提是量子族本身已存在。若另有 $H^0(C_0)=0$，固定前一阶后，下一阶提升的同伦类唯一。若 $\mathbf R\operatorname{Hom}(C_0,k)$ 在全部非正次数也无上同调，则逐阶选择空间可缩。
+**推论。** 若 $H^{-1}(C_0)=0$，每个已指定的经典相对取值均可提升到所有阶。特别地，若 $\mathbb U_0$ 真的是集中在零次的非零含幺代数的消解，且单位类非零，则归一化取值没有逐阶线性障碍。这不要求相互作用很小，也不要求场空间有限维。所需前提是量子族本身已存在。若另有 $H^0(C_0)=0$，固定前一阶后，下一阶提升的同伦类唯一。若 $\mathbf R\operatorname{Hom}(C_0,k)$ 在全部非正次数也无上同调，则逐阶选择空间可缩。
 
 ### 2.1 局部没有障碍而全局有障碍
 
@@ -105,7 +105,7 @@ $$
 有对称性的万有迹为同伦余不变量，可由群环的两项自由消解写成
 
 $$
-\mathcal T_R=
+\mathbb U_\hbar=
 [\,R[x]^\wedge\xrightarrow{g-1}R[x]^\wedge\,]
 \qquad (\deg=-1,0).
 $$
@@ -114,7 +114,7 @@ $$
 
 ### 2.2 直接在 Hochschild 链上看到同一障碍
 
-设算符代数的有序生成元满足 $px-xp=\hbar\mathbf1$，取其 $\hbar$ 进完成的代数 $A_\hbar$。按有序单项式的 PBW 基，它是 $k[x,p]$ 的形式变形。令 $\mathcal T_R$ 为相对 $R$ 的完成 Hochschild 链，链次数一写作上链次数 $-1$。则
+设算符代数的有序生成元满足 $px-xp=\hbar\mathbf1$，取其 $\hbar$ 进完成的代数 $A_\hbar$。按有序单项式的 PBW 基，它是 $k[x,p]$ 的形式变形。令 $\mathbb U_\hbar$ 为相对 $R$ 的完成 Hochschild 链，链次数一写作上链次数 $-1$。则
 
 $$
 b(p\otimes x)=px-xp=\hbar\mathbf1 .
@@ -122,14 +122,14 @@ $$
 
 经典时原点取值是归一化迹，量子化后没有 $R$ 线性的归一化循环迹。这个计算只用一个 Hochschild 边界。物理真空期望常满足指定的有序插入关系，未必满足任意两个算子的循环交换。若换成普通 Hochschild 链，可能已经把不适用的条件放进了源。
 
-上述所有 $\operatorname{Map}$ 都指线性映射空间。若要求角色 $\mathcal T\to k$ 保乘法，应在代数范畴中工作，通常另有余切复形给出的变形理论。若要求反射正性，需要实结构、反射和一个正锥。单独指定代数闭域或特征零不能规定这些条件。
+上述所有 $\operatorname{Map}$ 都指线性映射空间。若要求角色 $\mathbb U\to k$ 保乘法，应在代数范畴中工作，通常另有余切复形给出的变形理论。若要求反射正性，需要实结构、反射和一个正锥。单独指定代数闭域或特征零不能规定这些条件。
 
 ## 3　消解、相干余端与带系数 Hochschild 链
 
 给定小的局域插入范畴 $\mathcal C$、左模 $F$ 与右模 $W$。前者容纳局域算符及其关系，后者描述背景、支撑与允许的嵌入。定义
 
 $$
-\mathbb T_W(F)=\int^{c\in\mathcal C}_{\mathbb L}W(c)\otimes F(c)
+\mathbb U_W(F)=\int^{c\in\mathcal C}_{\mathbb L}W(c)\otimes F(c)
 \simeq |\,\operatorname{Bar}_\bullet(W,\mathcal C,F)\,|.
 $$
 
@@ -143,7 +143,7 @@ $$
 令 $M(c,d)=W(c)\otimes F(d)$。带系数 Hochschild 链的第 $p$ 层正是在这条链的两端放入 $M(c_p,c_0)$。两个端面分别作用于 $W,F$，内部面作复合，退化插入单位，带分次交换符号。于是
 
 $$
-\boxed{\mathbb T_W(F)\simeq \mathbb{HH}(\mathcal C;W\boxtimes F).}
+\boxed{\mathbb U_W(F)\simeq \mathbb{HH}(\mathcal C;W\boxtimes F).}
 $$
 
 这是带指定系数的比较。它不把任意 BV 理论等同于某个独立给定的结合代数的普通 Hochschild 同调，也没有自动加入圆周等变结构。一般的无穷范畴版本直接使用导出余端。若 $W$ 是空间值预层，先作自由线性化。
@@ -154,14 +154,14 @@ $$
 
 $$
 \boxed{
-\left|\mathbb T_W(P_\bullet)\right|
+\left|\mathbb U_W(P_\bullet)\right|
 \simeq
-\mathbb T_W(|P_\bullet|)
-\simeq\mathbb T_W(F).
+\mathbb U_W(|P_\bullet|)
+\simeq\mathbb U_W(F).
 }
 $$
 
-若 $P\to F$ 已经是对象逐点的拟同构，直接得到 $\mathbb T_W(P)\simeq\mathbb T_W(F)$。比较若保留 $J$ 及指定部分取值，则定理 1、2 的延拓空间、障碍类及全部高阶同伦一并保留。
+若 $P\to F$ 已经是对象逐点的拟同构，直接得到 $\mathbb U_W(P)\simeq\mathbb U_W(F)$。比较若保留 $J$ 及指定部分取值，则定理 1、2 的延拓空间、障碍类及全部高阶同伦一并保留。
 
 **证明。** 取插入 bar 次数 $p$ 与消解次数 $q$ 构成的双单纯图。张量分别保余极限，两个方向的实现都计算共同的导出余极限。先沿 $q$ 实现用消解，先沿 $p$ 实现得每层的万有迹。相干性来自余极限泛性质，任意有限个消解方向同理。相对结论由余纤维和导出 Hom 的自然性得到。证毕。
 
@@ -288,16 +288,16 @@ $\mathcal D_{S_0}(e^F)=e^F(\alpha+sF+\hbar\Delta F+\frac{\hbar}{2}\{F,F\})$
 
 $$
 \Phi_R:(B[[\hbar]],\mathcal D_{S_0})
-\longrightarrow\mathbf R\operatorname{Hom}_R(\mathcal T_R,R),
+\longrightarrow\mathbf R\operatorname{Hom}_R(\mathbb U_\hbar,R),
 \qquad \varepsilon_R=u_R^*\Phi_R .
 $$
 
-令 $w_0$ 为已选的闭密度模 $\hbar$，满足 $\varepsilon_0(w_0)=1$。若 $\Phi_0$ 在经典约化上是拟同构，则给定 $w_0$ 后，所有阶的归一化密度提升与 $\Phi_0(w_0)$ 的归一化取值提升具有等价的同伦空间。证明是逐阶取相对纤维，再对完备塔取极限。具体地，$R_n$ 有两项有限自由消解，故即使 $\mathcal T_R$ 不完美，仍有
+令 $w_0$ 为已选的闭密度模 $\hbar$，满足 $\varepsilon_0(w_0)=1$。若 $\Phi_0$ 在经典约化上是拟同构，则给定 $w_0$ 后，所有阶的归一化密度提升与 $\Phi_0(w_0)$ 的归一化取值提升具有等价的同伦空间。证明是逐阶取相对纤维，再对完备塔取极限。具体地，$R_n$ 有两项有限自由消解，故即使 $\mathbb U_\hbar$ 不完美，仍有
 
 $$
-\mathbf R\operatorname{Hom}_R(\mathcal T_R,R)\otimes_R^{\mathbb L} R_n
+\mathbf R\operatorname{Hom}_R(\mathbb U_\hbar,R)\otimes_R^{\mathbb L} R_n
 \simeq
-\mathbf R\operatorname{Hom}_{R_n}(\mathcal T_n,R_n).
+\mathbf R\operatorname{Hom}_{R_n}(\mathbb U_n,R_n).
 $$
 
 两侧都由对 $\hbar^{n+1}$ 取余纤维计算。$\Phi_0$ 为等价则各阶比较由有限过滤归纳为等价，并且与评价映射交换。因而定理 2 的障碍在密度模型中可直接计算为对任一归一化提升 $\widetilde w$ 施加 $\mathcal D_{S_0}$ 后取下一阶。若只允许局域对数反项，这个结论限于相应子问题，需要证明解的对数仍在允许类中。
@@ -311,9 +311,9 @@ $$
 设 $M$ 是第二可数光滑流形，$\mathcal B$ 是有限个不交坐标球之并组成的满子范畴，含空开集。$B(U)$ 由独立的 BV 构造给出，开集包含对应推前。只从小区域算符定义
 
 $$
-\mathbb T_B(U)=
+\mathbb U_B(U)=
 \operatorname*{colim}_{W\in\mathcal B,\ W\subset U}B(W),
-\qquad \eta_U:\mathbb T_B(U)\to B(U).
+\qquad \eta_U:\mathbb U_B(U)\to B(U).
 $$
 
 这里索引为开集包含偏序。Weiss 覆盖要求每个有限点集同时包含于一个成员，空点集也计算在内。若 $B$ 满足 Weiss 同伦余下降，则 $\eta_U$ 为等价。事实上 $\operatorname{Map}(B(-),R)$ 对任意目标 $R$ 是空间值层。每个有限配置都能取两两不交的小球邻域，在有限交中同样能这样做，故 $\mathcal B$ 是这套拓扑的基底。层的基底比较与 Yoneda 给出

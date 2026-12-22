@@ -211,7 +211,7 @@ $$
 一套联合盘数据是一个函子 $\rho:\mathcal D_n\to\mathcal V$。定义
 
 $$
-\mathbb T_\rho(M)=(\operatorname{Lan}_j\rho)(M)
+\mathbb U_\rho(M)=(\operatorname{Lan}_j\rho)(M)
 =\operatorname*{colim}_{D\hookrightarrow M}\rho(D).
 $$
 
@@ -286,7 +286,7 @@ $$
 **定义 5.1**　称余表示上述映射空间的对象为相对万有迹
 
 $$
-\mathbb T_{X/S}(M)=p_!^{\rm pro}W_X(M)
+\mathbb U_{X/S}(M)=p_!^{\rm pro}W_X(M)
 \in\operatorname{Pro}(\mathcal Q_S).
 $$
 
@@ -295,7 +295,7 @@ $$
 $$
 \boxed{
 \operatorname{Map}_{\operatorname{Pro}(\mathcal Q_S)}
-(\mathbb T_{X/S}(M),V)
+(\mathbb U_{X/S}(M),V)
 \simeq\operatorname{Map}_X(W_X(M),p^*V).
 }
 $$
@@ -325,7 +325,7 @@ $$
 所以，背景上的盘代数 $A$ 给出的缝合公式是
 
 $$
-\mathbb T_{X/S}(M;A)\simeq
+\mathbb U_{X/S}(M;A)\simeq
 \left|[q]\longmapsto
 p_!^{\rm pro}(E_-\otimes B^{\otimes q}\otimes E_+)\right|.
 $$
@@ -396,7 +396,7 @@ $$
 
 当 $Z(M)$ 可逆时，第二式除以第一式得到归一化关联函数。第 6.2 节已经把空插入的值规定为一，因此不能从该递推中再读出未归一化的高斯行列式因子。若存在反常线，答案还可能是线中的元素。
 
-**命题 6.4　归一化障碍。** 设 $i:K_0\to\mathbb T$ 给出指定插入，要求取值在其上等于 $\nu:K_0\to V$。记 $C=\operatorname{cofib}(i)$，连接态射为 $\delta:C\to K_0[1]$。则提升存在当且仅当
+**命题 6.4　归一化障碍。** 设 $i:K_0\to\mathbb U$ 给出指定插入，要求取值在其上等于 $\nu:K_0\to V$。记 $C=\operatorname{cofib}(i)$，连接态射为 $\delta:C\to K_0[1]$。则提升存在当且仅当
 
 $$
 [\nu[1]\circ\delta]=0
@@ -567,7 +567,7 @@ $$
 |---|---|---|
 | 几何、背景与场 | 局部复形 $\mathcal A(U)$ | 微分平方为零，对称性及局域性 |
 | 分离插入与碰撞规则 | 联合插入图 $E_M$ | 融合、同伦相容、下降 |
-| 相容插入图 | 内部迹 $W_X(M)$ 与相对迹 $\mathbb T_{X/S}(M)$ | 余表示、适用的切除和基变换 |
+| 相容插入图 | 内部迹 $W_X(M)$ 与相对迹 $\mathbb U_{X/S}(M)$ | 余表示、适用的切除和基变换 |
 | 真空、积分或边界条件 | Ward 取值 $\lambda_M$ 及振幅 | 归一化、缝合相容和所需的物理公理 |
 
 **本章的工作定义。** 在已经指定几何类别和允许操作的范围内，一套带取值的局域理论由局部算符系统、相干的联合插入与缝合结构、以及对这些操作相容的物理取值组成。万有迹是从前两项导出的对象。对每个 $M$ 分别选一个零次 Ward 类，还需检查这族选择是否能同时实现对称性、缝合和不交并乘法。

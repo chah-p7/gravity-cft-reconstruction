@@ -29,22 +29,22 @@ $p$ 方向是双边 bar 构造。$q$ 方向的最后一个面把最右端的 $A$
 取 $B=R$，把 $M$ 写成左模 $L$，另一侧为右模 $N$，得到
 
 $$
-\mathbb T_A(N,L)=N\otimes_A^{\mathbb L} L
+\mathbb U_A(N,L)=N\otimes_A^{\mathbb L} L
 \simeq\mathbb{HH}(A,L\otimes N).
 $$
 
 其万有性可直接读出。对任意目标复形 $T$，
 
 $$
-\operatorname{Map}(\mathbb T_A(N,L),T)
+\operatorname{Map}(\mathbb U_A(N,L),T)
 \simeq
 \lim_{[p]\in\Delta}
 \operatorname{Map}(N\otimes A^{\otimes p}\otimes L,T).
 $$
 
-右端记录一个配对、将切口作用从一侧移到另一侧的同伦，以及这些同伦的全部相容性。比如对于零次闭元，长度一的 bar 边界为 $na\otimes l-n\otimes al$。选定标记态 $R\to N$ 与 $R\to L$，分别记为 $n_0,l_0$，插入算子 $a$ 得到长度零链 $n_0\otimes al_0$。此式定义 $A\to\mathbb T_A(N,L)$ 的链映射。它对一般边界态未必消灭 $A$ 的交换子。圆的循环性指带全部标签移动切口的等价。
+右端记录一个配对、将切口作用从一侧移到另一侧的同伦，以及这些同伦的全部相容性。比如对于零次闭元，长度一的 bar 边界为 $na\otimes l-n\otimes al$。选定标记态 $R\to N$ 与 $R\to L$，分别记为 $n_0,l_0$，插入算子 $a$ 得到长度零链 $n_0\otimes al_0$。此式定义 $A\to\mathbb U_A(N,L)$ 的链映射。它对一般边界态未必消灭 $A$ 的交换子。圆的循环性指带全部标签移动切口的等价。
 
-例如 $A=k[x]$，$N=L=k$ 由 $x\mapsto0$ 给出。用乘 $x$ 的两项自由消解可算出 $\mathbb T_A(k,k)\simeq k\oplus k[1]$。只保留普通平衡商就丢掉了负一次上同调。
+例如 $A=k[x]$，$N=L=k$ 由 $x\mapsto0$ 给出。用乘 $x$ 的两项自由消解可算出 $\mathbb U_A(k,k)\simeq k\oplus k[1]$。只保留普通平衡商就丢掉了负一次上同调。
 
 ## 2. 对应哪一种场论公理？
 
@@ -234,7 +234,7 @@ $$
 **定理 5.** 有自然等价
 
 $$
-\mathbb T_A(R,L_W)
+\mathbb U_A(R,L_W)
 \simeq
 \left(L_W\otimes\Lambda(\xi_1,\ldots,\xi_n),
 \sum_i(\hbar\partial_i-\partial_iW)\partial_{\xi_i}\right),

@@ -58,26 +58,26 @@ $$
 
 $$
 \begin{aligned}
-\mathbb T_A(X)&=\bar A(iX)
+\mathbb U_A(X)&=\bar A(iX)
 =\int^{c}\operatorname{Map}_{\mathcal X}(jc,X)\odot A(c),\\
 iR_A(V)(c)&=\operatorname{Map}_{\mathcal V}(A(c),V),\\
-\operatorname{Map}_{\mathcal V}(\mathbb T_A(X),V)
+\operatorname{Map}_{\mathcal V}(\mathbb U_A(X),V)
 &\simeq\operatorname{Map}_{\mathcal X}(X,R_A(V)).
 \end{aligned}
 $$
 
-**证明。** 由预层自由余完备性，$\bar A$ 是沿 $y$ 的唯一保余极限延拓。若 $\bar A$ 反演 $S$，对所有 $V$，预层 $c\mapsto\operatorname{Map}(A(c),V)$ 在 $S$ 上局部，故来自 $R_A(V)\in\mathcal X$。由余端与映射的伴随得到第三式。因此 $\bar A i$ 有右伴随，保余极限，即使 $i$ 本身未必保余极限。再对任意 $F$ 映入 $V$，得 $\mathbb T_A L\simeq\bar A$。反向由 $L$ 反演 $S$ 立即成立。上述构造给出函子范畴的互逆等价 [1]。证毕。
+**证明。** 由预层自由余完备性，$\bar A$ 是沿 $y$ 的唯一保余极限延拓。若 $\bar A$ 反演 $S$，对所有 $V$，预层 $c\mapsto\operatorname{Map}(A(c),V)$ 在 $S$ 上局部，故来自 $R_A(V)\in\mathcal X$。由余端与映射的伴随得到第三式。因此 $\bar A i$ 有右伴随，保余极限，即使 $i$ 本身未必保余极限。再对任意 $F$ 映入 $V$，得 $\mathbb U_A L\simeq\bar A$。反向由 $L$ 反演 $S$ 立即成立。上述构造给出函子范畴的互逆等价 [1]。证毕。
 
-因此给定局部识别后，延拓选择空间可缩。相容变换的高阶同伦与局部数据的相应同伦一致。稳定线性情形，取 $\operatorname{RHom}_{\mathcal V}(\mathbb T_A(X),V)$ 得 Ward 复形。没有指定 $V$ 和其中的取值类时还没有预期值。
+因此给定局部识别后，延拓选择空间可缩。相容变换的高阶同伦与局部数据的相应同伦一致。稳定线性情形，取 $\operatorname{RHom}_{\mathcal V}(\mathbb U_A(X),V)$ 得 Ward 复形。没有指定 $V$ 和其中的取值类时还没有预期值。
 
 **呈现下降与基变换。** 对有效满射 $U\to X$，有
 
 $$
-\mathbb T_A(X)\simeq
-\left|[q]\mapsto \mathbb T_A(U^{\times_X(q+1)})\right|.
+\mathbb U_A(X)\simeq
+\left|[q]\mapsto \mathbb U_A(U^{\times_X(q+1)})\right|.
 $$
 
-在切片无穷拓扑斯中，沿 $X'\to X$ 的拉回保余极限和有限极限，故同一式在拉回后成立。若 $f:\mathcal Y\to\mathcal X$ 是几何态射，则 $\mathbb T_{\mathcal Y}f^*$ 可与 $\mathbb T_{\mathcal X}$ 比较。要给出等价，只需在全部 $jc$ 上给出相干等价，由定理 1 升到全局。这里没有断言迹保持任意拉回，也没有把 Čech 下降自动升级为超下降。
+在切片无穷拓扑斯中，沿 $X'\to X$ 的拉回保余极限和有限极限，故同一式在拉回后成立。若 $f:\mathcal Y\to\mathcal X$ 是几何态射，则 $\mathbb U_{\mathcal Y}f^*$ 可与 $\mathbb U_{\mathcal X}$ 比较。要给出等价，只需在全部 $jc$ 上给出相干等价，由定理 1 升到全局。这里没有断言迹保持任意拉回，也没有把 Čech 下降自动升级为超下降。
 
 **左正合局部化的注意事项。** 若只给了生成左正合局部化的关系 $\Sigma$，仅反演 $\Sigma$ 可能不足。由 [2, 引理 4.3.2、定理 4.3.3]，需检验 $\Sigma$ 中每个映射连同各阶迭代对角沿可表对象的基变换。理由是定理 1 的右伴随预层必须对这整套映射局部。例如有理链函子把 $BC_2\to *$ 送到等价，但其对角沿基点对的拉回为 $C_2\to *$，零次同调维数从二变一。另须区分覆盖箭头 $U\to X$ 与其 Čech 增广 $|U_\bullet|\to X$。下降通常只反演后者。
 
@@ -85,7 +85,7 @@ $$
 
 若直接用拓扑斯的余积表示物理不交并，保余极限的线性迹把初对象送到零复形，而强幺半场论要求空时空给出 $\mathbb C$。两者冲突。
 
-一种兼容方案是在 $\mathcal C$ 上指定几何不交并，在预层上取 Day 卷积 $\star$。假设 $L$ 等价在与任意对象卷积后仍是 $L$ 等价。此条件可在普通局部化生成箭头与可表对象上检验。固定一个可表对象，把另一变量卷积后再施加 $L$，由定理 1 可知该复合反演所有局部化等价。然后利用卷积分别保余极限和可表对象的稠密性。于是局部化继承对称幺半结构 [3]。若 $A$ 强对称幺半且目标张量分别保余极限，则 $\mathbb T_A$ 强对称幺半。证明只需先在两个可表对象上用 $y(c)\star y(d)=y(c\sqcup d)$，再对两变量保余极限延拓。
+一种兼容方案是在 $\mathcal C$ 上指定几何不交并，在预层上取 Day 卷积 $\star$。假设 $L$ 等价在与任意对象卷积后仍是 $L$ 等价。此条件可在普通局部化生成箭头与可表对象上检验。固定一个可表对象，把另一变量卷积后再施加 $L$，由定理 1 可知该复合反演所有局部化等价。然后利用卷积分别保余极限和可表对象的稠密性。于是局部化继承对称幺半结构 [3]。若 $A$ 强对称幺半且目标张量分别保余极限，则 $\mathbb U_A$ 强对称幺半。证明只需先在两个可表对象上用 $y(c)\star y(d)=y(c\sqcup d)$，再对两变量保余极限延拓。
 
 在标架盘站点上，记有限标架盘并及标架嵌入构成的无穷范畴为 $\mathcal D_n$，令 $\mathcal E_M(D)=\operatorname{Emb}^{fr}(D,M)$。几何空对象为 $y(\varnothing)$，它是卷积单位。由 [4] 对 Yoneda 盘代数的领圈切除，标准有限型缝合 $M=M_-\cup_C M_+$ 满足
 
@@ -94,7 +94,7 @@ L\mathcal E_M\simeq
 \left|[q]\mapsto L\mathcal E_{M_-\sqcup C^{\sqcup q}\sqcup M_+}\right|.
 $$
 
-这是先在预层中得到等价，再应用 $L$。这里使用物理流形的几何领圈 $C=N\times\mathbb R$，其模结构可沿领圈方向压缩定义。应用下降后的 $\mathbb T_A$ 给出联合插入的切除。强幺半条件还给出两侧模在领圈代数上的导出张量积。多重相容领圈的缝合由共同多单纯图的迭代实现给出全部次序的相容性。新站点若没有这一几何等价，定理 1 不会单独产生它。
+这是先在预层中得到等价，再应用 $L$。这里使用物理流形的几何领圈 $C=N\times\mathbb R$，其模结构可沿领圈方向压缩定义。应用下降后的 $\mathbb U_A$ 给出联合插入的切除。强幺半条件还给出两侧模在领圈代数上的导出张量积。多重相容领圈的缝合由共同多单纯图的迭代实现给出全部次序的相容性。新站点若没有这一几何等价，定理 1 不会单独产生它。
 
 ## 2　反过来由理论确定覆盖
 
@@ -159,7 +159,7 @@ $$
 在定理 1 中选 $B\in\mathcal X$ 和 $V\in\mathcal V$，设
 
 $$
-K=\operatorname{Map}_{\mathcal V}(\mathbb T_A(B),V)
+K=\operatorname{Map}_{\mathcal V}(\mathbb U_A(B),V)
 \simeq\operatorname{Map}_{\mathcal X}(B,R_A(V)).
 $$
 
@@ -167,13 +167,13 @@ $$
 
 $$
 \mathcal F(M)=\operatorname{Map}_{\mathcal V}
-(\mathbb T_A(M\odot B),V)
+(\mathbb U_A(M\odot B),V)
 \simeq\operatorname{Map}(\Pi_\infty M,K).
 $$
 
 最后的等价由保余极限和映射泛性质给出。$M\odot B$ 是载有参数的几何对象，不等同于第 1 节的盘嵌入预层。$\mathcal F$ 先取相容取值，再沿这些取值积分，所得物理振幅也不等于原复形的维数。
 
-这个有限性假设在特征零线性映射空间中很强。一个复向量空间的加法群若有限就只能为零，因此未加限制的复线性映射空间若 $\pi$ 有限就可缩。非平凡例子可使用空间值迹，或有限域的模谱取值，随后量子态空间再取复数系数。例如 $\mathcal X=\mathcal V=\mathcal S$、$\mathbb T=\mathrm{id}$、$B=*$、$V=K(G,r)$，其中 $G$ 是有限阿贝尔群。另一种直接的盘迹实例在第 3.4 节给出。
+这个有限性假设在特征零线性映射空间中很强。一个复向量空间的加法群若有限就只能为零，因此未加限制的复线性映射空间若 $\pi$ 有限就可缩。非平凡例子可使用空间值迹，或有限域的模谱取值，随后量子态空间再取复数系数。例如 $\mathcal X=\mathcal V=\mathcal S$、$\mathbb U=\mathrm{id}$、$B=*$、$V=K(G,r)$，其中 $G$ 是有限阿贝尔群。另一种直接的盘迹实例在第 3.4 节给出。
 
 ### 定理 4　有限同伦取值产生幺正拓扑场论
 
@@ -326,9 +326,9 @@ $$
 **引理 5.1。** $A$ 在 Weiss 站点满足同伦余下降。故定理 1 给出
 
 $$
-\mathbb T_A:\operatorname{Shv}_\infty(\operatorname{Open}(M),J_{\rm Weiss})
+\mathbb U_A:\operatorname{Shv}_\infty(\operatorname{Open}(M),J_{\rm Weiss})
 \longrightarrow\operatorname{Mod}_{\mathbb C},
-\qquad \mathbb T_A(jU)\simeq A(U).
+\qquad \mathbb U_A(jU)\simeq A(U).
 $$
 
 **证明。** 由 Heisenberg 李代数的 PBW 对称化，作为向量空间函子 $A(U)\simeq\operatorname{Sym}(E(U))$。这个等价对保持对易子配对的线性映射自然。$P$ 在紧支撑光滑函数上单射，因为延零后 Fourier 变换乘以非零多项式为零，在其非零的稠密开集上必为零。于是 $E(U)$ 由两项复形 $[\mathcal D(U)\xrightarrow P\mathcal D(U)]$ 在次数 $-1,0$ 消解。
@@ -615,7 +615,7 @@ $$
 
 ### 定理 7　取值何时给出标量 Wightman 理论
 
-取任意第 1 节的线性迹和一个对象 $B$。记 $D=H^0\mathbb T_A(B)$，取一个次数零的 Ward 泛函诱导的 $\lambda:D\to\mathbb C$。以下是额外的时空输入。设 $D$ 上给定幺星代数结构，以及从 Minkowski 时空 Schwartz 测试函数生成的张量星代数到 $D$ 的满射
+取任意第 1 节的线性迹和一个对象 $B$。记 $D=H^0\mathbb U_A(B)$，取一个次数零的 Ward 泛函诱导的 $\lambda:D\to\mathbb C$。以下是额外的时空输入。设 $D$ 上给定幺星代数结构，以及从 Minkowski 时空 Schwartz 测试函数生成的张量星代数到 $D$ 的满射
 
 $$
 \bigoplus_{r\ge0}\mathcal S(\mathbb R^{1,d-1})^{\otimes_{\rm alg} r}
@@ -662,7 +662,7 @@ $$
 
 ## 8　对 BV 与引力–CFT 计划的含义
 
-若 $B$ 表示背景或场模问题，定理 1 可以把链级 Ward 条件放在映射对象上。假设 $\mathbb T_A(B)$ 已经是选定量子 BV 可观测量复形，微分 $d_{\rm BV}$ 的平方为零。次数零的闭取值在代表元上满足 $\lambda(d_{\rm BV}F)=0$，故下降到上同调。若 $B$ 随背景变化，比较还须对背景箭头及其高阶同伦自然。
+若 $B$ 表示背景或场模问题，定理 1 可以把链级 Ward 条件放在映射对象上。假设 $\mathbb U_A(B)$ 已经是选定量子 BV 可观测量复形，微分 $d_{\rm BV}$ 的平方为零。次数零的闭取值在代表元上满足 $\lambda(d_{\rm BV}F)=0$，故下降到上同调。若 $B$ 随背景变化，比较还须对背景箭头及其高阶同伦自然。
 
 从这个等式到物理理论有两个不同的重构问题。
 
