@@ -4,6 +4,22 @@
 
 Can closed amplitudes recover a unitary field theory and its symmetries? How much of a gravitational bulk survives at the boundary? These notes give a reconstruction argument for a collared bosonic sewing system, a classical gravity comparison and a quantum obstruction. The general equivalence between quantum gravity and full CFT remains open.
 
+## 万有迹、同伦缝合与 BV 对偶
+
+可以从圆周上的算符乘积读起，再按需要进入无穷范畴与分析部分。
+
+| 研究笔记 | 核心问题 |
+|---|---|
+| [万有迹与量子场论](notes/universal-trace-and-qft.md) | 局部插入怎样产生全局取值？附算例和习题 |
+| [同伦缝合与万有迹](notes/homotopy-sewing.md) | 同一条领圈上的匹配、复合和闭合怎样统一计算？ |
+| [万有迹的公理、切除与重构](notes/universal-trace-theory.md) | 在什么条件下，盘上的算符决定全局迹？ |
+| [万有迹的有限探针与手征重构](notes/universal-trace-density.md) | 哪些有限数据决定导出完备化和手征运算？ |
+| [广义无穷拓扑斯上的万有迹与量子场论公理](notes/topos-trace-qft.md) | 何时得到拓扑场论或满足 Wightman 公理的理论？ |
+| [BV 消解与万有迹的障碍理论](notes/interacting-bv-trace.md) | 如何区分量子化、归一化与取值的逐阶提升障碍？ |
+| [从万有迹的导出连续对偶重构 BV 理论](notes/bv-dual-trace-reconstruction.md) | 如何从拉格朗日测试恢复主方程？怎样在无限晶格上检验连续对偶？ |
+
+这组笔记区分几何测试与算符插入两种来源。比较它们时要标明维数移位、定向和完成方式。正性与量子化存在性另有条件。
+
 ## [内禀万有迹与相对 Čech 缝合](notes/intrinsic-sewing.md)
 
 怎样忘掉人工切口，同时保留真实绕数和边界扭转？从标架盘嵌入的构型预层出发，用同伦余端定义万有迹。第 3–4 节证明单切口下降与多切口相容性，第 5–6 节用圆周和环面映射环面区分呈现无关性、领圈切除与物理扭转。
