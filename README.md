@@ -15,6 +15,8 @@ $\mathbb U$ 表示相容线性取值的万有迹。$Z_M$ 是一次具体取值�
 
 ## 先读哪一篇
 
+- **从物理入门**　[切开路径积分以后（18 页讲义）](research/papers/QFT_from_Cuts_zh.pdf) → [Klein–Gordon 场的完整计算](research/papers/KG_Marked_Reconstruction.pdf)。[讲义源码、研究稿与分主题目录](research/README.md)。
+
 - **从例子入门**　[圆周与 Ward 商](proofs/01-local.md) → [高斯和四次势](proofs/02-quantization.md) → [相对迹的圆周算例](proofs/03-relative-trace.md#circle)。
 - **从 BV 积分入手**　直接读[第 3 篇](proofs/03-relative-trace.md)。先看 §2 的余单位，再看 §4 的切口比较。两种证明使用不同输入。
 - **从引力与 CFT 入手**　先算[制备态遗漏的热迹](proofs/05-reconstruction.md)，再看[填充、环与体边比较](proofs/06-gravity.md)。
@@ -30,7 +32,7 @@ $\mathbb U$ 表示相容线性取值的万有迹。$Z_M$ 是一次具体取值�
 | [Ⅴ　逆问题](proofs/05-reconstruction.md) | 制备配对确定最小实现，一次热迹检验是否遗漏态 | 恢复作用量和非可逆态射需要更多输入 |
 | [Ⅵ　引力与全息](proofs/06-gravity.md) | 区分填充与自由环权重，给出形式圆柱判据 | 一般量子引力与完整 CFT 的等价仍是猜想 |
 
-## 本轮结果　相对 BV 迹
+## 相对 BV 迹
 
 取无边界光滑下沉映射 $p:X\to S$。在奇余切丛的半密度模型中，以典范 $\Delta$ 为微分、沿纤维取零截面且支撑对基底适当。半密度复形 $\mathcal C_X$ 与对偶化复形 $\omega_X$ 等价，积分恰由下式表示。
 

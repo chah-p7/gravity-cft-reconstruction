@@ -1,0 +1,265 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\usepackage[margin=26mm,top=26mm,bottom=25mm,headheight=15pt,headsep=13pt]{geometry}
+\usepackage{amsmath,amsthm,unicode-math}
+\setmainfont{Cambria}\setsansfont{Calibri}\setmathfont{Cambria Math}
+\usepackage{xcolor,tikz,fancyhdr,enumitem}
+\definecolor{ink}{HTML}{18334F}
+\definecolor{sea}{HTML}{006961}
+\definecolor{burnt}{HTML}{A54221}
+\usepackage[colorlinks,linkcolor=sea,citecolor=sea,urlcolor=sea,pdftitle={A contact obstruction to the time-slice comparison},pdfauthor={Research note}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{sea}\bfseries AQFT\enspace / \enspace TIME-SLICE LOCALIZATION}
+\fancyhead[R]{\sffamily\small\color{ink}Research note \enspace$\cdot$\enspace 22 December 2026}
+\fancyfoot[L]{\small\sffamily\color{ink}Working draft\enspace / \enspace arXiv:2412.07318v2, Open Problem 5.6}
+\fancyfoot[R]{\sffamily\bfseries\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlist{nosep,leftmargin=1.5em}
+\setlength{\emergencystretch}{2em}
+\newcommand{\Loc}{\mathbf{Loc}^{\mathrm{rc}}}
+\newcommand{\tP}{\mathrm{tP}}
+\newcommand{\W}{W_M}
+\newcommand{\Q}{\mathcal Q_M}
+\newcommand{\OO}{\mathcal O_M}
+\newcommand{\Ch}{\mathbf{Ch}_R}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\HH}{\mathbb{HH}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\secx}[1]{\par{\Large\sffamily\bfseries\color{ink}#1}\par\smallskip}
+\newcommand{\subx}[1]{\par\smallskip{\large\sffamily\bfseries\color{sea}#1}\par}
+\newcommand{\tagline}[1]{\par{\sffamily\bfseries\color{sea}#1}\par}
+\newcommand{\B}{\mathcal B}
+\newcommand{\ii}{\mathrm i}
+\newtheorem*{mainthm}{Theorem}
+\newtheorem*{prop}{Proposition}
+\newtheorem*{lem}{Lemma}
+\raggedbottom
+\begin{document}
+{\LARGE\bfseries\color{ink} A contact obstruction to the time-slice comparison\par}
+{\large\color{sea}Marked relative traces and time-orderable prefactorization algebras\par}
+\smallskip
+\textbf{Abstract.}
+The allowed embeddings in \cite{BCGS} are Cauchy or relatively compact in their target. Two causally disjoint opens can nevertheless have touching closures. We construct a binary operation supported at such a pair. It survives Cauchy localization and disappears under the AQFT comparison. The obstruction occurs in degree zero, even with injective unary maps on a fixed spacetime. We give a separate covariant example, prove that homotopy additivity kills this obstruction and treat dimension one.
+
+\subx{1\quad The precise comparison}
+Use Definitions 2.1, 2.3, 2.15 and 2.18 of \cite{BCGS}. The colors over $M$ are causally convex opens $U\subseteq M$ with $U\to M$ in $\Loc$. In $\tP_M$ an operation $(U_i)\to V$ consists of inclusions in $\Loc$ admitting an order with $J^+_V(U_i)\cap U_j=\varnothing$ for $i<j$. In particular, the input opens are pairwise disjoint. No closure occurs in this disjointness test. Write
+\[
+\Q=\OO[\W^{-1}],\qquad j=L_M\Phi_M:\tP_M\longrightarrow\Q
+\]
+for the comparison of \cite[Prop.\ 5.5 and (5.8)]{BCGS}. Take $R$ a nonzero commutative unital algebra over a field of characteristic zero.
+\begin{mainthm}
+For $m\ge2$ and $M=\mathbb R^{1,m-1}$, the derived restriction along $j$ is not essentially surjective. Thus (5.8) is not a right Quillen equivalence with the stated definitions.
+\end{mainthm}
+The proof uses only the next two pages. Section 4 gives an independent example on all of $\Loc$. These conclusions would also contradict the ordinary comparisons in \cite[Thms.\ 3.3 and 3.4]{BCGS}. Section 5 identifies a specific obstruction to transferring a step from \cite{BPS}.
+
+\subx{Two operations that an AQFT must identify}
+For a spatial unit vector $e$ and $i\in\{-,+\}$ identified with $\{-1,1\}$, put
+\[
+D_i=\{(t,\mathbf x): |t|+\|\mathbf x-i e\|<1\},\qquad p=(0,0).
+\]
+These are relatively compact causally convex diamonds. Each point in $D_i$ satisfies $i\,\mathbf x\cdot e>|t|$. Thus the two inputs are causally disjoint, and their closures meet at $p$.
+\begin{center}
+\begin{tikzpicture}[scale=.83,font=\small]
+\draw[->,gray] (-2.55,0)--(2.65,0) node[right] {$x$};
+\draw[->,gray] (0,-1.32)--(0,1.43) node[above] {$t$};
+\foreach \k/\s in {-1/-,1/+}{
+\draw[dashed,thick,sea,fill=sea!8] (0,0)--(\k,1)--(2*\k,0)--(\k,-1)--cycle;
+\node[fill=sea!8] at (\k,0) {$D_{\s}$};}
+\fill[burnt] (0,0) circle(2pt) node[above right=1pt] {$p$};
+\begin{scope}[shift={(7.3,0)}]
+\draw[->,gray] (-2.1,0)--(2.1,0) node[right] {$x$};
+\draw[->,gray] (0,-1.32)--(0,1.43) node[above] {$t$};
+\foreach \h/\s in {-1/-,1/+}{
+\fill[ink!8] (-2,.68*\h) rectangle (2,1.14*\h);
+\draw[dashed,ink] (-2,.68*\h)--(2,.68*\h) (-2,1.14*\h)--(2,1.14*\h);
+\node[ink] at (1.15,.91*\h) {$S_{\s}$};}
+\end{scope}
+\end{tikzpicture}
+\end{center}
+Let $S_+=\{2<t<3\}$, $S_-=\{-3<t<-2\}$, $w_\pm:S_\pm\to M$ and $i_\pm:D_\pm\to M$. The strips are Cauchy in $M$. The two pictures are schematic and use different time scales. We compare the direct product on the diamonds with a product evaluated through these strips.
+\newpage
+\secx{2\quad An isotonic, degree-zero example on $M$}
+\textbf{A family of tests for a color.} For $\|v\|<1$ write
+\[
+P_v(U)=\{\mathbf x-vt:(t,\mathbf x)\in U\},\qquad
+B_i=\{\mathbf y:\|\mathbf y-i e\|<1\}.
+\]
+These are the labels of the timelike lines of velocity $v$ meeting $U$. Inclusions enlarge every $P_v$, and a Cauchy inclusion $U\subset V$ preserves them all. Indeed, the intersection of a line with $V$ is an interval by causal convexity, and its nonempty restriction is an inextendible timelike curve in $V$. We have $P_v(D_i)=B_i$ by the triangle inequality and by taking $t=0$.
+\[
+i\in I(U)\ \Longleftrightarrow\ B_i\subseteq P_v(U)\text{ for every }v,\qquad
+U\sim i\ \Longleftrightarrow\ B_i=P_v(U)\text{ for every }v.
+\]
+\begin{lem}
+If $U\sim i$, then $U\subseteq D_i$ and $p\in\overline U^{\,M}$. If $U_\pm\sim\pm$ and $U_\pm\to V_\pm$ are allowed inclusions with $V_-\cap V_+=\varnothing$, then both inclusions are Cauchy.
+\end{lem}
+\begin{proof}
+For $(t,\mathbf x)\in U$, taking the supremum over $\|v\|<1$ gives $\|\mathbf x-i e\|+|t|\le1$. Openness makes the inequality strict. As $P_0(U)=B_i$, there are points of $U$ with $\mathbf x=i\epsilon e$ for every $0<\epsilon<1$. Their times satisfy $|t|<\epsilon$, proving the closure claim. If $U_i\to V_i$ were relatively compact, its compact closure in $V_i$ would be closed in $M$, forcing $p\in V_i$. But $V_i$ is open and $p$ is in the closure of the opposite slot, a contradiction. The only remaining possibility in $\Loc$ is Cauchy.
+\end{proof}
+\subx{The structure maps}
+Take the following free $R$-modules, concentrated in degree zero, with zero differential:
+\[
+F(U)=R\one\oplus Rz\oplus\bigoplus_{i\in I(U)} Rx_i .
+\]
+All unary maps are literal inclusions and Cauchy maps are isomorphisms. The nullary operation picks $\one$. On a basis tensor, ignore all $\one$ entries. Apply the following symmetric rule, extended multilinearly.
+\begin{enumerate}
+\item No remaining entries give $\one$. One remaining entry is carried by its unary inclusion.
+\item For exactly two entries, return $z$ precisely when they are $x_-,x_+$ and the slot $U_i$ carrying $x_i$ satisfies $U_i\sim i$ for both signs. Return zero in every other two-entry case.
+\item Three or more remaining entries give zero.
+\end{enumerate}
+\subx{Verification of operadic substitution}
+Group the input slots by any two-level tree. For zero or one nonunit entry, the assertion is unary functoriality. For two nonunit entries in one group, the inner result is zero or $z$, both preserved by the outer unary action after ignoring units. In distinct groups, suppose their labels are $x_-,x_+$ and the intermediate slots are $V_-,V_+$. These slots are disjoint. If the direct rule returns $z$, the lemma forces both inner maps to be Cauchy and hence $V_i\sim i$. Conversely if the outer rule returns $z$, then
+\[
+B_i\subseteq P_v(U_i)\subseteq P_v(V_i)=B_i
+\]
+forces $U_i\sim i$. Other two-entry labels cannot become the distinguished pair. For three or more nonunits, a nonzero binary inner result is $z$, annihilated with any other nonunit. Otherwise a group already vanishes or at least three nonunits remain. Empty groups supply units. This proves all substitutions, including nullary ones.
+\newpage
+\secx{3\quad The marked class killed by comparison}
+Write $b=(i_-,i_+)$ for the direct binary operation, and $s=(w_+,w_-)$ for the time-ordered strip operation. In the category of operators with the Cauchy maps inverted, consider the second arrow
+\[
+q=s\circ (w_+^{-1}i_-,\,w_-^{-1}i_+):
+(D_-,D_+)\longrightarrow M .
+\]
+This notation means first applying $(i_-,i_+)$ in separate slots, then the inverse of the componentwise Cauchy arrow, then merging. Since the two diamonds are causally disjoint, either order represents their AQFT operation. In the localized AQFT operad,
+\[
+j(b)=\mu_M\circ(i_-,i_+)=j(q),
+\]
+where $\mu_M$ is the ordered multiplication. This follows immediately from $j(s)=\mu_M\circ(w_+,w_-)$, with the same ordering convention.
+\subx{An ordinary obstruction}
+For $F$ from Section 2 the strips have $P_v(S_\pm)=\mathbb R^{m-1}$ for every $v$. All four basis vectors are therefore present on both strips, and both $F(w_\pm)$ are identities. But neither strip has either exact profile. Consequently
+\[
+\boxed{F(b)(x_-,x_+)=z,\qquad F(q)(x_-,x_+)=0.}
+\]
+The equality of these binary maps is invariant under isomorphism of time-slice algebras. Thus $F$ cannot be isomorphic to the restriction of any strict time-slice AQFT. In particular the ordinary localization of the time-orderable operad cannot have the claimed comparison as its universal map.
+
+\subx{Why the obstruction survives the derived comparison}
+By \cite[Thm.\ 4.4 and Rem.\ 4.6]{BCGS}, $F$ is fibrant in the left Bousfield localized semi-model category. Every object $A$ of the strict AQFT source of (5.8) is projectively fibrant. Its restriction $j^*A$ is already local fibrant. If derived restriction were essentially surjective there would exist an isomorphism $F\simeq j^*A$ in the localized homotopy category.
+
+The identity from the localized structure to the projective one is right Quillen, since localization preserves cofibrations and enlarges weak equivalences. Its right derived functor sends the two fibrant objects above to the same underlying objects in the projective homotopy category. Objectwise $H^0$ takes projective weak equivalences to isomorphisms, and is lax symmetric monoidal by multiplying cycle representatives. Thus $F\cong j^*H^0(A)$ as ordinary algebras, a contradiction. No assertion about $H^0$ preserving arbitrary local weak equivalences is needed. This proves the theorem.
+
+\subx{Full markings detect the discrepancy}
+Let $\symbfcal{C}$ be the $R$-linear derived localization of the symmetric monoidal envelope of $\tP_M$ at componentwise Cauchy arrows, with all such tensor translates inverted. Use the corresponding envelope of $\Q$ as target. For $X=(D_-,D_+)$ and $Y=(M)$, the split representable marks give the relative trace
+\[
+\mathbb U_{\symbfcal{C}}(X,Y)
+=\int^{u}_{\mathbb L}\mathcal C(u,Y)\otimes_R^{\mathbb L}\mathcal C(X,u)
+\simeq\mathcal C(X,Y).
+\]
+The bar augmentation composes the two legs. Inserting $\id_X$ gives an extra degeneracy and proves this enriched co-Yoneda equivalence. The tensor extension of $F$ sends inverted arrows to isomorphisms. Evaluation on $x_-\otimes x_+$ followed by extraction of the $z$ coefficient defines a functional on $H^0$ of this trace. Its value on $\Delta=[b]-[q]$ is $1$, while $j_*(\Delta)=0$. Thus $R\Delta$ is a split copy of $R$ in the kernel on $H^0$. The essential-image argument above is independent of the trace model.
+\newpage
+\secx{4\quad A global counterexample on $\Loc$}
+The failure for a fixed $M$ does not logically imply global failure. We now construct a distinct, covariant example on all spacetimes of the given dimension. Its unary maps need not be injective, as allowed in \cite[Defs.\ 2.15--2.16]{BCGS}.
+
+For two nonempty time-orderable inputs with images $U,V$ in $N$, put
+\[
+c_N(U,V)=1\quad\Longleftrightarrow\quad
+U\perp_N V\quad\text{and}\quad\overline U^{\,N}\cap\overline V^{\,N}\ne\varnothing .
+\]
+Set $c_N=0$ otherwise. Write $a(f)=1$ for a Cauchy morphism and $0$ otherwise.
+\subx{Geometric identities}
+We identify embedded regions with their images. An inextendible timelike curve meeting a causally convex open restricts to an inextendible timelike curve there, since its intersection is an interval. Conversely such curves in the open extend to ambient inextendible curves with that same restriction. Thus a Cauchy surface of the target contained in the composite image is also Cauchy in the intermediate open. This and closure of Cauchy maps under composition give $a(fg)=a(f)a(g)$.
+
+\textbf{Postcomposition.} A causally convex embedding $N\to N'$ preserves and reflects causal disjointness. If $U\perp_N V$ then neither is Cauchy in $N$, since an inextendible timelike curve through one would meet the other. Hence both are relatively compact in $N$. Their closures stay inside the embedded image of $N$ as compact sets. Thus $c_N$ is unchanged by postcomposition.
+
+\textbf{Separate substitutions.} Let $U,V$ be disjoint outer slots in $N$ and let $g:U'\to U$, $h:V'\to V$ be allowed embeddings. We claim
+\[
+c_N(gU',hV')=a(g)a(h)c_N(U,V). \tag{1}
+\]
+If either inner arrow is non-Cauchy its image is relatively compact in its own slot. Its ambient closure lies inside that open slot and cannot meet the closure of the opposite slot. Suppose both arrows are Cauchy. Causal disjointness is then equivalent before and after shrinking. Indeed if a causal curve meets both larger slots, one can move its endpoints slightly within the opens to obtain a timelike connection. Its inextendible extension meets the two Cauchy subopens on the corresponding restricted segments.
+
+It remains to preserve a contact point $p$ when $U\perp_N V$. No point of $\overline U^{\,N}$ is timelike related to $p\in\overline V^{\,N}$, by openness of the timelike relation. In an arbitrarily small neighborhood of $p$ choose a timelike flow segment through $p$ with endpoints strictly to its past and future. Both endpoints lie outside $\overline U^{\,N}$. A nearby segment through a point of $U$ has the same property and stays in the neighborhood. Its connected portion in $U$ through this point is inextendible in $U$, so it meets $gU'$. Hence $p\in\overline{gU'}^{\,N}$, and likewise for $hV'$. This proves (1).
+
+\subx{The algebra}
+For nonempty $N$ take $G(N)=R\one\oplus Rx\oplus Rz$. Unary maps fix $\one,z$ and send $x$ to $a(f)x$. Ignore unit inputs, send no remaining inputs to $\one$, and transport one remaining input by its unary map. Two remaining $x$ inputs give $c_N(U,V)z$. All other cases with at least two nonunits give zero. If the empty spacetime is allowed, take $G(\varnothing)=R$ with its unit. Postcomposition handles two $x$ inputs in one group, (1) handles distinct groups, and the other cases follow as in Section 2. This is a strict time-slice tPFA. On the two diamonds both unary maps kill $x$, yet the pair gives $z$. This excludes the global ordinary comparison image and, by Section 3, the global derived image.
+\newpage
+\secx{5\quad Where the comparison argument changes}
+\subx{An intermediate embedding leaves the category}
+The proof of \cite[Thm.\ 3.3]{BCGS} invokes \cite[Thm.\ 5.1]{BPS} for the inverse comparison. In the latter proof, equation (5.4) factors Cauchy shrinkings of time-ordered inputs through the chronological future and past of a target Cauchy surface. That proof works with all morphisms of $\mathbf{Loc}$ and also assumes additivity.
+
+For the diamonds one can see the precise distinction by taking the time-zero hyperplane $\Sigma$ in $M$. Use the two smaller opens
+\[
+L_-=D_-\cap\{t>0\},\qquad L_+=D_+\cap\{t<0\}.
+\]
+Each is Cauchy in its diamond. For example every inextendible timelike curve of the diamond crosses the time-zero disk and extends to both sides within the diamond. Equivalently one may take the graph $t=\pm(1-\|\mathbf x-i e\|^2)/4$ over $B_i$ as a Cauchy surface on the indicated side. Its slope has norm at most $1/2$, and it lies strictly between the central disk and the corresponding null face in the interior.
+\begin{center}
+\begin{tikzpicture}[scale=1.4,font=\small]
+\fill[sea!15] (-2,0)--(-1,1)--(0,0)--cycle;
+\fill[burnt!12] (2,0)--(1,-1)--(0,0)--cycle;
+\draw[thick,gray,dashed] (0,0)--(-1,1)--(-2,0)--(-1,-1)--cycle;
+\draw[thick,gray,dashed] (0,0)--(1,1)--(2,0)--(1,-1)--cycle;
+\draw[ink,dotted,very thick] (-2.9,0)--(2.9,0) node[right] {$\Sigma$};
+\draw[sea,thick,domain=-2:0,samples=26] plot (\x,{(1-(\x+1)^2)/4});
+\draw[burnt,thick,domain=0:2,samples=26] plot (\x,{-(1-(\x-1)^2)/4});
+\node[sea] at (-1,.51){$L_-$};
+\node[burnt] at (1,-.51){$L_+$};
+\fill[ink] (0,0) circle(1.6pt) node[above right=2pt] {$p$};
+\node[ink] at (2.5,.63){$I^+(\Sigma)$};
+\node[ink] at (-2.5,-.63){$I^-(\Sigma)$};
+\end{tikzpicture}
+\end{center}
+The maps $L_-\to I^+(\Sigma)$ and $L_+\to I^-(\Sigma)$ are not relatively compact in their new targets. Sequences in the respective images converge to $p$ in $M$, and $p$ is absent from both targets. Nor are these maps Cauchy, since vertical lines away from both diamonds miss both images. Thus the factorization uses intermediate legs that are unavailable in $\Loc$.
+
+Choosing another separating surface cannot resolve this particular problem. For any Cauchy shrinkings inside the two diamonds the profiles on page 2 are unchanged, so both closures still contain $p$. If disjoint ambient Cauchy slots admitted these shrinkings by allowed morphisms, the lemma would make both inner maps Cauchy. Their profiles would then equal the ambient profile, a contradiction.
+\subx{Why additivity matters}
+For a diamond $D_i$, every $U\Subset D_i$ has $P_0(U)$ contained in a compact subset of $B_i$. No such $F(U)$ carries $x_i$. Hence the colimit of the strictly interior relatively compact experiments cannot generate $F(D_i)$. In the global example every relatively compact input to Minkowski space misses $x$ under the unary map. Neither example contradicts the additive theorem of \cite{BPS}.
+
+One can do more than exclude the two examples. For this pair of diamonds, a specific homotopy colimit condition forces the two operations to agree after evaluation in the derived category. We give a coherent construction on the next page.
+\newpage
+\secx{6\quad A homotopy colimit removes this obstruction}
+Write $D_i(r)=\{|t|+\|\mathbf x-i e\|<r\}$ and choose $0<r_0<r_1<\cdots$ tending to $1$. All successive inclusions are relatively compact. We work in the symmetric monoidal $\infty$-category $\mathbf{Mod}_R$ with derived tensor product. The statement applies to coherent time-orderable prefactorization algebras in this category.
+\begin{prop}
+Suppose $E$ takes Cauchy inclusions to equivalences and for each sign the canonical map
+\[
+\operatorname*{colim}_{n\in\mathbb N} E(D_i(r_n)) \longrightarrow E(D_i)
+\]
+is an equivalence, where the colimit is a homotopy colimit. Then $E(b)$ and $E(q)$ are homotopic as maps $E(D_-)\otimes_R^{\mathbb L}E(D_+)\to E(M)$.
+\end{prop}
+\begin{proof}
+\textbf{A fixed pair of ambient slots.} Put $f(\mathbf x)=\tfrac12\tanh(\mathbf x\cdot e)$ and
+\[
+V_+=\{t>f(\mathbf x)\},\qquad V_-=\{t<f(\mathbf x)\}.
+\]
+Along future causal curves $t-f(\mathbf x)$ strictly increases. Thus the opens are causally convex and ordered. They contain $S_+,S_-$ respectively, so they are Cauchy in $M$ and the strips are Cauchy in their respective slots. Write $v_\pm:V_\pm\to M$ for the inclusions. By substitution, the product on the pair $(V_+,V_-)$ transported to $E(M)$ by the inverses of $E(v_\pm)$ agrees with the product transported from the strips. Indeed the strip operation factors through this pair by two Cauchy inclusions.
+
+\textbf{Compatible interior replacements.} Choose $0<a_n<\tfrac12\tanh(1-r_n)$ strictly decreasing. Then
+\[
+K_{i,n}=D_i(r_n)\cap\{|t|<a_n\}
+\]
+is Cauchy in $D_i(r_n)$ and has compact closure inside $V_{-i}$. The latter follows from $i\,\mathbf x\cdot e\ge1-r_n$ on the closed small diamond. The $K_{i,n}$ need not be nested. Insert the bridge $H_{i,n}=D_i(r_n)\cap\{|t|<a_{n+1}/2\}$ between consecutive terms. Its inclusion into $K_{i,n}$ is Cauchy, and the inclusion into $K_{i,n+1}$ is relatively compact. All arrows in the following diagram are therefore allowed.
+\[
+\begin{array}{ccccc}
+K_{i,n} & \longleftarrow & H_{i,n} & \longrightarrow & K_{i,n+1}\\
+\downarrow && \downarrow && \downarrow\\
+D_i(r_n)& \xleftarrow{\ \id\ } & D_i(r_n)& \longrightarrow &D_i(r_{n+1})
+\end{array}
+\]
+Every vertical map is Cauchy. The indexing zigzag maps finally to $\mathbb N$ by sending the bridge to $n$ and the ordinary vertices to their indices. For each $n$ the corresponding comma category is the tail starting at $n$, whose nerve is a contractible ray. Applying $E$ and taking colimits therefore identifies the colimit of the upper row with $E(D_i)$.
+
+\textbf{Comparison on the whole diagram.} Use one zigzag per input. For each pair of upper-row entries, the direct operation into $M$ factors through $(V_+,V_-)$. These factorizations commute with every arrow of the product diagram by operadic composition. After applying $E$, the two input maps into $E(V_{-i})$ are identified with the input maps into $E(M)$ followed by $E(v_{-i})^{-1}$. This identification holds for diagrams, since postcomposition by an equivalence induces an equivalence on spaces of natural transformations. The two cocones thus agree up to coherent homotopy. Tensor product preserves colimits separately, so their induced maps on the tensor of the two colimits are homotopic.
+\end{proof}
+This result addresses the class $[b]-[q]$ only. It does not decide the comparison for all arities and all higher coherences under homotopy additivity.
+\newpage
+\secx{7\quad The one-dimensional case}
+\small
+For completeness, consider $m=1$ in the same comparison. Each connected component of a globally hyperbolic one-manifold can be parametrized in future order by $(0,1)$. A causally convex open meets each component in an open interval or the empty set. Write $\sigma(U)$ for the set of components met. A unary inclusion is Cauchy exactly when supports agree. By \cite[Prop.\ 5.5]{BCGS}, a localized unary arrow exists exactly for support inclusion, since the development of an open is the union of its occupied components. Indeed an open with proper support must be relatively compact in $M$, so its closure is compact in any such union containing its support.
+
+\begin{prop}
+In dimension one the functor of categories of operators $j^\otimes$ exhibits the $\infty$-localization at the componentwise Cauchy arrows and permutations. Consequently (5.8) is a right Quillen equivalence in that dimension.
+\end{prop}
+\begin{proof}
+Apply the criterion stated in \cite[\S5.2, (5.9)--(5.10)]{BCGS} for every $[n]$-diagram in $\Q^\otimes$. In the homotopy fiber, use the specified target isomorphisms to reindex each tuple. An isomorphism consists of a permutation and the unique unary isomorphisms between corresponding equal supports. This gives an equivalent fiber with fixed slot names, fixed pointed set maps and fixed supports. Its morphisms are coordinatewise inclusions. The squares commute because for each fixed pointed set map there is at most one operation between given tuples upstairs.
+
+The resulting poset consists of interval assignments to a finite layered forest. Each child with a non-basepoint image lies in its parent. For distinct supports the child's closed interval must lie strictly inside the parent interval in each occupied component, by relative compactness. When supports agree only inclusion is required. Siblings sharing a component must be disjoint in the prescribed time order. These orders are well defined because two permutation representatives differ only by adjacent swaps of inputs with disjoint supports. Conversely the relative orders on all overlapping pairs determine the class, by adjacent swaps of incomparable elements. Discarded inputs have no parent condition. This describes all constraints since each vertex has at most one parent and composites are determined by the successive arrows.
+
+Choose a reference assignment from roots down, taking interior intervals for roots and placing children in disjoint smaller intervals in any representing order. A color with proper support occupies finitely many components. Hence the reference is admissible. For any finite subposet, interpolate each endpoint linearly to this reference. All weak and strict inequalities are preserved, as is the inclusion order on assignments. If there are infinitely many components, first change order coordinates separately in each component so the finitely many distinct endpoint values there, including $0,1$ and the reference, are equally spaced. Their number is bounded uniformly by the finite diagram and finite subposet. Thus all nonempty interval widths have a common positive lower bound throughout interpolation.
+
+On a sufficiently fine finite mesh consecutive assignments overlap in every occupied interval. Coordinatewise intersection is again admissible, including the strict child inequalities, and is monotone in the original assignment. The two inclusions from each intersection give a zigzag of natural transformations from the finite subposet inclusion to a constant. The nerve is therefore weakly contractible, by simplicial approximation on finite spheres. This verifies the criterion in every degree. The passage to algebras is the category-of-operators argument of \cite[\S5.2 and App.\ A, (A.6)]{BCGS}. Inert lifts are respected because the canonical tuple projections lift before localization.
+\end{proof}
+\begingroup\footnotesize
+\renewcommand{\refname}{\normalsize References}
+\begin{thebibliography}{9}\setlength{\itemsep}{1pt}
+\bibitem{BCGS} M. Benini, V. Carmona, A. Grant-Stuart and A. Schenkel, \emph{On the equivalence of AQFTs and prefactorization algebras}, Lett.\ Math.\ Phys.\ 116, 13 (2026), \href{https://arxiv.org/abs/2412.07318v2}{arXiv:2412.07318v2}.
+\bibitem{BPS} M. Benini, M. Perin and A. Schenkel, \emph{Model-independent comparison between factorization algebras and algebraic quantum field theory on Lorentzian manifolds}, Commun.\ Math.\ Phys.\ 377 (2020), \href{https://arxiv.org/abs/1903.03396v2}{arXiv:1903.03396v2}.
+\end{thebibliography}
+\endgroup
+\end{document}

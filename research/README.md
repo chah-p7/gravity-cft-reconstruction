@@ -1,0 +1,40 @@
+# 从路径积分到万有迹
+
+[研究主页](../README.md) · [六篇主线证明](../proofs/README.md) · [早期专题](../notes/README.md)
+
+如果只知道谐振子的热配分函数，能否读出坐标算符的矩阵元？从这个问题开始，先让插入位置、边界态和测量次序进入计算，再看相对迹怎样记住这些数据。
+
+## 物理路线
+
+1. [切开路径积分以后](papers/QFT_from_Cuts_zh.pdf) · [TeX](papers/QFT_from_Cuts_zh.tex)（18 页）。从谐振子读出态空间，经过分部积分与 BV，构造自由场，再用四次势和相共存检验适用范围。
+2. [路径积分里的万有迹](papers/Path_Integral_Physics_zh.pdf) · [TeX](papers/Path_Integral_Physics_zh.tex)（6 页）。查阅缝合公式、实时间响应和真空选择的物理含义。
+3. [全标记相对万有迹与真空重构](papers/KG_Marked_Reconstruction.pdf) · [TeX](papers/KG_Marked_Reconstruction.tex)（9 页）。计算 Klein–Gordon 场的局域上同调、Fock 表示和因果传播子。最后三节区分操作重构、指定相的响应与跨相唯一性。
+
+## 证明路线
+
+| 问题 | 研究稿 |
+|---|---|
+| 局域操作何时决定整体 | [猜想 A 的检验](notes/Universal_Trace_Conjecture_A_zh.md) → [局域探针与同伦余下降](notes/Universal_Trace_A_Probe_Descent_zh.md) |
+| BV 推前如何给出积分 | [BV 量子化的两种迹](notes/BV_Stack_Trace_zh.md) |
+| 物理正性落在哪一层 | [从导出反射配对到万有迹](notes/Derived_Hermitian_Trace_zh.md) |
+| 哪些读数能够区分真空 | [配分函数的导出模空间](notes/Partition_Function_Derived_Moduli_zh.md) → [真空完备性与相对迹](notes/Vacuum_Completeness_Relative_Trace_zh.md) |
+| 从振幅能够重构多少结构 | [从万有迹到量子场论](notes/Universal_Trace_QFT_Reconstruction_zh.md) → [无条件重构问题与适用边界](notes/Unconditional_Trace_Reconstruction_zh.md) |
+
+## English research drafts
+
+- [Universal traces in quantum field theory](papers/Universal_Traces.pdf) · [TeX](papers/Universal_Traces.tex)
+- [The Partition Function as a Trace: From BV to Hochschild Cohomology Class](papers/BV_and_Hochschild.pdf) · [TeX](papers/BV_and_Hochschild.tex)
+- [A contact obstruction to the time-slice comparison](papers/Cauchy_Contact_Obstruction.pdf) · [TeX](papers/Cauchy_Contact_Obstruction.tex)
+
+**待独立复核。** 最后一篇针对 [Benini 等的 Open Problem 5.6](https://arxiv.org/abs/2412.07318v2) 提出候选反例。论证与原文的普通范畴比较定理有冲突。第 5 节讨论中间嵌入的相对紧性，第 6 节给出同伦可加性消去该特定障碍的条件。一般同伦可加情形的等价性仍未解决。
+
+## 编译
+
+PDF 与同名源码放在一起。安装 XeLaTeX、Cambria、Cambria Math 和 Calibri。中文稿另需 xeCJK、宋体和微软雅黑，其他平台可修改导言区的字体设置。在仓库根目录运行
+
+```sh
+cd research/papers
+latexmk -xelatex -halt-on-error QFT_from_Cuts_zh.tex
+```
+
+其余稿件替换文件名即可。仓库中的算例测试不验证一般定理，阅读时请保留各稿的假设和文献归属。

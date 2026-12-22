@@ -1,0 +1,229 @@
+% !TEX program = xelatex
+% UTF-8. Requires XeLaTeX, xeCJK, Cambria, SimSun, Microsoft YaHei.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=25mm,bottom=24mm,headheight=17pt,headsep=13pt]{geometry}
+\usepackage{fontspec,xeCJK,amsmath,unicode-math}
+\setmainfont{Cambria}\setsansfont{Calibri}\setmathfont{Cambria Math}
+\setCJKmainfont[BoldFont=Microsoft YaHei Bold]{SimSun}
+\setCJKsansfont[BoldFont=Microsoft YaHei Bold]{Microsoft YaHei}
+\usepackage{xcolor,booktabs,array,fancyhdr}
+\definecolor{nav}{HTML}{163650}\definecolor{sea}{HTML}{006561}
+\definecolor{accent}{HTML}{943D22}\definecolor{pale}{HTML}{EDF5F4}
+\usepackage[unicode,colorlinks,urlcolor=sea,linkcolor=sea,pdftitle={路径积分里的万有迹}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea}量子场论构造\enspace / \enspace 物理对照}
+\fancyhead[R]{\small\sffamily\color{nav}PATH INTEGRALS\quad / \quad QFT}
+\fancyfoot[L]{\sffamily\small\color{nav}研究稿 \quad 2026 年 12 月 22 日 \quad · \quad 数学物理}
+\fancyfoot[R]{\sffamily\bfseries\color{nav}\thepage}
+\renewcommand{\headrulewidth}{.32pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1.5em}
+\linespread{1.26}\raggedbottom
+\newcommand{\sect}[2]{\par{\sffamily\bfseries\Large\color{nav}\textcolor{sea}{#1}\quad #2\par}\smallskip}
+\newcommand{\subx}[1]{\par\smallskip{\sffamily\bfseries\large\color{sea}#1\par}}
+\newcommand{\note}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{8pt}\colorbox{pale}{\parbox{\dimexpr\linewidth-16pt}{\color{nav}#1}}\par\endgroup}
+\newcommand{\CC}{\mathbb C}\newcommand{\RR}{\mathbb R}
+\newcommand{\HH}{\mathbb{HH}}\newcommand{\U}{\mathbb U}
+\newcommand{\LL}{\mathbb L}\newcommand{\A}{\mathcal A}
+\newcommand{\D}{\mathcal D}\newcommand{\F}{\mathcal F}
+\newcommand{\HHil}{\mathcal H}\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\Sym}{\operatorname{Sym}}\newcommand{\spt}{\operatorname{supp}}
+\newcommand{\Ad}{\operatorname{Ad}}\newcommand{\one}{\mathbf 1}
+\newcommand{\lie}{\mathrm i}\newcommand{\Ef}{E_{\rm adv}}\newcommand{\Er}{E_{\rm ret}}
+\newcommand{\vv}{\boldsymbol{v}}\newcommand{\dd}{\mathrm d}
+\newcommand{\bkg}{\symbfcal C}
+\newcommand{\op}{\mathrm{op}}\newcommand{\ex}{\mathrm e}
+\newcommand{\wt}{\widetilde}\newcommand{\mat}{\operatorname{Mat}}
+\newcommand{\clos}{\operatorname{cl}}\newcommand{\alg}{\mathrm{alg}}
+\begin{document}
+{\LARGE\sffamily\bfseries\color{nav} 路径积分里的万有迹\par}
+{\large\sffamily\color{sea} 从带源振幅到物理态、传播子与真空选择\par}
+\medskip
+
+把同一个欧氏路径积分沿空间超曲面切开，保留边界场就得到态或传播核，配对两段就得到振幅，把圆柱首尾相接就得到热迹。选定远端真空边界，则得到该真空中的关联函数。本稿按这几种实验整理已有结果。取 $\hbar=c=1$，自由场的维数为 $d=1+s\ge2$。
+
+\subx{先固定读数的约定}
+记 $\Phi$ 为全部场，$b$ 包含边界条件、积分轮廓及所选相。对欧氏实源约定
+\[
+ Z_b[J;F]=\int_b\D\Phi\, F[\Phi]\,e^{-S_E[\Phi]+\int J\Phi},\qquad
+ \langle F\rangle_{b,J}=\frac{Z_b[J;F]}{Z_b[J;1]} .
+\]
+分母须非零。记 $Z_b[J]=Z_b[J;1]$，$W_b[J]=\log Z_b[J]-\log Z_b[0]$。在导数存在时，$Z_b[J]/Z_b[0]$ 产生全矩，$W_b[J]$ 产生连通矩。上一稿用的特征泛函对应这里的 $J\mapsto iJ$。
+\[
+ \frac{\delta^2 W_b}{\delta J(x)\delta J(y)}\bigg|_0
+ =\langle\Phi(x)\Phi(y)\rangle_b
+ -\langle\Phi(x)\rangle_b\langle\Phi(y)\rangle_b .
+\]
+\subx{同一组定理的物理读法}
+\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{@{}p{.24\linewidth}p{.40\linewidth}p{.30\linewidth}@{}}
+\toprule
+\textbf{数学对象} & \textbf{路径积分操作} & \textbf{可检验的物理量}\\
+\midrule
+相对迹与 BV 边界 & 移动微分算子，积分掉部分场 & Ward 恒等式、接触项\\
+切口双模与消缝 & 固定共同边界，再求和或积分 & 核的复合、有限温度迹\\
+反射正配对 & 把制备路径反射后粘回 & 范数、物理态与能谱\\
+有序标记串 & 保留插入顺序及时间边界值 & 对易子、因果传播子\\
+正能取值与极端点 & 改变远端边界，检验谱与纯性 & 真空期望值、相共存\\
+\bottomrule
+\end{tabular}
+\medskip
+
+\note{\textbf{积分号的含义}\quad 在有限维高斯模型中它是普通积分。在连续自由场中用温和高斯矩定义。BV 部分可逐阶形式化。一般相互作用部分只把已存在的矩阵元或取值改写成路径积分记号，不假定任意理论都有连续测度。}
+\newpage
+\sect{01}{为什么分部积分给出同一个振幅}
+\subx{相对迹的物理含义}
+固定左、右边界制备 $k,r$，允许在切口上作用微分算子 $D$。普通积分里，把算子移到另一侧产生转置及权重的导数。沿用前稿记号，这条规则为
+\[
+ \langle r\cdot D,k\rangle=\langle r,Dk\rangle,\qquad
+ \U_D(K,R)\simeq R\otimes_D^{\LL}K .
+\]
+右式中 $D$ 代表整个操作代数。它把所有这样兼容的读数统一表示。若一串操作能以多种顺序移过切口，导出张量积还记录这些路径间的相容关系。选定积分给出从该复形到数值或剩余边界态的映射。
+
+\subx{定理的第一种读法\quad Schwinger--Dyson 方程}
+取紧支撑变分 $h$，记 $\partial_h$ 为沿 $h$ 的导数。假设无边界通量且变分不产生额外测度项，则
+\[
+ 0=\int\D\phi\,\partial_h(F e^{-S_E+(J,\phi)}),\qquad
+ \langle(\partial_hS_E)F\rangle_J
+ =\langle\partial_h F\rangle_J+(J,h)\langle F\rangle_J .
+\]
+对二次作用量 $S_E=(\phi,P_E\phi)/2$，令 $F=\phi(g)$，$J=0$，得到
+\[
+ \langle\phi(P_Eh)\phi(g)\rangle=(h,g),\qquad
+ P_{E,x}\langle\phi(x)\phi(y)\rangle=\delta(x-y).
+\]
+右端是微分碰到插入产生的接触项。若过早在普通乘法里把 $\phi(P_Eh)$ 置零，就会错误地把传播子的源项消掉。这也是需要保留插入位置和消缝规则的物理原因。
+
+\subx{定理的第二种读法\quad BV 推前与规范固定}
+在分裂的有限维 BV 半密度模型中，将场分成保留变量和待积分变量，取后者的拉格朗日子流形 $\mathcal L$。用相容定向，记 $\Delta=\Delta_{\rm out}+\Delta_{\rm fib}$，则 BV Stokes 公式给出
+\[
+ \rho_{\rm eff}=\int_{\mathcal L}\rho,\qquad
+ \Delta_{\rm out}\rho_{\rm eff}=\int_{\mathcal L}\Delta\rho .
+\]
+因此量子主方程 $\Delta\rho=0$ 下，推前后仍闭。若 $\rho$ 改变一个恰当项 $\Delta\eta$，结果改变 $\Delta_{\rm out}\int_{\mathcal L}\eta$。无边界贡献的允许哈密顿形变也只改变恰当项。最终闭合的物理积分对这些变化不敏感。
+
+\note{\textbf{限度}\quad 上述规则要求支撑、定向、Stokes 公式或相应的形式推前。反常、无穷远通量与真实边界项都需要单独处理。对连续规范场还需证明重整化后的主方程。}
+\newpage
+\sect{02}{切开路径积分后，算出的是什么}
+\subx{保留边界场得到态，积分共同边界得到复合}
+把欧氏时空切成 $M_1,M_2$，公共切口为 $\Sigma$。以 $\varphi$ 表示切口数据，定义
+\[
+ \Psi_1[\varphi]=\int_{\Phi|_\Sigma=\varphi}\D\Phi_1\,F_1e^{-S_1},
+ \qquad Z_M[F_2,F_1]=\int \dd\nu_\Sigma(\varphi)\,\Psi_2[\varphi]\Psi_1[\varphi].
+\]
+这里第一式的积分域指 $M_1$；第二段是对偶边界态。若它是第一段的反射，读数成为范数平方。公式要求局域作用量与边界测度可缝合。没有边界坐标测度时，右式读作对偶配对。规范理论可能还要对边界规范变换、通量及丛的粘合数据求和。
+
+对宽度为 $a$ 的圆柱，取 $K_a(\varphi',\varphi)=\langle\varphi'|e^{-aH}|\varphi\rangle$。消去中间切口就是
+\[
+ K_{a+b}(\varphi_2,\varphi_0)=
+ \int \dd\nu_\Sigma(\varphi_1)\,
+ K_b(\varphi_2,\varphi_1)K_a(\varphi_1,\varphi_0).
+\]
+宽度保留在传播核中。先前的导出切除结果需要局域源可逐阶调节；把可变领圈压成固定代数上的张量积还需要传输条件。仅有点插入可能漏掉 Wilson 环路可区分的整体扇区。
+
+\subx{三种闭合方式}
+\textbf{热圆周。} 对玻色周期边界，若 $e^{-\beta H}$ 为迹类，则
+\[
+ Z_{\rm per}(\beta)=\int\dd\nu(\varphi)\, K_\beta(\varphi,\varphi)
+ =\tr_{\HHil}e^{-\beta H}=\sum_E d_Ee^{-\beta E}.
+\]
+这时热圆周测量能级与简并度。无限体积时该迹可以发散。
+
+\textbf{真空边界。} 若 $H\ge0$ 且 $P_0$ 为零能投影，谱定理给出 $e^{-TH}\to P_0$ 强收敛。对有界插入 $F$ 和 $P_0 b\ne0$，
+\[
+ \lim_{T\to\infty}
+ \frac{\langle b|e^{-TH}F e^{-TH}|b\rangle}{\langle b|e^{-2TH}|b\rangle}
+ =\frac{\langle P_0 b|F|P_0 b\rangle}{\|P_0 b\|^2}.
+\]
+真空唯一时端态依赖消失。简并时，远端边界可以选择不同的真空。这里固定一个表示；无限体积的不同相可能需要分别构造表示。
+
+\textbf{分次闭合。} 有限维分次复形上，保次数链映射的超迹等于其上同调超迹，成对的正合方向相消。鬼场链上的不定配对不妨碍这一恒等式。普通热迹、超迹与物理零次上同调迹需要分别指定。\par\subx{长圆柱与不动点上同调}固定 $a>0$，把“再粘一段圆柱后态不变”写成两项复形 $[\HHil\xrightarrow{1-e^{-aH}}\HHil]$，置于 $0,1$ 次。若真空上方有正能隙，箭头在真空正交补上有有界逆，故 $H^0$ 与 $H^1$ 都等于 $\ker H$。两次读到的是同一组零能态，不能把两者维数相加当作真空简并度。
+\newpage
+\sect{03}{自由场\quad 从同一个积分读出质量和态空间}
+\subx{有质量 Klein--Gordon 场的精确结果}
+取 $P_E=-\partial_\tau^2-\Delta_x+m^2$，$m>0$。在全空间要求每阶矩为温和分布。前面的分部积分关系中可取 $h=P_E^{-1}f$，因为 $P_E$ 在 Schwartz 空间可逆。写 $C=P_E^{-1}$。递推使奇数矩为零，偶数矩等于所有完全配对的乘积之和。按第 1 页的源约定，
+\[
+ \boxed{\frac{Z[J]}{Z[0]}=
+ \frac{\int\D\phi\,\exp[-(\phi,P_E\phi)/2+(J,\phi)]}
+ {\int\D\phi\,\exp[-(\phi,P_E\phi)/2]}
+ =\exp\!\left(\frac12(J,CJ)\right).}
+\]
+物理检验是所有三阶及以上连通关联函数为零。有限维截断下若每个实变量的测度是 $\dd q/\sqrt{2\pi}$，则 $Z[0]=(\det P_E)^{-1/2}$。连续理论的绝对行列式需要额外规定。给作用量加一个与场无关的常数，所有归一化读数都不变。
+\subx{用欧氏时间衰减测能谱}
+约定空间 Fourier 变换为酉归一化，$\omega_p=\sqrt{|p|^2+m^2}$。对时间频率作积分，
+\[
+ C(a;p)=\int_{\RR}\frac{\dd u}{2\pi}\frac{e^{iua}}{u^2+\omega_p^2}
+ =\frac{e^{-|a|\omega_p}}{2\omega_p},\qquad
+ -\partial_a\log C(a;p)=\omega_p\quad(a>0).
+\]
+所以零空间动量二点函数的对数斜率给出质量 $m$。这条单指数公式在自由场中对所有正时间精确成立。
+\subx{把半空间制备反射后粘回}
+给正半空间上的多项式 $F,G$ 定义 $G_{\rm OS}(F,G)=\langle(\Theta F)G\rangle_0$，其中 $\Theta$ 是复共轭与时间反射。对单场插入，上式变成 $\langle Tf,Tg\rangle$，其中
+\[
+ Tf(p)=\frac1{\sqrt{2\omega_p}}\int_0^\infty e^{-\tau\omega_p}\widehat f(\tau,p)\,\dd\tau .
+\]
+在 $n$ 次 Wick 插入之间，内部收缩相消，只剩跨切口的 $n!$ 种配对。不同粒子数正交。$T$ 的像稠密，故切口态作零范数商并完成后得到
+\[
+ \boxed{\HHil=\Gamma_s(L^2(\RR^s)),\qquad\Omega=[1],\qquad
+ e^{-aH}=\Gamma_s(e^{-a\omega}),\qquad H=\dd\Gamma(\omega).}
+\]
+前稿中紧支撑切口的 $H^0\U(U_+)\cong\Sym(V_+/P_EV_+)$ 正是这些制备的线性空间。全空间温和闭合只剩一个归一化规则，丰富的多粒子态来自切口。
+\newpage
+\sect{04}{从插入次序恢复传播与响应}
+\subx{同一个欧氏二点函数的两种边界值}
+延拓正欧氏时间差 $a=\epsilon+it$，取 $\epsilon\downarrow0$ 的分布边界值。交换两次插入给出相反次序的真空矩。固定空间动量后，
+\[
+ W^>(t;p)=\frac{e^{-i\omega_pt}}{2\omega_p},\quad
+ W^<(t;p)=\frac{e^{i\omega_pt}}{2\omega_p},\quad
+ W^>-W^<=-i\,\frac{\sin(\omega_pt)}{\omega_p}=iE(t;p).
+\]
+这里 $E=G_{\rm adv}-G_{\rm ret}$，$G_{\rm ret}(t;p)=\theta(t)\sin(\omega_pt)/\omega_p$。对外源耦合 $H_{\rm int}=-\int J\Phi$，线性响应为
+\[
+ \frac{\delta\langle\Phi(x)\rangle_J}{\delta J(y)}\bigg|_0
+ =i\theta(x^0-y^0)\langle[\Phi(x),\Phi(y)]\rangle=G_{\rm ret}(x-y).
+\]
+类空分离处响应为零。对第二个时间求导并取等时，得到 $[\Phi(t,x),\partial_t\Phi(t,y)]=i\delta(x-y)\one$。普通时间排序生成泛函产生 Feynman 关联函数。要直接产生上述两种次序，可以用前后两支的实时间轮廓，或按指定次序取欧氏边界值。\par 具体地，令 $U_J$ 为源作用下的幺正演化，取归一化初态 $\rho$，前后两支在末端缝合。对纯态，以下迹也可直接写成向量期望。取实时间源耦合 $+\int J\Phi$ 于作用量中，则\[  Z[J_+,J_-]=\tr(U_{J_+}\rho U_{J_-}^{\dagger}),\quad Z[J,J]=1,\qquad  \left.\frac{\delta^2 Z}{\delta J_-(x)\delta J_+(y)}\right|_{0}=\langle\Phi(x)\Phi(y)\rangle .  \]交换两支上的插入就得到反序矩。实时间读数要求相应的源演化与导数存在。
+
+\subx{四次插入测量因果相位}
+在自由场中 Wick 矩重构出的交换子是中心元。令 $W(f)=e^{i\Phi(f)}$，$\sigma(f,g)=\int fEg$。对任意有序标记串，记 $f_\Sigma=\sum_j f_j$，则
+\[
+ \left\langle W(f_1)\cdots W(f_n)\right\rangle_0
+ =\exp\!\left[-\frac i2\sum_{j<k}\sigma(f_j,f_k)
+              -\frac12W_2(f_\Sigma,f_\Sigma)\right].
+\]
+第一项由消缝次序决定，第二项记录真空涨落。取四个依次为 $af,bg,-af,-bg$ 的实源，总源为零，留下
+\[
+ \boxed{\langle W(af)W(bg)W(-af)W(-bg)\rangle=e^{-iab\sigma(f,g)}.}
+\]
+此式对任意归一化态成立。测混合导数即可读出因果核；这个实验本身分辨不了热态与真空。
+
+\subx{正能条件补足了什么}
+对有质量自由场，要求正则实现的全部场矩温和、平移不变且满足联合正能谱。两组候选矩之差按阶归纳，中心交换子使其全对称。由谱条件每个动量都在未来锥，动量守恒又要求总和为零。正质量壳排除原点，故全部差消失。这解释了为何此模型可以由交换关系与谱条件唯一选出真空矩。一般相互作用场的交换子未必是中心元。
+\newpage
+\sect{05}{相互作用\quad 真空选择与相共存}
+\subx{从路径积分读数识别纯真空}
+固定含幺物理 $C^*$ 代数和逐点范数连续的时空平移。令 $\omega_b$ 为归一化正读数，$C_+$ 为闭未来锥。取 $B_f=\int f(x)\alpha_x(B)\,\dd^dx$，其中 $\widehat f(p)=\int f(x)e^{ipx}\dd^dx$ 光滑且紧支于锥外。前稿的谱判据为
+\[
+ \boxed{\omega_b(B_f^*B_f)=0\ \text{对所有上述实验成立}
+ \quad\Longleftrightarrow\quad \omega_b\text{ 平移不变且具有正能动量谱}.}
+\]
+每个零读数是非负期望的零集，因此全部条件切出态空间的闭面。其极端点恰为满足谱条件的纯态。这里取凸组合的是固定动力学上的有序关联函数。上述范数连续性不自动适用于抽象 Weyl 网。
+\subx{一个选定相内的重构公式}
+若平移强连续、真空循环且平移不变子空间一维，取有界局域玻色观测量 $A,B$ 使 $r_b(A,B)=\omega_b([A,B])\ne0$。取有正体积的有界开集 $Q$，闭包在类空锥内。对任意有界局域 $D$，
+\[
+ \omega_b(D)=\frac{1}{r_b(A,B)}
+ \lim_{L\to\infty}\frac1{|LQ|}\int_{LQ}r_b(A,B\alpha_x(D))\,\dd^d x .
+\]
+积分中每个交换子是两种有序插入读数的差。类空局域性令远处的 $D$ 与 $A$ 对易，平移平均投影到真空。该公式需要带复合插入的响应以及所选相，不只需要二点传播子。得到 $\omega_b$ 后，以 $\omega_b(F^*G)$ 作 Gram 配对即可重构循环表示。
+
+\subx{双真空模型\quad 去掉外源的次序}
+取等权两扇区、序参量 $\pm v$、体积 $V$。精确计算给出
+\[
+ \frac{Z_V(h)}{Z_V(0)}=\cosh(Vvh),\quad
+ M_V(h)=\frac1V\partial_h\log Z_V(h)=v\tanh(Vvh),\quad
+ h_j=\frac{(2j+1)\pi i}{2Vv}.
+\]
+先置 $h=0$ 得零，先取 $V\to\infty$ 再取 $h\to0^\pm$ 得 $\pm v$。复零点以 $1/V$ 接近原点。此处是两扇区模型的精确公式。二维双阱场论的严格相共存结果另有构造性证明，不能把这个近似图景中的配分函数直接当成完整场论的解。
+
+\note{\textbf{对照前稿}\quad 第 2--3 页对应 BV 相对积分、切除与分次配对。第 4--5 页对应 Klein--Gordon 重构稿第 2--6 页。第 6 页对应真空完备性、重构稿第 7--9 页及配分函数模空间中的两扇区例子。一般相互作用的测度存在性与跨相唯一性均未由上述公式推出。}
+\end{document}

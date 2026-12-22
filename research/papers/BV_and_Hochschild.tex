@@ -1,0 +1,125 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,top=27mm,bottom=26mm,headheight=16pt,headsep=16pt]{geometry}
+\usepackage{fontspec}\setmainfont{Cambria}\setsansfont{Calibri}
+\usepackage{amsmath,unicode-math}\setmathfont{Cambria Math}
+
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{162E44}
+\definecolor{sea}{HTML}{006C68}
+\definecolor{mute}{HTML}{495E70}
+\usepackage[colorlinks,urlcolor=sea,pdftitle={The Partition Function as a Trace: From BV to Hochschild Cohomology Class},pdfauthor={Tianyi Zheng}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea}RESEARCH NOTE \quad / \quad MATHEMATICAL PHYSICS}
+\fancyhead[R]{\small\sffamily\color{mute}22 December 2026}
+\fancyfoot[L]{\small\sffamily\color{mute}\href{https://github.com/chah-p7/gravity-cft-reconstruction}{Tianyi Zheng / Research notes}\quad\textperiodcentered\quad Working draft}
+\fancyfoot[R]{\small\sffamily\bfseries\thepage\ / 3}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\linespread{1.07}
+\newcommand{\titleline}[1]{{\fontsize{21}{24}\selectfont\bfseries #1\par}\vspace{2pt}}
+\newcommand{\sub}[1]{\par\vspace{5pt}{\large\sffamily\bfseries\color{sea}#1\par}\nopagebreak}
+\newcommand{\note}[2]{\href{https://github.com/chah-p7/gravity-cft-reconstruction/blob/45fefeaf7601cd8ca84cdb75810b3e5d8a494426/notes/#1.md}{#2}}
+\newcommand{\U}{\mathbb U}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Map}{\operatorname{Map}}
+\newcommand{\entry}[3]{\par\noindent\hangindent=24pt\hangafter=1\makebox[24pt][l]{\sffamily\bfseries\color{sea}#1}\textbf{#2}\enspace #3\par}
+\begin{document}\color{ink}
+\titleline{The Partition Function as a Trace:\\From BV to Hochschild Cohomology Class}
+{\large\sffamily\bfseries\color{sea}Tianyi Zheng\par}
+Closing a Euclidean time interval gives a trace. The Batalin--Vilkovisky (BV) master equation gives a closed density. Under what conditions does this density define a Hochschild cohomology class, and what obstructs its deformation?
+
+\sub{Cyclicity from moving the cut}
+For a nonzero finite-dimensional complex state space $V$ with Hamiltonian $H$, set $A=\operatorname{End}(V)$ and $K_\beta=e^{-\beta H}$. Moving a cut on the thermal circle gives $\operatorname{Tr}(ab)=\operatorname{Tr}(ba)$. The partition function is a pairing
+\[
+ Z(\beta)=\operatorname{Tr}_V(K_\beta)
+ =\big\langle[\operatorname{Tr}_V],[K_\beta]\big\rangle,\qquad
+ [K_\beta]\in HH_0(A),\quad [\operatorname{Tr}_V]\in HH^0(A,A^\vee).
+\]
+For any ordinary unital algebra over a field $k$, write $A^\vee=\operatorname{Hom}_k(A,k)$ with $(a\lambda b)(x)=\lambda(bxa)$. Then
+\[
+ HH_0(A)=A/[A,A],\qquad
+ HH^0(A,A^\vee)=\{\lambda:\lambda(ab)=\lambda(ba)\}=HH_0(A)^\vee .
+\]
+Here $[A,A]$ denotes the span of commutators. For matrices it is precisely the traceless subspace, since off-diagonal units and diagonal differences are commutators. Thus the trace detects the entire quotient. With several matrix blocks, one needs the trace of each block.
+
+\sub{Derived closure and the coefficient system}
+Let $A$ now be a differential graded algebra and $P$ an $A$-bimodule modelling the interval. Write $A^e=A\otimes_k A^{\mathrm{op}}$. With $P$ viewed as a right $A^e$-module, the \note{bv-hochschild-comparison}{derived closure} and its linear dual satisfy
+\[
+ \U=P\otimes^{\mathbf L}_{A^e}A,\qquad
+ \U^\vee\simeq\mathbf R\operatorname{Hom}_{A^e}(A,P^\vee).
+\]
+This is tensor--Hom adjunction over $k$. In cochain grading, $H^{-j}(\U)=HH_j(A;P)$ and $H^j(\U^\vee)=HH^j(A;P^\vee)$. The closed insertion and its evaluation thus live on opposite sides of a canonical pairing. Identifying $\U$ with a geometric sewing complex still requires compatible boundary actions and, in continuous models, a choice of completion.
+\sub{Thermal interpretation}
+For a self-adjoint $H$ and $\beta>0$, differentiating the trace gives
+\[
+ -\partial_\beta\log Z(\beta)
+ =\frac{\langle[\operatorname{Tr}_V],[H K_\beta]\rangle}
+ {\langle[\operatorname{Tr}_V],[K_\beta]\rangle}.
+\]
+The mean energy changes the insertion while keeping the trace class fixed. The BV construction below instead varies a density against a fixed insertion.
+\vfill
+{\small\sffamily\color{mute}Background\quad \note{universal-trace}{Ward identities and traces}\quad / \quad\href{https://arxiv.org/abs/1206.5522}{Ayala--Francis, Theorem 3.19}\par}
+\newpage
+\titleline{From a BV density to a trace class}
+\sub{The master equation and the Ward identity}
+Use a unital dg BV algebra $(B,Q,\Delta)$ over a characteristic-zero field $k$, with $Q^2=\Delta^2=[Q,\Delta]=0$. Set $K=k((\hbar))$ and $D=Q+\hbar\Delta$. For a degree-zero interaction $I$, write $\mathcal A(I)=DI+\tfrac12\{I,I\}$. Let $I(t)$ solve $\mathcal A(I(t))=0$ in formal sources $t$. Put $I_*=I(0)$ and $D_*=D+\{I_*,-\}$. The BV second-order identity gives
+\[
+ w(t)=e^{(I(t)-I_*)/\hbar},\qquad
+ D_*w(t)=\hbar^{-1}w(t)\big(\mathcal A(I(t))-\mathcal A(I_*)\big)=0.
+\]
+The relative exponential is defined coefficientwise in $t$. Thus $[w(t)]$ is a \note{formal-bv-state}{cohomology-valued partition function} in the fixed complex $E=(B((\hbar)),D_*)$ with formal sources.
+
+\textbf{Comparison principle.} Work over $K$ in the closure formula on page 1. Assume a degree-zero pairing obeying BV integration by parts,
+\[
+ \langle D_*b,c\rangle+(-1)^{|b|}\langle b,d_{\U}c\rangle=0 .
+\]
+Equivalently, $\Phi:E\to\U^\vee$ is a chain map. Consequently, for a closed degree-zero insertion $u$, the trace class and scalar amplitude are
+\[
+ \tau_t=H^0(\Phi)[w(t)]\in HH^0(A;P^\vee)[[t]],
+ \qquad Z_u(t)=\langle\tau_t,[u]\rangle .
+\]
+Exact insertions decouple. The master equation supplies closedness. Constructing $\Phi$ from boundary data is the additional geometric problem.
+
+\sub{When the two obstruction theories agree}
+Fix $\langle 1,u\rangle=1$. Let $E_0=\ker\langle -,u\rangle$ and $W_0=\ker(\mathrm{ev}_u:\U^\vee\to K)$. For a small extension of local Artin $K$-algebras with kernel $J$, lift a normalized closed density reducing to $1$ to any normalized $\widetilde w$. The obstruction and its image are
+\[
+ o=[D_*\widetilde w]\in H^1(E_0)\otimes_K J,\qquad
+ o_{\mathrm{ev}}=H^1(\Phi|_{E_0})(o)\in H^1(W_0)\otimes_K J .
+\]
+Each vanishes exactly when its lift can be corrected. If $\Phi$ is a quasi-isomorphism, the split vacuum maps give a quasi-isomorphism on kernels. Exponential and logarithm are inverse on nilpotent perturbations, so normalized BV deformations and evaluation deformations agree in this model. Restricting to local counterterms needs a separate argument.
+\vfill
+{\small\sffamily\note{interacting-bv-trace}{BV obstruction theory, Sections 2 and 4}\quad / \quad\note{sewing-loop-trace}{Boundary sewing}\par}
+\newpage
+\titleline{Research programme and selected results}
+The programme separates three tasks. Determine the complex of insertions, construct an evaluation, and recover the physical theory from its amplitudes. The following results illustrate where additional physical input enters.
+
+\sub{1--2 \quad Locality and quantization}
+\textbf{Local sources.} Let $F$ be a covariant cochain model on open sets. Assume an exhaustive filtration starting at zero, with uniformly bounded cochain degrees on each graded piece and injective inclusion maps. The \href{https://github.com/chah-p7/gravity-cft-reconstruction/blob/45fefeaf7601cd8ca84cdb75810b3e5d8a494426/README.md}{source criterion} requires natural switches on each graded piece $G_p$, degreewise, with
+\[
+ S(1)=1,\quad S(fg)=S(f)S(g),\quad
+ \deg_t S\Big(\sum_i t_i f_i\Big)v\le p.
+\]
+Every vector must be fixed by a compactly supported switch, and switching with support compactly contained in $V$ must land in $G_p(V)$. These conditions imply Weiss descent. For finite disjoint unions $D$ of coordinate balls this gives
+\[
+ F(M)\simeq\underset{D\subseteq M}{\operatorname{hocolim}}F(D).
+\]
+The underlying extension is unique relative to fixed disk data. The evaluation remains a separate choice. For quantization the next test is whether the pairing on page 2 survives renormalization in a gauge theory with global flux sectors.
+
+\sub{3--4 \quad Sewing and reflection positivity}
+\textbf{Sewing.} With tensorial disjoint unions and coherent locally constant transport along a collar $C$, the \note{intrinsic-sewing}{cut diagram} gives $F(M_-\cup_C M_+)\simeq F(M_-)\otimes^{\mathbf L}_{F(C)}F(M_+)$. Unitary sewing alone need not give this formula for point-generated preparation spans. In twisted three-dimensional $\mathbb Z/2$ finite gauge theory,
+\[
+ Z(\mathbb{RP}^3)=\tfrac12\sum_{a\in H^1(\mathbb{RP}^3;\mathbb Z/2)}
+ (-1)^{\langle a^3,[\mathbb{RP}^3]\rangle}=0 .
+\]
+Both solid tori prepare nonzero vectors, yet their contraction vanishes. The full boundary state space is essential.
+
+\textbf{Positivity.} For the \note{scalar-axioms}{flat free real scalar} in $d\ge3$, let $J_x$ denote finite-order sources at a point of positive Euclidean time and $P=-\Delta_{\mathrm{Euc}}+m^2$, $m\ge0$. The reflection form has radical $PJ_x$. For the decaying Euclidean Green kernel the completion is
+\[
+ \overline{J_x/PJ_x}^{\,\mathrm{refl}}\cong
+ L^2\!\left(\mathbb R^{d-1},\frac{d^{d-1}p}{(2\pi)^{d-1}\,2\sqrt{|p|^2+m^2}}\right).
+\]
+
+\sub{5--6 \quad Reconstruction and gravity}
+In the \note{reconstruction}{positive-width bosonic sewing model}, continuous cylinder amplitudes and multi-cut reflection positivity, together with normalized multiplicative closed data and reflection compatibility, determine a unitary realization up to unitary natural isomorphism. The \note{bulk-boundary}{holographic question} is whether boundary data also distinguish bulk theories and their symmetries. General gravitational reconstruction remains open.
+\vfill
+{\small\sffamily\color{mute}Working notes prepared with AI assistance. Linked arguments are mostly in Chinese and have not been independently peer reviewed.\par}
+\end{document}

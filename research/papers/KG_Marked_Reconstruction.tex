@@ -1,0 +1,308 @@
+% !TEX program = xelatex
+% UTF-8. Requires XeLaTeX, xeCJK, Cambria, SimSun, Microsoft YaHei.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=25mm,bottom=24mm,headheight=17pt,headsep=13pt]{geometry}
+\usepackage{fontspec,xeCJK,amsmath,unicode-math}
+\setmainfont{Cambria}\setsansfont{Calibri}\setmathfont{Cambria Math}
+\setCJKmainfont[BoldFont=Microsoft YaHei Bold]{SimSun}
+\setCJKsansfont[BoldFont=Microsoft YaHei Bold]{Microsoft YaHei}
+\usepackage{xcolor,booktabs,array,fancyhdr}
+\definecolor{nav}{HTML}{163650}\definecolor{sea}{HTML}{006561}
+\definecolor{accent}{HTML}{943D22}\definecolor{pale}{HTML}{EDF5F4}
+\usepackage[unicode,colorlinks,urlcolor=sea,linkcolor=sea,pdftitle={全标记相对万有迹与真空重构}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea}量子场论构造\enspace / \enspace 万有迹与重构}
+\fancyhead[R]{\small\sffamily\color{nav}KLEIN--GORDON\quad / \quad AQFT}
+\fancyfoot[L]{\sffamily\small\color{nav}研究稿 \quad 2026 年 12 月 22 日 \quad · \quad 数学物理}
+\fancyfoot[R]{\sffamily\bfseries\color{nav}\thepage}
+\renewcommand{\headrulewidth}{.32pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1.5em}
+\linespread{1.26}\raggedbottom
+\newcommand{\sect}[2]{\par{\sffamily\bfseries\Large\color{nav}\textcolor{sea}{#1}\quad #2\par}\smallskip}
+\newcommand{\subx}[1]{\par\smallskip{\sffamily\bfseries\large\color{sea}#1\par}}
+\newcommand{\note}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{8pt}\colorbox{pale}{\parbox{\dimexpr\linewidth-16pt}{\color{nav}#1}}\par\endgroup}
+\newcommand{\CC}{\mathbb C}\newcommand{\RR}{\mathbb R}
+\newcommand{\HH}{\mathbb{HH}}\newcommand{\U}{\mathbb U}
+\newcommand{\LL}{\mathbb L}\newcommand{\A}{\mathcal A}
+\newcommand{\D}{\mathcal D}\newcommand{\F}{\mathcal F}
+\newcommand{\HHil}{\mathcal H}\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\Sym}{\operatorname{Sym}}\newcommand{\spt}{\operatorname{supp}}
+\newcommand{\Ad}{\operatorname{Ad}}\newcommand{\one}{\mathbf 1}
+\newcommand{\lie}{\mathrm i}\newcommand{\Ef}{E_{\rm adv}}\newcommand{\Er}{E_{\rm ret}}
+\newcommand{\vv}{\boldsymbol{v}}\newcommand{\dd}{\mathrm d}
+\newcommand{\bkg}{\symbfcal C}
+\newcommand{\op}{\mathrm{op}}\newcommand{\ex}{\mathrm e}
+\newcommand{\wt}{\widetilde}\newcommand{\mat}{\operatorname{Mat}}
+\newcommand{\clos}{\operatorname{cl}}\newcommand{\alg}{\mathrm{alg}}
+\begin{document}
+{\LARGE\sffamily\bfseries\color{nav} 全标记相对万有迹与真空重构\par}
+{\large\sffamily\color{sea}有质量 Klein--Gordon 场的逐阶计算及相互作用场的逆问题\par}
+\medskip
+
+我们从一个含质量参数的微分算子和量子分部积分法则出发，计算局域切口复形及其插入。反射正性给出物理态空间。解析延拓把同一二点核分成正频部分与因果交换子，进而恢复 Weyl 代数、局域网和时间演化。最后研究忘掉真空取值后还能逆推出什么。
+
+\note{\textbf{三个结论}\quad 自由场的欧氏温和闭合由分部积分唯一确定。洛伦兹操作标记在正能谱条件下也唯一确定该场的真空矩。一般相互作用理论可以从带缝合的标记重构操作，并用正核分类循环实现。单独选出真空存在相共存障碍。}
+
+\subx{全标记的含义}
+取上链分次，代数导出运算在稳定 $\infty$ 范畴 $\mathbf{Mod}_{\CC}$ 中进行。对代数 $D$、左模 $K$ 与右模 $R$，采用带系数的相对迹
+\[
+ \U_D(K,R)=\HH_{\CC}(D;K\otimes_{\CC}R)
+ \simeq R\otimes_D^{\LL}K .
+\]
+把 Hochschild 链中的 $K$ 移到右端即得双侧 bar 构造。采用多个切口时，保留每条腿、单位、消去中间标记的映射及全部相干性。还记录源的实线性结构、支撑、反射或对合、几何平移。物理标量取值另列。以下两类切口会给出不同对象。
+\begin{center}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{@{}p{.21\linewidth}p{.34\linewidth}p{.38\linewidth}@{}}
+\toprule
+\textbf{切口} & \textbf{保留的量} & \textbf{计算所得}\\
+\midrule
+欧氏分部积分模 & 作用量、局域源与反射配对 & 局域方程商、全空间矩与制备态\\
+洛伦兹可表端点 & 有序插入、消缝、对合及平移 & 有序乘法、因果核与状态选择问题\\
+\bottomrule
+\end{tabular}
+\end{center}
+\subx{范围与约定}
+取 $d=1+s\ge2$，平直时空，实标量场，$m>0$，$\hbar=c=1$。源耦合及动能项均取标准归一化。空间 Fourier 变换用 $\widehat f(p)=(2\pi)^{-s/2}\int e^{-ip\cdot x}f(x)\,\dd^s x$，内积第二项线性。第 2--6 页给出两个方向的自由场证明，第 7--9 页给出相互作用的重构定理、响应公式及反例。
+ 
+下文的“全”指在明确给定的操作范畴内取所有可表端点、所有有限标记串和消缝。任何额外缺陷或边界条件都要先指定其模。代数计算、分布连续性、Hilbert 完成与 $C^*$ 完成分步进行。没有使用无限体积的有限热迹假设。
+\newpage
+\sect{01}{欧氏切口的导出计算}
+在欧氏开集 $U$ 上取 $V=C_c^\infty(U;\CC)$ 和 $F=\Sym V$。记 $P_E=-\partial_\tau^2-\Delta_x+m^2$，$M_f$ 是乘以形式生成元 $\phi(f)$，$\partial_h$ 是满足 $\partial_h\phi(f)=(h,f)=\int hf$ 的导子。$D$ 由两族操作生成，同族可交换，$[\partial_h,M_f]=(h,f)$。这是对源多项式作微分的代数。洛伦兹场算符尚未定义。
+
+左模 $K=F$ 取上述作用。右模 $R=F$ 规定
+\[
+ r\cdot M_f=M_fr,\qquad r\cdot\partial_h=M_{P_E h}r-\partial_h r.
+\]
+右微分互相交换源于 $P_E$ 对称。直接展开可验右模关系。第二式是额外输入的量子分部积分法则，它同时指定涨落尺度。
+\subx{命题 1\quad 全部次数和任意有限切口}
+取外积次数 $j$ 位于上同调次数 $-j$。令 $\iota_\ell$ 表示删去第 $\ell$ 个外因子，则
+\[
+ \U_D(K,R)\simeq \left(F\otimes\Lambda^\bullet V,d\right),\qquad
+ d(r\otimes h_1\wedge\cdots\wedge h_j)
+ =\sum_\ell(-1)^{\ell-1}(M_{P_Eh_\ell}-\partial_{h_\ell})r\otimes\iota_\ell(h_1\wedge\cdots\wedge h_j).
+\]
+设 $B=\Sym V$ 为微分生成的子代数。PBW 正规序给出 $D$ 为自由右 $B$ 模，$K=D\otimes_B\CC$。以 $B$ 的增广 Koszul 分解作导出张量积即得上式。无限标签通过有限标签的过滤余极限计算。
+
+将测试函数零延拓，令 $C=P_E^{-1}$ 为全空间 Schwartz 逆，Fourier 乘子为 $(p_0^2+|p|^2+m^2)^{-1}$。定义 $D_C$ 为把多项式中每一对标签收缩成 $(f,Cg)$ 后求和的算子。它局部幂零，且 $[D_C,M_{P_Eh}]=\partial_h$。故
+\[
+ e^{D_C}(M_{P_Eh}-\partial_h)e^{-D_C}=M_{P_Eh}.
+\]
+$P_E$ 在 $V$ 上单射。选取 $P_EV$ 的线性补，纯乘法 Koszul 复形只消去 $P_EV$，故
+\[
+ \boxed{H^0\U_D(K,R)\cong\Sym(V/P_EV),\qquad H^{k\ne0}\U_D(K,R)=0.}
+\]
+这是经 Wick 换序的线性同构。一般重叠区域上的原乘法不自动下降。对不交插入，跨区的导数配对为零，原乘法给出链映射。
+
+更一般地，圆周上 $n\ge1$ 个分裂系数 $K_i\otimes R_i$ 顺次以导出张量相接，最后取 Hochschild 迹。按每段 bar 分组，结果为 $\bigotimes_i(R_i\otimes_D^{\LL} K_{i+1})$，下标循环。若各腿取上述物理模或自由秩一模，四种段分别给出上述复形、$R$、$K$、$D$。有限自由模再加矩阵指标。域上的 Künneth 公式即给全部串的上同调。
+\newpage
+\sect{02}{从全空间闭合到切口态空间}
+全空间改取 Schwartz 源，$P_E$ 在此为双射，命题 1 给出 $\U_{\mathcal S}\simeq\CC[0]$。要求闭合读数各阶为温和分布，分部积分关系由稠密性延拓。归一化 $\tau(1)=1$ 后有
+\[
+ \tau(F)=(e^{D_C}F)(0),\qquad
+ \tau\big(\phi(P_Eh)F\big)=\tau(\partial_h F).
+\]
+将 $h=Cf$ 代入即得递推。奇数矩全为零，偶数矩为所有完全配对的乘积之和。指数插入由收敛的矩展开定义，$Z(f)=\exp[-(f,Cf)/2]$。没有预设高斯测度。若只在全空间取紧支撑源，$P_E$ 不满射，不能省掉温和延拓这一步。
+\subx{反射内积与单粒子制备}
+令 $U_+=\{\tau>0\}$，$\Theta f(\tau,x)=\overline{f(-\tau,x)}$。由不交插入得到 $G(F,G')=\tau((\Theta F)G')$，相对边界在此消失。置 $\omega_p=\sqrt{|p|^2+m^2}$，计算时间 Fourier 积分
+\[
+ C(\tau;p)=\int_{\RR}\frac{\dd u}{2\pi}\frac{e^{iu\tau}}{u^2+\omega_p^2}
+ =\frac{e^{-\omega_p|\tau|}}{2\omega_p},\qquad
+ Tf(p)=\frac1{\sqrt{2\omega_p}}\int_0^\infty e^{-\omega_p\tau}\widehat f(\tau,p)\,\dd\tau .
+\]
+于是 $C(\Theta f,g)=\langle Tf,Tg\rangle_{L^2(\RR^s,\dd^s p)}$。像稠密，因为取 $f=a(\tau)b(x)$，其中 $a$ 非负、紧支于正半轴且非零，所得有界乘子处处严格正，$\widehat b$ 的集合稠密。
+
+还可验证 $\ker T=P_EV_+$，这里 $V_+=C_c^\infty(U_+)$。包含关系的一侧由分部积分得到。反向若 $Tf=0$，$u=Cf$ 在负半空间消失。在 $U_+$ 中取包含 $\spt f$ 于内部的紧长方体。其外部连通且 $P_Eu=0$，故由椭圆解析性和唯一延拓，$u$ 在长方体外消失。于是 $u\in V_+$ 且 $f=P_Eu$。
+\subx{所有粒子数与动力学}
+以 $:\!F\!:=e^{-D_C}F$ 作代表元。左右两侧的内部收缩抵消，剩下的配对为
+\[
+ G\left(:\!\prod_{i=1}^n\phi(f_i)\!:,:\!\prod_{j=1}^r\phi(g_j)\!:\right)
+ =\delta_{nr}\sum_{\pi\in S_n}\prod_{i=1}^n\langle Tf_i,Tg_{\pi(i)}\rangle ,
+\]
+其中 $n\ne r$ 时取零。因此把 $n$ 次 Wick 代表元送至 $\sqrt{n!}\,\Sym(Tf_1\otimes\cdots\otimes Tf_n)$，得到稠密等距嵌入。完成后有
+\[
+ \boxed{\HHil=\Gamma_s(L^2(\RR^s,\dd^s p)),\quad \Omega=[1],\quad
+ e^{-aH}=\Gamma_s(e^{-a\omega}),\quad H=\dd\Gamma(\omega).}
+\]
+这里 $\Sym$ 是正交对称化。正时间平移 $a\ge0$ 把 $Tf$ 乘以 $e^{-a\omega}$，从而确定半群。真空能量取零，谱隙为 $m$。谱演算给出幺正群 $e^{itH}$。
+\newpage
+\sect{03}{洛伦兹延拓、因果传播与 CCR}
+令 $P=\partial_t^2-\Delta_x+m^2$，取 $\tau=\epsilon+it$ 并令 $\epsilon\downarrow0$。对 Schwartz 测试函数，由质量壳上的快速衰减可取分布极限。于是
+\[
+ W_2(t,x)=\int_{\RR^s}\frac{\dd^s p}{(2\pi)^s\,2\omega_p}
+ e^{-i\omega_p t+ip\cdot x},\qquad
+ Kf(p)=\frac1{\sqrt{2\omega_p}}\int_{\RR} e^{i\omega_p t}\widehat f(t,p)\,\dd t.
+\]
+本页起 $K$ 表示质量壳限制。对实源 $W_2(f,g)=\langle Kf,Kg\rangle$。所有有序高阶矩由同一完全配对公式给出，每一对按原先的先后次序取 $W_2$。各配对内变量不重复，故是分离变量分布的张量积。
+
+\subx{传播子和归一化}
+取超前减推迟约定 $E=\Ef-\Er$。从上式相减得到
+\[
+ W_2-W_2^{\mathrm T}=iE,\quad
+ E(t;p)=-\frac{\sin(\omega_pt)} {\omega_p},\,
+ \Er(t;p)=\theta(t)\frac{\sin(\omega_pt)}{\omega_p},\,
+ \Ef(t;p)=-\theta(-t)\frac{\sin(\omega_pt)}{\omega_p}.
+\]
+这里 $E(t;p)$ 等为作用于空间 Fourier 模的乘子。两 Green 核在零点的导数跳跃为 $1$，满足 $P\Er=P\Ef=\delta$。有限传播速度给出因果支撑。$E(0)=0$，$\partial_t E(0)=-\delta_x$，故对第二个时间求导得到正号的等时对易关系。
+\[
+ S=C_c^\infty(\RR^{1+s};\RR)/PC_c^\infty(\RR^{1+s};\RR),\qquad
+ \sigma(f,g)=\int fEg=2\operatorname{Im}\langle Kf,Kg\rangle .
+\]
+若 $Ef=0$，则 $\Er f=\Ef f$ 同时具有未来及过去支撑，支撑紧，因而 $f\in PC_c^\infty$。反向由 Green 恒等式成立，故 $\sigma$ 在商上非退化。
+
+\subx{由矩恢复算符}
+在上页得到的有限粒子域定义实场 $\Phi(f)=a^\dagger(Kf)+a(Kf)$。对称张量的增添与收缩直接给出上面的全部矩和
+\[
+ [\Phi(f),\Phi(g)]=i\sigma(f,g)\one,\qquad
+ [\Phi(t,x),\partial_t\Phi(t,y)]=i\delta(x-y)\one .
+\]
+单粒子壳上测试函数的复线性跨度稠密，因为与之正交的壳分布必为零。Wick 向量逐阶稠密，故此实现循环。由矩完全相同，按多项式作用在真空的向量逐一对应，即得与矩重构的酉等价。有限粒子向量由 $\sqrt{n+1}$ 型估计是实场的解析向量，故可取自伴闭包。更明确地，令 $\varepsilon(z)=\bigoplus_{n\ge0}z^{\otimes n}/\sqrt{n!}$，$v=Kf$。在指数向量上解一参数群的方程给出\[\exp(i\Phi(f))\varepsilon(z)=e^{-\|v\|^2/2+i\langle v,z\rangle}\varepsilon(z+iv).\] 用此式复合两次即得
+\[
+ \boxed{W(f)=e^{i\Phi(f)},\qquad W(f)W(g)=e^{-i\sigma(f,g)/2}W(f+g),\qquad W(f)^*=W(-f).}
+\]
+\newpage
+\sect{04}{全标记洛伦兹迹与反向读取}
+取 $A=\bigoplus_{u\in S}\CC W(u)$，乘法与对合如上页。符号没有多余线性关系。有限个不同标签对应共轭作用的不同特征标 $v\mapsto e^{-i\sigma(v,u)}$，可选一个 $v$ 使这有限组特征值两两不同，再用 Vandermonde 矩阵分离每一项。相同论证适用于每个局域子代数。以所有酉表示的上确界作 $C^*$ 完成，得到 Weyl CCR 代数，范数由有限和的系数绝对值之和控制。
+
+\subx{命题 2\quad 可表端点及全部消缝}
+取有限自由右 $A$ 模的富集范畴 $\bkg$，对象为 $X_r=A^r$。对任意端点，
+\[
+ \U_{\bkg}(X_r,X_s)=
+ \int_{\LL}^{u}\bkg(u,X_s)\otimes_{\CC}\bkg(X_r,u)
+ \simeq \mat_{s\times r}(A)[0].
+\]
+证明可直接在 bar 链上进行。增广把一串箭头复合，在起点插入 $\mathrm{id}_{X_r}$ 给出额外退化，增广复形收缩。秩一时次数 $-n$ 为 $A^{\otimes(n+2)}$，微分交错合并相邻因子。于是上述迹的非零次数上同调全消失。对有序端点串先逐段作此收缩，消去中间标记即矩阵乘法。秩一时对任意 $n$ 得到精确的合成值
+\[
+ \boxed{\quad W(f_1)\cdots W(f_n)
+ =\exp\left[-\frac i2\sum_{j<k}\sigma(f_j,f_k)\right]W\left(\sum_j f_j\right).\quad}
+\]
+在完美模扩张中，同一 co-Yoneda 计算给出 $\operatorname{RHom}_A(X,Y)$。若取有界有限投射复形，直接逐次取矩阵的投影角，微分为 $d_Yu-(-1)^{|u|}u d_X$。此时可有非零的其他次数。
+\subx{从标记操作恢复传播子与几何}
+即使忘记原来的 Green 核，只要保留单位、消缝和实源标签，计算四次插入
+\[
+ W(af)W(bg)W(-af)W(-bg)=c(a,b)\one,\qquad
+ \sigma(f,g)=i\,\partial_a\partial_b c(0,0).
+\]
+实缩放去除了相位的 $2\pi$ 歧义。这里只对标量求导。正则表示之外不可对 $W(af)$ 作范数求导。给定测试函数拓扑与连续性，核定理唯一恢复分布 $E$。在这个模型中，质量可从壳支撑或 $C(a;p)/C(0;p)=e^{-a\omega_p}$ 读出。
+
+按支撑取 $\A(O)=C^*\{W(f):\spt f\subset O\}$。类空分离时 $\sigma=0$。若 $O$ 含 Cauchy 面，取从过去的 $0$ 过渡到未来的 $1$ 的光滑截断 $\chi$，使过渡带在 $O$ 内。$g=-P(\chi Ef)$ 紧支于该带，推迟解为 $-\chi Ef$，超前解为 $(1-\chi)Ef$，故 $Eg=Ef$。这证明时间片性质。再把紧支撑源按单位分解写为有限个内区源之和，Weyl 公式给出局域网的可加性。\par 平移标记 $f_a(t,x)=f(t-a,x)$ 给出 $Kf_a=e^{ia\omega}Kf$，故 $\alpha_a(W(f))=W(f_a)=e^{iaH}W(f)e^{-iaH}$。
+\newpage
+\sect{05}{忘掉真空后，哪些信息仍在}
+\subx{命题 3\quad 不预设准自由性的真空唯一性}
+固定上页的带标记 Weyl 操作、时空平移与时间定向。考虑有全部场矩的正则实现，要求矩为平移不变的温和 Wightman 分布，满足正能动量谱条件。在这个类中真空读数唯一。
+
+\textbf{证明}\quad 以第 4 页构造的真空为参照，记 $D_n=W_n-W_n^{(0)}$。归一化给出 $D_0=0$。按 $n$ 归纳。交换相邻两场的差为 $iE$ 乘以 $D_{n-2}$，故 $D_n$ 全对称。取使 $W_2(x-y)$ 的第一动量在未来壳的 Fourier 约定。谱条件令第一动量在闭未来锥，由对称性每个动量都在此锥。平移不变性强制 $\sum p_j=0$，所以全为零。又每个变量都满足 $P\Phi=0$，质量壳 $p_j^2=m^2>0$ 排除原点。因此 $D_n=0$，一次矩也由同一支撑论证为零。
+
+每个实场的单变量矩是高斯矩，高斯矩满足 Carleman 判据。由谱测度的矩确定性和 Weyl 乘法，
+\[
+ \omega_0(W(f))=e^{-\|Kf\|^2/2},\qquad
+ \omega_0\left(\prod_j W(f_j)\right)
+ =e^{-\frac i2\sum_{j<k}\sigma(f_j,f_k)-\frac12\|\sum_jKf_j\|^2}.
+\]
+故所有循环实现酉等价。如果取消真空谱要求，热态在同一操作代数上有不同的读数，例如逆温 $\beta>0$ 时把 $\|Kf\|^2$ 换成 $\int \coth(\beta\omega_p/2)|Kf(p)|^2\,\dd^s p$。
+
+\subx{核对高阶信息\quad 无标记的 Hochschild 同调}
+为避免混淆，另算代数型 Weyl 代数的普通 Hochschild 链。视 $S$ 为离散加法群 $S_\delta$，则
+\[
+ \boxed{HH_n(A;A)\cong\Lambda_{\CC}^n\big(S_\delta\otimes_{\mathbb Z}\CC\big),\qquad n\ge0.}
+\]
+这是代数张量积。它与连续、完成或光滑版本的同调分开理解。
+
+\textbf{证明}\quad 按词的总标签 $u$ 分块，将链 $(W_0,\ldots,W_n)$ 送到 $(W_0\cdots W_n;f_1,\ldots,f_n)$，其中 $W_j=W(f_j)$。此映射逐块可逆。首面删去 $f_1$，内面合并相邻标签，末面删去 $f_n$ 并以 $W_n$ 共轭总乘积。于是得到末端带特征标 $e^{-i\sigma(f_n,u)}$ 的群 bar 链。若 $u\ne0$，取特征值不为 $1$ 的 $v$。在全部位置交错插入 $v$ 给出该标量乘法与恒等的链同伦，故此块无同调。零块是平凡系数群同调，把 $S_\delta$ 写成有限生成自由阿贝尔子群的过滤并，逐个用环面同调即得公式。
+
+特别地，任何归一化循环迹因共轭不变而在 $u\ne0$ 时取 $\tau(W(u))=0$。它不正则。真空是切口上的正取值，无法用这一普通循环迹代替。
+\newpage
+\sect{06}{任意相互作用下成立的重构定理}
+\subx{定理 4\quad 操作与物理实现分两步重构}
+令 $\bkg$ 是任意小的 $\mathbf{Mod}_{\CC}$ 富集操作 $\infty$ 范畴，保留所有可表端点、任意有限段及消缝图。则可恢复全部富集映射对象与相干复合，精确到相应等价。若记录局域包含、对合和几何作用，也恢复这些结构。该结论无须自由性、微扰展开或质量隙。
+
+\textbf{证明}\quad 对每条边，导出余 Yoneda 增广的额外退化与第 5 页相同。对 $n$ 段保留切口，多重 bar 的分段增广等价于 $n$ 个映射对象的张量积。消去内部切口在零长度代表上把相邻箭头复合，插入切口的退化给单位。增广与按任意分组的复合相容，得到整个富集 Segal 图的等价。逐个开集进行且与记录的包含相容即可。这里的输入已含消缝数据，定理没有从未知经典拉氏量生成量子操作。
+
+\subx{物理实现的分类}
+取已恢复的有界物理观测量形成的含幺 $C^*$ 代数 $\A$，给定时间自同构群 $\alpha_t$。若起点是代数链，还需给出物理商与完成规则。所有带指定平移不变循环向量的协变正能实现，在保持标记和真空的酉等价下，恰由以下核 $G:\A\times\A\to\CC$ 分类。
+\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parskip}{1pt}
+\item $G$ 半双线性且正半定，$G(1,1)=1$，$G(a,b)=G(1,a^*b)$。
+\item $G(\alpha_t a,\alpha_t b)=G(a,b)$，且 $G(a,\alpha_t a)$ 对 $t$ 连续。
+\item $G(a,\alpha_t a)$ 的谱测度支撑于 $[0,\infty)$，采用 $e^{it\lambda}$ 约定。
+\end{enumerate}
+空间平移和联合谱条件可一同加入。若还要求不变向量唯一，再要求相应的零动量投影秩一。
+
+\textbf{证明}\quad 置 $\omega(a)=G(1,a)$。由正性和 $c^*c\le\|c\|^2\one$，
+\[
+ G(ca,ca)\le \|c\|^2G(a,a).
+\]
+故 $N=\{a:G(a,a)=0\}$ 为左理想。定义
+\[
+ \HHil_G=\overline{\A/N},\quad \pi_G(c)[a]=[ca],\quad
+ \Omega_G=[1],\quad U_G(t)[a]=[\alpha_t a].
+\]
+不变性给酉性，连续性由 $\|(U_G(t)-1)[a]\|^2=2G(a,a)-2\operatorname{Re}G(a,\alpha_t a)$ 得到。谱条件在稠密向量上排除负谱投影，故生成元非负。反向从任一实现取向量 Gram 核即可。若两核相同，$\pi_1(a)\Omega_1\mapsto\pi_2(a)\Omega_2$ 延拓为唯一的保标记、保真空酉算符，同时交织时间演化。证毕。
+
+由此得到所有允许实现的集合，也可对这些循环实现取直和。直和通常没有唯一真空。无界多项式场可在共同不变域上作代数 GNS，闭包与自伴性仍须另证。
+\newpage
+\sect{07}{从一对局域算符的响应恢复真空}
+以下逆公式给出一个弱于预先提供所有真空矩的取值方案。实验仍需对远处任意局域插入 $D$ 记录响应。它没有把未知相的信息隐藏在操作的复合律里。
+\subx{定理 5\quad 类空平均公式}
+考虑 $d\ge2$ 的局域玻色观测量网。假设真空表示循环，时空平移群 $U(x)$ 强连续，$U(x)\Omega=\Omega$，平移不变子空间为 $\CC\Omega$。取有界局域 $A,B$，记
+\[
+ r(A,B)=\omega([A,B]),\qquad r(A,B)\ne0 .
+\]
+取有正有限体积的有界开集 $Q\Subset\{x:x^2<0\}$，用 $LQ$ 表示整体按因子 $L>0$ 放大。对任何有界局域 $D$，
+\[
+ \boxed{\displaystyle
+ \omega(D)=\frac{1}{r(A,B)}
+ \lim_{L\to\infty}\frac{1}{|LQ|}\int_{LQ}r(A,B\alpha_x(D))\,\dd^d x .}
+\]
+因此只要有这一族复合插入的标量响应，就可恢复该相的全部真空读数和定理 4 的核。取 $D=1$ 即得分母，整体响应归一化也会消去。
+
+\textbf{证明}\quad 紧包含保证对所有充分大的 $L$，每个 $x\in LQ$ 同时使 $D$ 的平移支撑与 $A$ 的支撑类空分离。由局域性
+\[
+ [A,B\alpha_x(D)]=[A,B]\alpha_x(D).
+\]
+右边的真空矩等于 $\langle [A,B]^*\Omega,U(x)D\Omega\rangle$。由平移群联合谱定理，
+\[
+ \frac1{|LQ|}\int_{LQ} U(x)\,\dd^d x
+ =\int \left(\frac1{|Q|}\int_Q e^{iLp\cdot y}\,\dd^d y\right)\dd P(p)
+ \ \xrightarrow{\text{强}}\ P(\{0\}).
+\]
+括号内在零点为 $1$，其余处由 Riemann--Lebesgue 引理趋零，模至多为 $1$。在每个向量的谱测度上用支配收敛即得强收敛。代入 $P(\{0\})=|\Omega\rangle\langle\Omega|$ 得结论。局域代数的并在准局域代数中范数稠密，故读数唯一延拓。
+\subx{为什么非平凡正能真空能找到参考对}
+若全部局域交换子的读数为零，连续性给出迹态。对任意局域 $a$，
+\[
+ \omega(a^*\alpha_x(a))=\omega(a\alpha_{-x}(a^*)).
+\]
+左边的谱支撑在闭未来锥，右边在闭过去锥，故只剩零动量。于是 $\pi(a)\Omega$ 对所有平移不变。由秩一条件和循环性，整个 Hilbert 空间只有一维。故任何非一维且满足联合正能谱的上述理论都存在可用的 $A,B$。
+
+若不变空间更大，平均只给出 $\langle[A,B]^*\Omega,P(\{0\})D\Omega\rangle$，一般不能分解为两个读数。对费米理论可直接应用于局域偶观测量网。普通线性源的二点响应未必包含这里所需的复合插入信息。
+\newpage
+\sect{08}{相共存给出的反例与结论}
+\subx{定理 6\quad 单靠操作标记不能为所有相互作用理论选定真空}
+在二维双阱标量场的相共存区，Glimm、Jaffe 和 Spencer 的构造给出同一相互作用的两个纯相。它们满足 Wightman 条件，具有质量隙，在各自的真空表示中真空唯一，且由 $\phi\mapsto-\phi$ 交换。对同一固定的奇场标记有
+\[
+ \omega_\pm(\phi(f))=\pm v\!\int f,\qquad v>0.
+\]
+这里调用的是已知的构造性场论结果 [3--5]。以下说明为何它给出完全相同的操作输入，避免预设两相的具体算符代数相等。
+
+在两个理论的共同测试函数多项式 $*$ 代数 $\mathfrak B$ 上取对应场表示 $\pi_\pm$，令
+\[
+ \mathfrak A=\mathfrak B/(\ker\pi_+\cap\ker\pi_-),\qquad
+ \phi(f)=(\phi_+(f),\phi_-(f)).
+\]
+运算各自在不变多项式域进行。等价地取直积表示中由以上成对场生成的代数。局域子代数按共同的支撑标签定义。核的交对平移和对合稳定，因而该代数、所有可表标记、消缝、平移和对合在选择状态前均已固定。两种真空读数都下降到这个商，且在同一奇标记上不同。保留场标记和真空的酉等价将迫使所有期望值相等，矛盾。
+
+两相原场的偶数矩由对称性相同。为了显式看到完整二点函数的歧义，固定同一新标记 $\psi(f)=\phi(f)+c(\int f)\one$，其中 $c$ 为非零实数。展开得
+\[
+ W_{2,+}^{\psi}(f,g)-W_{2,-}^{\psi}(f,g)=4cv\left(\int f\right)\left(\int g\right).
+\]
+这一差异来自一阶矩，对连通二点函数没有贡献。若允许翻转所有奇标记，或只测偶子代数，不能用这个差别来区分两相。若真空制备及标量取值本身已标记，则两组输入已经不同。
+
+\note{\textbf{结论}\quad 全标记消缝恢复量子操作。真空实现由允许的正核分类。给定一相的复合响应，可在第 8 页的条件下恢复该核。缺少相选择时，连正能、质量隙和逐相真空唯一都无法保证跨相唯一性。以上未建立任意经典相互作用的非微扰存在性。}
+\subx{参考文献}
+{\small
+[1] C. J. Fewster, K. Rejzner, \href{https://arxiv.org/abs/1904.04051}{Algebraic Quantum Field Theory -- an introduction}, §§2--5.\\
+{}[2] I. Khavkine, V. Moretti, \href{https://arxiv.org/abs/1412.5945}{Algebraic QFT in Curved Spacetime and quasifree Hadamard states}.\\
+{}[3] J. Glimm, A. Jaffe, T. Spencer, \href{https://doi.org/10.1090/S0002-9904-1976-14124-9}{Phase transitions in $P(\phi)_2$ quantum fields} (1976).\\
+{}[4] A. Jaffe, \href{https://arthurjaffe.com/Assets/pdf/Quantum-Theory_Relativity.pdf}{Quantum Theory and Relativity}, Theorem VIII.2.\\
+{}[5] A. Jaffe, \href{https://mathpicture.fas.harvard.edu/sites/g/files/omnuum6611/files/mathpicture/files/cmsa-ymsc-literature-reduced-size.pdf}{Is Relativity Compatible with Quantum Theory?}, 2 December 2020, pp. 43--45.
+}
+\end{document}

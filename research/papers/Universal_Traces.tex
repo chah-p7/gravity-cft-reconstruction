@@ -1,0 +1,101 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,top=27mm,bottom=26mm,headheight=16pt,headsep=16pt]{geometry}
+\usepackage{fontspec}\setmainfont{Cambria}\setsansfont{Calibri}
+\usepackage{amsmath,unicode-math}\setmathfont{Cambria Math}
+
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{162E44}
+\definecolor{sea}{HTML}{006C68}
+\definecolor{mute}{HTML}{495E70}
+\usepackage[colorlinks,urlcolor=sea,pdftitle={Universal traces in quantum field theory},pdfauthor={chah-p7}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea}RESEARCH PROGRAMME \quad / \quad MATHEMATICAL PHYSICS}
+\fancyhead[R]{\small\sffamily\color{mute}22 December 2026}
+\fancyfoot[L]{\small\sffamily\color{mute}\href{https://github.com/chah-p7/gravity-cft-reconstruction}{chah-p7 / gravity-cft-reconstruction}\quad\textperiodcentered\quad Working draft}
+\fancyfoot[R]{\small\sffamily\bfseries\thepage\ / 3}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\linespread{1.07}
+\newcommand{\titleline}[1]{{\fontsize{23}{26}\selectfont\bfseries #1\par}\vspace{2pt}}
+\newcommand{\sub}[1]{\par\vspace{5pt}{\large\sffamily\bfseries\color{sea}#1\par}\nopagebreak}
+\newcommand{\note}[2]{\href{https://github.com/chah-p7/gravity-cft-reconstruction/blob/45fefeaf7601cd8ca84cdb75810b3e5d8a494426/notes/#1.md}{#2}}
+\newcommand{\U}{\mathbb U}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Map}{\operatorname{Map}}
+\newcommand{\entry}[3]{\par\noindent\hangindent=24pt\hangafter=1\makebox[24pt][l]{\sffamily\bfseries\color{sea}#1}\textbf{#2}\enspace #3\par}
+\begin{document}\color{ink}
+\titleline{Universal traces in quantum field theory}
+{\large\itshape When do local insertions determine a global complex before a physical amplitude is chosen?\par}
+
+A closed amplitude may vanish because two nonzero contributions cancel. If one retains only what that amplitude detects, the cancellation can look like a relation among local observables. This project asks which relations already follow from local operations and which arise only after choosing a physical evaluation.
+
+\sub{The proposed separation}
+For a spacetime $M$, write an amplitude with an insertion $O$ as
+\[
+ \mathrm{Obs}(M)\xrightarrow{\ \tau_M\ }\U_\hbar(M)
+ \xrightarrow{\ Z_M\ } k[[\hbar]],\qquad
+ \langle O\rangle_M=Z_M(\tau_M(O)).
+\]
+The \emph{universal trace} corepresents coherent linear evaluations of a specified diagram of insertions and Ward relations. Its universality is relative to that diagram. Positivity, normalization and compatibility with disjoint union constrain the choice of $Z$. A categorical trace is one possible model for $\U$ when a comparison has been established.
+
+\sub{Six questions guiding the programme}
+\entry{01}{Local determination.}{Which operations on finite families of disks determine the global complex, including relations among relations?}
+\entry{02}{BV quantization.}{When does a solution of the quantum master equation permit a normalized evaluation extending prescribed amplitudes?}
+\entry{03}{Sewing.}{When can one forget auxiliary cuts while retaining physical twists and the actual propagation length?}
+\entry{04}{Physical realization.}{Which evaluations give a positive Hilbert space, local fields, positive energy and a unique vacuum?}
+\entry{05}{Reconstruction.}{What can amplitudes recover about operators, symmetries and the underlying Batalin--Vilkovisky (BV) theory?}
+\entry{06}{Gravity and holography.}{Which bulk data can boundary measurements distinguish, and which boundary theories admit a bulk realization?}
+\vfill
+{\small\sffamily\color{mute}The results below are claims in working notes. The links lead to their hypotheses and arguments, mostly in Chinese. General quantum gravity/CFT equivalence remains open.\par}
+\newpage
+\titleline{When local sources suffice}
+Let $\mathcal B$ consist of finite disjoint unions of coordinate balls, including the empty set, in a fixed smooth spacetime. An independently constructed covariant complex $F$ on open sets restricts to disk data $A$. The first question is whether
+\[
+ \eta_U:\quad\U_A(U)=\underset{D\in\mathcal B,\ D\subseteq U}{\operatorname{hocolim}} A(D)
+ \longrightarrow F(U)
+\]
+is an equivalence. Here the diagram keeps joint insertions and their inclusion maps.
+
+\sub{A counterexample from finite gauge theory}
+Consider the two twists $s=0,1$ of three-dimensional $\mathbb Z/2$ Dijkgraaf--Witten theory. Both have the same ordinary point-insertion algebra $\C$. On a connected closed oriented three-manifold their amplitudes are
+\[
+ Z_s(M)=\tfrac12\sum_{a\in H^1(M;\mathbb Z/2)}
+ (-1)^{s\langle a^3,[M]\rangle},\qquad
+ Z_s(\mathbb{RP}^3)=\tfrac12(1+(-1)^s).
+\]
+Take $F_s(\mathrm{int}\,L)$ to be the span of the preparation $Z_s(L)$ with point insertions. Reflection detects every nonzero preparation. In a genus-one Heegaard splitting of $\mathbb{RP}^3$, both solid tori and the collar give one-dimensional spans. For $s=1$ the closed span vanishes. The proposed excision map is therefore $\C\otimes_{\C}^{\mathbf L}\C\to0$.
+
+Unitary sewing still holds in the full torus state space. This example limits what one can infer from point-generated preparations alone. It leaves open reconstructions that retain line defects or the full boundary data.
+
+\sub{A sufficient condition on the cochain model}
+Suppose $F$ has an exhaustive increasing filtration starting at zero. Each graded piece $G_p$ is uniformly bounded in cochain degree with degreewise injective inclusion maps. Before passing to cohomology, let a smooth function $f$ modulate sources by $S(f)$, naturally under inclusions, with $S(1)=1$ and $S(fg)=S(f)S(g)$.
+
+Require polynomial response of degree at most $p$ to finite linear combinations of switches. Every vector must be fixed by some compactly supported switch, and switching inside $V$ must give a vector from $G_p(V)$. Multiplication of a compactly supported $p$-point kernel by $f^{\boxtimes p}$ illustrates these conditions.
+
+\textbf{Result.} These assumptions imply Weiss descent and make $\eta_U$ an equivalence. The extension with specified disk identification is unique up to contractible choice. The argument does not require switches to commute with the internal differential.
+\vfill
+{\small\sffamily\href{https://github.com/chah-p7/gravity-cft-reconstruction/tree/45fefeaf7601cd8ca84cdb75810b3e5d8a494426}{Conjecture A in the README}\quad / \quad\href{https://arxiv.org/abs/hep-th/9111004}{Freed--Quinn}\quad / \quad\href{https://arxiv.org/abs/1206.5522}{Ayala--Francis}\par}
+\newpage
+\titleline{What the construction recovers}
+\sub{Linear evaluations and sewing}
+Under the source hypotheses, for every coefficient complex $V$ one obtains
+\[
+ \Map(F(U),V)\simeq\lim_{D\in(\mathcal B/U)^{\mathrm{op}}}\Map(A(D),V).
+\]
+A finite configuration misses some slice in any infinite family of distinct parallel collar slices. Deleting individual slices therefore gives a Weiss cover. Descent recovers the global object from the pieces with variable cuts. With tensorial disjoint unions and coherently locally constant collar and module transport, this becomes the \note{intrinsic-sewing}{derived tensor product} of the two sides over the collar algebra.
+
+\sub{Quantization and physical states}
+The \note{interacting-bv-trace}{BV obstruction analysis} separates three questions. Can the action be quantized? Can the evaluation be lifted order by order? Can its vacuum value be fixed? A chain-level pairing relates the first two obstruction problems, and a quasi-isomorphism of the relevant complexes identifies them. Normalization can still fail.
+
+For a flat free real scalar in dimension $d\geq3$, the notes identify the null space of the reflection form on finite-order sources at a fixed positive-time point with the image of the field equation. Completing the quotient gives the \note{scalar-axioms}{one-particle space}. For a general evaluation, spectral support and positivity still need independent tests.
+
+\sub{Two inverse problems}
+In a \note{reconstruction}{bosonic sewing model} with positive-width collars, continuity and multi-cut reflection positivity, the notes reconstruct unitary realizations and their automorphisms from closed amplitudes. Recovering a BV action requires more data. In \note{bv-reconstruction}{finite formal models}, marked source actions and nondegenerate contact pairings recover operations lost by the linear resolution alone. Extending this comparison to gauge fields and to \note{bulk-boundary}{bulk--boundary reconstruction} remains open.
+
+\sub{A question for higher geometry}
+In the setting of Schreiber's \href{https://arxiv.org/abs/1402.7041}{\emph{Quantization via Linear Homotopy Types}}, can one express local source switching intrinsically in a cohesive $\infty$-topos? A first test would be to identify what replaces compactly supported smooth cutoffs, and whether it still yields descent for a linear gauge complex with nontrivial flux sectors.
+\vfill
+{\small\sffamily\color{mute}Research in progress, prepared with AI assistance. The proposed criteria and comparisons have not been independently peer reviewed.\par}
+\end{document}
+
+
+
