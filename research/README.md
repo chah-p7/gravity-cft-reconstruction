@@ -18,6 +18,12 @@
 2. [连续四次振子的 BV 收缩、物理能量估计与 Weiss 余下降](BV_Energy_Weiss_Quartic_QM_zh.md)
 3. [从二点响应到局域 BV 收缩](BV_Response_phi4_2_zh.md)
 
+## 猜想 A∞ 的第二层
+
+[猜想 A∞ 第二层的相对迹重构与实验实现](A_infty_II_Relative_Trace_zh.md) · [PDF，20 页](papers/A_infty_II_Relative_Trace_zh.pdf) · [算例检验](../tests/verify_A_infty_II.py)
+
+固定 $S=H^0_{\rm int}(A)$，研究带标架余环与导出代数的双向重构。第 5–7 节列出几何切割、参数族下降与实验弱等价的条件。第 8、10 节分别说明零次读数和正能谱的限制。一般非微扰场论是否满足这些条件仍须逐项验证。
+
 ## 证明路线
 
 | 问题 | 研究稿 |
