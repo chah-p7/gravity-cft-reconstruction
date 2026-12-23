@@ -43,3 +43,11 @@ python -B tests/verify_relative_trace.py
 
 - [球面障碍](verify_observable_obstruction.py)核对八面体的赤道绕数、球面陈数、相对连接类及 Mayer–Vietoris 正合性。
 - [相对万有迹](verify_relative_trace.py)核对环上关系的两次取锥、扇区探针和二值相位分离。有限算例不检验一般物理完备化。
+
+## 第二层实验商
+
+运行 [verify_A_infty_II_quotient.py](verify_A_infty_II_quotient.py) 可独立复核[续篇](../research/A_infty_II_Observable_Quotient_zh.md)的四项有限计算。仅使用 Python 3 标准库，不计入上面的自动发现统计。
+
+```sh
+python -B tests/verify_A_infty_II_quotient.py
+```

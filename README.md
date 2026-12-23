@@ -23,6 +23,8 @@ $\mathbb U$ 表示相容线性取值的万有迹。$Z_M$ 是一次具体取值�
 
 固定 $S=H^0_{\rm int}(A)$，研究带标架余环与导出代数的双向重构。第 5–7 节列出几何切割、参数族下降与实验弱等价的条件。第 8、10 节分别说明零次读数和正能谱的限制。一般非微扰场论是否满足这些条件仍须逐项验证。
 
+[续篇　零次实验商与导出局部化](research/A_infty_II_Observable_Quotient_zh.md) 将端点推广到 $S=H^0(A)/I$，证明余单位纤维的次数判据和保留相对迹的乘法判据，并计算双扇区往返类。
+
 ## 先读哪一篇
 
 - **从物理入门**　[切开路径积分以后（18 页讲义）](research/papers/QFT_from_Cuts_zh.pdf) → [Klein–Gordon 场的完整计算](research/papers/KG_Marked_Reconstruction.pdf)。[讲义源码、研究稿与分主题目录](research/README.md)。
