@@ -10,6 +10,8 @@
 |---|---|---|---|
 | 局域插入是否已经足够？ | [1　局域决定性](01-local.md) | 链复形、Čech 覆盖 | 局域源分解每一条关系，闭振幅可能额外相消 |
 | 所有不可见源都来自微分方程吗？ | [1A　实验商](01a-experimental-sources.md) | 分布、Green 算子、条件期望 | 比较单质量、稀疏质量谱及高斯收缩 |
+| 可测障碍一定要消失吗？ | [1B　可观测障碍](01b-observable-obstructions.md) | 相对上同调、Yoneda | 球面陈数、有限窗口与双对偶 |
+| 如何从实验表恢复相对万有迹？ | [1C　相对重构](01c-relative-reconstruction.md) | 余纤维、过滤余极限 | 构造 $K,a$，检验相位控制和封口丢失的读数 |
 | 已解主方程，为何取值还不唯一？ | [2　取值障碍](02-quantization.md) | 形式幂级数、Hom 微分 | 比较高斯与纯四次势，计算提升障碍 |
 | 积掉一部分场到底得到什么？ | [3　相对迹](03-relative-trace.md) | de Rham 复形、层对偶、群同调 | 分别计算几何余单位和代数闭合，核对两路积分 |
 | 分两次积分会丢掉什么？ | [3A　系数复合](03a-relative-composition.md) · [3B　相对反常](03b-relative-anomaly.md) | 双模、Lie algebroid、Berezin 密度 | 从剩余作用读出 Jacobian，区分密度与分布型取值 |

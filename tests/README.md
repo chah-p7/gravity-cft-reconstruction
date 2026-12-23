@@ -2,7 +2,7 @@
 
 [总纲](../README.md) · [证明集](../proofs/README.md) · [专题原稿](../notes/README.md)
 
-在仓库根目录运行。只依赖 Python 3 标准库。
+在仓库根目录运行。下列 unittest 测试只依赖 Python 3 标准库。
 
 ```sh
 python -B -m unittest discover -s tests -v
@@ -31,3 +31,15 @@ python -B -m unittest discover -s tests -v
 | 6 | [test_q_gravity.py](test_q_gravity.py) | 4 | Q 流形、有限主方程与 Massey 积 |
 
 当前共 17 个测试文件、87 项检验。
+
+## 猜想 A 的独立算例
+
+另有两个使用 SymPy 的脚本，不计入上面的 unittest 项数。请在已安装 SymPy 的 Python 3 环境中运行。
+
+```sh
+python -B tests/verify_observable_obstruction.py
+python -B tests/verify_relative_trace.py
+```
+
+- [球面障碍](verify_observable_obstruction.py)核对八面体的赤道绕数、球面陈数、相对连接类及 Mayer–Vietoris 正合性。
+- [相对万有迹](verify_relative_trace.py)核对环上关系的两次取锥、扇区探针和二值相位分离。有限算例不检验一般物理完备化。

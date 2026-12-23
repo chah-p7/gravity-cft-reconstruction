@@ -13,6 +13,10 @@ $$
 
 $\mathbb U$ 表示相容线性取值的万有迹。$Z_M$ 是一次具体取值。若只积掉部分场，结果可以是留在基底上的量子态。下文的每个比较都要指定输入、系数与等价的层次。
 
+## 猜想 A 的相对重构
+
+[可观测障碍与 Yoneda 重构](proofs/01b-observable-obstructions.md) → [从实验表构造相对万有迹](proofs/01c-relative-reconstruction.md)。在带标记的线性实验中，可以先算出相对复形 $K$ 和连接映射 $a$。原盘比较在有限支撑、独立相位控制和局域记录保留条件下成立。仅凭场值缝合仍有反例。连续理论的估计与完备化见[研究稿](research/README.md#猜想-a-的连续模型)。
+
 ## 先读哪一篇
 
 - **从物理入门**　[切开路径积分以后（18 页讲义）](research/papers/QFT_from_Cuts_zh.pdf) → [Klein–Gordon 场的完整计算](research/papers/KG_Marked_Reconstruction.pdf)。[讲义源码、研究稿与分主题目录](research/README.md)。

@@ -10,6 +10,14 @@
 2. [路径积分里的万有迹](papers/Path_Integral_Physics_zh.pdf) · [TeX](papers/Path_Integral_Physics_zh.tex)（6 页）。查阅缝合公式、实时间响应和真空选择的物理含义。
 3. [全标记相对万有迹与真空重构](papers/KG_Marked_Reconstruction.pdf) · [TeX](papers/KG_Marked_Reconstruction.tex)（9 页）。计算 Klein–Gordon 场的局域上同调、Fock 表示和因果传播子。最后三节区分操作重构、指定相的响应与跨相唯一性。
 
+## 猜想 A 的连续模型
+
+配合[相对重构定理与反例](../proofs/01c-relative-reconstruction.md)阅读。下列三稿分别检验物理条件和具体模型，一般非微扰完备化仍待证明。
+
+1. [猜想 A 的物理条件能放宽到哪里](BV_Weiss_Physical_Criteria_zh.md)
+2. [连续四次振子的 BV 收缩、物理能量估计与 Weiss 余下降](BV_Energy_Weiss_Quartic_QM_zh.md)
+3. [从二点响应到局域 BV 收缩](BV_Response_phi4_2_zh.md)
+
 ## 证明路线
 
 | 问题 | 研究稿 |
