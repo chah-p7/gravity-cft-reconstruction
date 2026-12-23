@@ -12,6 +12,7 @@ python -B -m unittest discover -s tests -v
 
 | 主线 | 文件 | 项数 | 检查内容 |
 |---|---|---:|---|
+| 1A、3C | [test_experimental_action.py](test_experimental_action.py) | 4 | 高斯分部积分与收缩、三站点条件缝合、稳定子角色 |
 | 1、3 | [test_intrinsic_sewing.py](test_intrinsic_sewing.py) | 3 | Čech 收缩、绕数与扭转闭合 |
 | 1、2 | [test_stack_bv.py](test_stack_bv.py) | 6 | Pro 截断、Gaussian 收缩与交叉积 |
 | 2 | [test_formal_bv_state.py](test_formal_bv_state.py) | 4 | 形式源、平坦联络、主方程 |
@@ -29,4 +30,4 @@ python -B -m unittest discover -s tests -v
 | 6 | [test_filling_trace.py](test_filling_trace.py) | 6 | 有限商、填充归一化及真空支撑 |
 | 6 | [test_q_gravity.py](test_q_gravity.py) | 4 | Q 流形、有限主方程与 Massey 积 |
 
-当前共 15 个测试文件、79 项检验。
+当前共 17 个测试文件、87 项检验。
