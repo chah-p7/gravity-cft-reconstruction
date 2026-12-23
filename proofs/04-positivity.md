@@ -46,4 +46,4 @@ $$
 
 ---
 
-上篇 [3 · BV 积分何时是相对迹](03-relative-trace.md)　｜　下篇 [5 · 振幅究竟能恢复什么](05-reconstruction.md)
+上篇 [3 · BV 积分何时是相对迹](03-relative-trace.md)　｜　续篇 [4A · 导出 GNS](04a-derived-gns.md)　｜　下篇 [5 · 振幅究竟能恢复什么](05-reconstruction.md)

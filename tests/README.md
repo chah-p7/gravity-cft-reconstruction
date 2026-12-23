@@ -20,6 +20,7 @@ python -B -m unittest discover -s tests -v
 | 3 | [test_sewing_loop.py](test_sewing_loop.py) | 9 | BFV 缝合、形式幂等与有限规范场 |
 | 3、6 | [test_loop_bv.py](test_loop_bv.py) | 8 | 等变环迹、Fock 收缩、Einstein 线性复形 |
 | 4 | [test_point_sources.py](test_point_sources.py) | 7 | 点源、接触项、反射型及高阶反例 |
+| 4A | [test_derived_gns.py](test_derived_gns.py) | 4 | 鬼场配对、根商反例、平衡张量与高阶 Tor |
 | 5 | [test_bv_reconstruction.py](test_bv_reconstruction.py) | 4 | 临界环、二重交换子与 Wick 矩 |
 | 5、6 | [test_descent.py](test_descent.py) | 6 | 亏格、Euler 因子与谱投影 |
 | 5、6 | [test_ads.py](test_ads.py) | 5 | Gram 矩阵、AdS 与 Ising 条件 |

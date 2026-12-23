@@ -13,6 +13,7 @@
 | 积掉一部分场到底得到什么？ | [3　相对迹](03-relative-trace.md) | de Rham 复形、层对偶、群同调 | 分别计算几何余单位和代数闭合，核对两路积分 |
 | 分两次积分会丢掉什么？ | [3A　系数复合](03a-relative-composition.md) · [3B　相对反常](03b-relative-anomaly.md) | 双模、Lie algebroid、Berezin 密度 | 从剩余作用读出 Jacobian，区分密度与分布型取值 |
 | 正二点函数是否就够？ | [4　反射正性](04-positivity.md) | Fourier 变换、Hilbert 空间 | 用微分算子隔离负留数 |
+| 鬼场不定时如何重构态？ | [4A　导出 GNS](04a-derived-gns.md) | 长正合列、分次配对、Morita 对偶 | 检查额外闭态与切口的高阶障碍 |
 | 所有制备是否覆盖全部态？ | [5　逆问题](05-reconstruction.md) | Gram 矩阵、迹类算子 | 计算热迹缺额，分开对象和态射 |
 | 边界数据什么时候丢失信息？ | [6　体边比较](06-gravity.md) | 群胚、幺半范畴、导出完备 | 检查自由环权重及圆柱可逆性 |
 
