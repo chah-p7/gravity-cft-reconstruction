@@ -6,6 +6,8 @@
 
 ## 物理路线
 
+[统一主稿 · 量子晶体、相对万有迹与重整化](../QUANTUM_THEORY_zh.md) 从场叠和作用量出发，依次构造几何相对迹、尺度流、BV 实现及实验读出。第 10 节汇总各定理的适用范围。
+
 [量子晶体与几何相对迹](Quantum_Crystal_Geometric_Trace_zh.md) · [计算检验](../tests/test_quantum_crystal.py)。从两态链、有限群和二阶规范场到导出交与连续 Yang–Mills。
 
 1. [切开路径积分以后](papers/QFT_from_Cuts_zh.pdf) · [TeX](papers/QFT_from_Cuts_zh.tex)（18 页）。从谐振子读出态空间，经过分部积分与 BV，构造自由场，再用四次势和相共存检验适用范围。

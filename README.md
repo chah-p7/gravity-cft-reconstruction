@@ -2,6 +2,8 @@
 
 **Universal traces in quantum field theory · 研究草稿**
 
+**[统一主稿 · 量子晶体、相对万有迹与重整化](QUANTUM_THEORY_zh.md)**　从非数值作用量到协变过程、BV 线性实现、尺度消元与正读出。第 7 节用同一个模型检验空间缝合和尺度消元，第 8–9 节处理二维四次场和 Yang–Mills。[复算程序](tests/test_crystal_rg.py)
+
 [六篇主线证明](proofs/README.md)　·　[40 篇详证与专题](notes/README.md)　·　[统一记号](proofs/README.md#统一记号)　·　[测试](tests/README.md)
 
 切开一个圆，传播由区间上的算符描述。重新闭合时，哪些信息由切口的代数决定？哪些还要靠积分、正性和边界条件选出？本项目先研究局域插入怎样产生全局对象，再问能从振幅恢复多少场论。

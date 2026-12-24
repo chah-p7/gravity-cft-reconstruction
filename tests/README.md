@@ -4,6 +4,12 @@
 
 在仓库根目录运行。下列 unittest 测试只依赖 Python 3 标准库。
 
+[量子晶体统一主稿](../QUANTUM_THEORY_zh.md) 的[尺度与 BV 测试](test_crystal_rg.py)和[几何测试](test_quantum_crystal.py)可单独运行。前者使用有理数核对高斯流、Wick 反项和 BV 收缩，枚举双侧矩检验共享边界，并数值检查 Wilson 矩不等式。
+
+~~~sh
+python -B -m unittest discover -s tests -p "test_*crystal*.py" -v
+~~~
+
 ```sh
 python -B -m unittest discover -s tests -v
 ```
