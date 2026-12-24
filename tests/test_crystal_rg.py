@@ -42,6 +42,33 @@ def differential(poly, a, hbar, size):
 
 
 class RelativeTrace(unittest.TestCase):
+    def test_parity_equivariant_heat(self):
+        def parity(poly):
+            return [(-1)**i * c for i, c in enumerate(poly)]
+        for v in (F(1, 3), F(1), F(7, 2)):
+            for n in range(13):
+                f = [0]*n + [1]
+                self.assertEqual(heat(parity(f), v), parity(heat(f, v)))
+
+    def test_odd_insertions_pair_before_projection(self):
+        kernel = heat([0, 0, 0, 1], 1)
+        self.assertEqual(kernel, [0, 3, 0, 1])
+        self.assertEqual(heat(kernel, 1)[0], 0)
+        sewn = sum(a*b*moment(i+j, 1) for i,a in enumerate(kernel)
+                   for j,b in enumerate(kernel))
+        self.assertEqual(sewn, 42)
+        # Wick pairings with one or three cross edges, covariance [[2,1],[1,2]].
+        self.assertEqual(sewn, 3*3*2**2 + factorial(3))
+
+    def test_pointwise_lifts_need_not_form_a_group_action(self):
+        # The successor-preserving rotations of the directed four-cycle.
+        shifts = range(4)
+        self.assertEqual({r % 2 for r in shifts}, {0, 1})
+        swaps = [r for r in shifts if all(((x+r) % 4) % 2 == 1-x % 2
+                                         for x in range(4))]
+        self.assertEqual(swaps, [1, 3])
+        self.assertFalse(any((r+r) % 4 == 0 for r in swaps))
+
     def test_scale_composition(self):
         v,w = F(2,7),F(5,9)
         for n in range(16):
