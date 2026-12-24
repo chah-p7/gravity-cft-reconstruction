@@ -6,6 +6,8 @@
 
 ## 物理路线
 
+[量子晶体与几何相对迹](Quantum_Crystal_Geometric_Trace_zh.md) · [计算检验](../tests/test_quantum_crystal.py)。从两态链、有限群和二阶规范场到导出交与连续 Yang–Mills。
+
 1. [切开路径积分以后](papers/QFT_from_Cuts_zh.pdf) · [TeX](papers/QFT_from_Cuts_zh.tex)（18 页）。从谐振子读出态空间，经过分部积分与 BV，构造自由场，再用四次势和相共存检验适用范围。
 2. [路径积分里的万有迹](papers/Path_Integral_Physics_zh.pdf) · [TeX](papers/Path_Integral_Physics_zh.tex)（6 页）。查阅缝合公式、实时间响应和真空选择的物理含义。
 3. [全标记相对万有迹与真空重构](papers/KG_Marked_Reconstruction.pdf) · [TeX](papers/KG_Marked_Reconstruction.tex)（9 页）。计算 Klein–Gordon 场的局域上同调、Fock 表示和因果传播子。最后三节区分操作重构、指定相的响应与跨相唯一性。

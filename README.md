@@ -15,6 +15,8 @@ $\mathbb U$ 表示相容线性取值的万有迹。$Z_M$ 是一次具体取值�
 
 ## 猜想 A 的相对重构
 
+[量子晶体与几何相对迹](research/Quantum_Crystal_Geometric_Trace_zh.md) 从完整领圈场叠与非数值作用量构造局域核，证明几何推前的余端公式，并给出五组算例。
+
 [可观测障碍与 Yoneda 重构](proofs/01b-observable-obstructions.md) → [从实验表构造相对万有迹](proofs/01c-relative-reconstruction.md)。在带标记的线性实验中，可以先算出相对复形 $K$ 和连接映射 $a$。原盘比较在有限支撑、独立相位控制和局域记录保留条件下成立。仅凭场值缝合仍有反例。连续理论的估计与完备化见[研究稿](research/README.md#猜想-a-的连续模型)。
 
 [定理 A 的五个条件与反射重构](proofs/01d-reflection-reconstruction.md) 说明正表示如何分离可见过程，并直接证明紧支撑有限位置源的盘比较。原始导出增强能否恢复，另由内部核检验。
