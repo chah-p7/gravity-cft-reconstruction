@@ -26,6 +26,10 @@
 
 [续篇　零次实验商与导出局部化](A_infty_II_Observable_Quotient_zh.md) 将端点推广到 $S=H^0(A)/I$，证明余单位纤维的次数判据和保留相对迹的乘法判据，并计算双扇区往返类。
 
+[带记忆的几何重构定理](A_infty_II_Geometric_Reconstruction_zh.md) · [PDF，15 页](papers/A_infty_II_Geometric_Reconstruction_zh.pdf)
+
+在 E1–E4 条件下，从独立端装置的局部校准推出几何缝合与带系数的 Hochschild 迹公式，再由带标架的相对迹恢复开放代数。第 8–9 节给出无限维辅助寄存器的正规放大，第 12 节给出单个切口的回接检验。
+
 ## 证明路线
 
 | 问题 | 研究稿 |
