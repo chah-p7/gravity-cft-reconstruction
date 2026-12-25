@@ -1,6 +1,6 @@
 # 量子晶体与相对万有迹的 ∞ 范畴表述
 
-[成果总览](../RESULTS_zh.md) · [十组原命题与逐式证明](Closure_zh.md) · [几何主稿](../QUANTUM_THEORY_zh.md) · [记号](../proofs/README.md)
+[BV 包含定理](BV_Inclusion_zh.md) · [成果总览](../RESULTS_zh.md) · [十组原命题与逐式证明](Closure_zh.md) · [几何主稿](../QUANTUM_THEORY_zh.md) · [记号](../proofs/README.md)
 
 把一圈带标记的过程从某处切开。两端的场可以不同，只要给出两者的等价，还要记住这种等价的自同伦。闭合时对全部这些数据取余端。若先把场压到连通分支，稳定子对迹的贡献就可能消失。下文用这个计算贯穿十个方向。
 

@@ -2,6 +2,8 @@
 
 **Universal traces in quantum field theory · 研究草稿**
 
+**[从 BV 理论到量子晶体的单向包含](research/BV_Inclusion_zh.md)**　从相对切片恢复场和标记，用二阶形式对角表示 BV 算子。
+
 **[量子晶体与相对万有迹的 ∞ 范畴表述](research/Infinity_zh.md)**　从形式提升族与空间值核出发，统一十个方向，说明线性化、Morita 迹和物理读出之间的比较。
 
 **[十个方向的证明补篇](research/Closure_zh.md)**　从切口压缩到填充归一化，逐项说明成立条件和反例。
