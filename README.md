@@ -2,6 +2,8 @@
 
 **Universal traces in quantum field theory · 研究草稿**
 
+**[三维 Einstein 晶体的形式 Cartan 约化](research/Einstein_Cartan_zh.md)**　局部收缩、几何相对迹与角点荷反例。[复算](research/check_cartan_reduction.py)
+
 **[虫洞相对标记与多扭曲求和](research/Ising_Wormhole_zh.md)**　体内延拓、映射圆柱核、准 Fuchsian 经典权与收敛障碍。[复算](research/ising_wormhole.py)
 
 **[连续 Ising 晶体与节点缝合](research/Ising_Continuous_zh.md)**　应力张量、Ward 恒等式和共享填充的独立下降障碍。[复算](research/ising_continuous.py)
