@@ -2,6 +2,8 @@
 
 **Universal traces in quantum field theory · 研究草稿**
 
+**[Ising 把手体任意副本的最优迹距离](research/Ising_Arbitrary_zh.md)**　整数谱公式、八副本干涉与全阶高亏格极限。[精确复算](research/ising_arbitrary.py)
+
 **[引力环路扇区与全阶展开](research/York_Sectors_zh.md)**　从几何自缝合到扭曲热迹，提取两个非微扰尺度并比较 York 生成元。[复算](research/check_york_sectors.py)
 
 **[三维环面引力的非微扰返回项](research/York_Echo_zh.md)**　同一条大微分同胚路径在局部谱滤波和实时间波响应中的贡献。[复算](research/check_york_echo.py)
