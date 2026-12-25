@@ -2,6 +2,8 @@
 
 **Universal traces in quantum field theory · 研究草稿**
 
+**[导出二阶对角与 BV 恢复的边界](research/Derived_BV_Diagonal_zh.md)**　同一晶体上的两个不等价量子复形，以及平坦对偶线输运的恢复定理。
+
 **[从 BV 理论到量子晶体的单向包含](research/BV_Inclusion_zh.md)**　从相对切片恢复场和标记，用二阶形式对角表示 BV 算子。
 
 **[量子晶体与相对万有迹的 ∞ 范畴表述](research/Infinity_zh.md)**　从形式提升族与空间值核出发，统一十个方向，说明线性化、Morita 迹和物理读出之间的比较。
