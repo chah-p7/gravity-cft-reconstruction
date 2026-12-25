@@ -2,6 +2,8 @@
 
 **Universal traces in quantum field theory · 研究草稿**
 
+**[Ising 相对迹逐项解与双重闭合](research/Ising_Trace_zh.md)**　全阶矩阵元、闭合生成函数与指数修正。[复算](research/ising_trace.py)
+
 **[Ising 最高生成次数的二次增长](research/Ising_Quadratic_zh.md)**　稀疏三次矩、分步匹配及插值与重构阈值比较。[有限检查](research/ising_quadratic.py)
 
 **[Ising 最小生成元次数无界](research/Ising_Unbounded_zh.md)**　相位碰撞、锥顶导出障碍与未知正权的二次副本界。[复算](research/ising_unbounded.py)
