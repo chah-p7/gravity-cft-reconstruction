@@ -2,6 +2,8 @@
 
 **Universal traces in quantum field theory · 研究草稿**
 
+**[连续 Ising 晶体与节点缝合](research/Ising_Continuous_zh.md)**　应力张量、Ward 恒等式和共享填充的独立下降障碍。[复算](research/ising_continuous.py)
+
 **[Ising 相对迹逐项解与双重闭合](research/Ising_Trace_zh.md)**　全阶矩阵元、闭合生成函数与指数修正。[复算](research/ising_trace.py)
 
 **[Ising 最高生成次数的二次增长](research/Ising_Quadratic_zh.md)**　稀疏三次矩、分步匹配及插值与重构阈值比较。[有限检查](research/ising_quadratic.py)
