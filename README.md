@@ -2,6 +2,8 @@
 
 **Universal traces in quantum field theory · 研究草稿**
 
+**[Ising 齐次理想、形式提升与全阶判别](research/Ising_Ideal_zh.md)**　八阶饱和、十二阶反例、Hilbert 级数与小亏格全阶解。[复算](research/ising_ideal.py)
+
 **[Ising 八副本的全亏格精确谱](research/Ising_Cut_zh.md)**　切口约化、最优投影与高阶零关系。[复算](research/ising_cut.py)
 
 **[Ising 把手体任意副本的最优迹距离](research/Ising_Arbitrary_zh.md)**　整数谱公式、八副本干涉与全阶高亏格极限。[精确复算](research/ising_arbitrary.py)
