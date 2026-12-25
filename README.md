@@ -2,6 +2,8 @@
 
 **Universal traces in quantum field theory · 研究草稿**
 
+**[四维平坦映射环的纯引力一圈相对行列式](research/Einstein_One_Loop_zh.md)**　两个半转背景的精确乘积、尾界与长宽比反演。[复算](research/check_einstein_one_loop.py)
+
 **[不经过 BV 微分的四维 Einstein 缝合计算](research/Einstein_Mapping_Tori_zh.md)**　分类环面切口的真空填充，计算标架解叠与有限标记迹。[复算](research/check_einstein_mapping_tori.py)
 
 **[直接计算 Einstein–Hilbert 作用量的两种上同调](research/Einstein_Crystal_zh.md)**　平坦四环面的非线性经典 BV 形式函数与四维球面尺度族的量子扭曲读出。[符号复算](research/check_einstein_crystal.py)
