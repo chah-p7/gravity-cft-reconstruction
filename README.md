@@ -2,6 +2,8 @@
 
 **Universal traces in quantum field theory · 研究草稿**
 
+**[直接计算 Einstein–Hilbert 作用量的两种上同调](research/Einstein_Crystal_zh.md)**　平坦四环面的非线性经典 BV 形式函数与四维球面尺度族的量子扭曲读出。[符号复算](research/check_einstein_crystal.py)
+
 **[Ising 把手体的三副本障碍](research/Ising_Replicas_zh.md)**　共享填充的二、三阶最优判别与多副本递推。[精确枚举](research/check_ising_replicas.py)
 
 **[从半通量的一张热迹恢复全部通量响应](research/Marked_Flux_zh.md)**　圆周非自由模型的逆谱定理、持续电流、带标记热迹与破缺开隙。[数值复算](research/check_marked_flux.py)
