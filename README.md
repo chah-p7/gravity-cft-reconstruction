@@ -2,6 +2,8 @@
 
 **Universal traces in quantum field theory · 研究草稿**
 
+**[引力环路扇区与全阶展开](research/York_Sectors_zh.md)**　从几何自缝合到扭曲热迹，提取两个非微扰尺度并比较 York 生成元。[复算](research/check_york_sectors.py)
+
 **[三维环面引力的非微扰返回项](research/York_Echo_zh.md)**　同一条大微分同胚路径在局部谱滤波和实时间波响应中的贡献。[复算](research/check_york_echo.py)
 
 **[三维环面引力的约化量子解](research/York_Torus_zh.md)**　大微分同胚角色、精确传播核、谱底界与闭合迹反演。[复算](research/check_york_torus.py)
