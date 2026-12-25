@@ -2,6 +2,8 @@
 
 **Universal traces in quantum field theory · 研究草稿**
 
+**[三维环面引力的约化量子解](research/York_Torus_zh.md)**　大微分同胚角色、精确传播核、谱底界与闭合迹反演。[复算](research/check_york_torus.py)
+
 **[四维平坦映射环的纯引力一圈相对行列式](research/Einstein_One_Loop_zh.md)**　两个半转背景的精确乘积、尾界与长宽比反演。[复算](research/check_einstein_one_loop.py)
 
 **[不经过 BV 微分的四维 Einstein 缝合计算](research/Einstein_Mapping_Tori_zh.md)**　分类环面切口的真空填充，计算标架解叠与有限标记迹。[复算](research/check_einstein_mapping_tori.py)
