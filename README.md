@@ -2,6 +2,8 @@
 
 **Universal traces in quantum field theory · 研究草稿**
 
+**[不经过 BV 微分的四维 Einstein 缝合计算](research/Einstein_Mapping_Tori_zh.md)**　分类环面切口的真空填充，计算标架解叠与有限标记迹。[复算](research/check_einstein_mapping_tori.py)
+
 **[直接计算 Einstein–Hilbert 作用量的两种上同调](research/Einstein_Crystal_zh.md)**　平坦四环面的非线性经典 BV 形式函数与四维球面尺度族的量子扭曲读出。[符号复算](research/check_einstein_crystal.py)
 
 **[Ising 把手体的三副本障碍](research/Ising_Replicas_zh.md)**　共享填充的二、三阶最优判别与多副本递推。[精确枚举](research/check_ising_replicas.py)
