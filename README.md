@@ -2,6 +2,8 @@
 
 **Universal traces in quantum field theory · 研究草稿**
 
+**[量子晶体与相对万有迹的 ∞ 范畴表述](research/Infinity_zh.md)**　从形式提升族与空间值核出发，统一十个方向，说明线性化、Morita 迹和物理读出之间的比较。
+
 **[十个方向的证明补篇](research/Closure_zh.md)**　从切口压缩到填充归一化，逐项说明成立条件和反例。
 
 **[研究成果总览](RESULTS_zh.md)**　按十个主题检索主要结论、适用条件、反例与待复核问题，附论文版本对照和复算记录。
