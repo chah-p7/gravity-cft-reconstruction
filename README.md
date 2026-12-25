@@ -2,6 +2,8 @@
 
 **Universal traces in quantum field theory · 研究草稿**
 
+**[Ising 把手体的三副本障碍](research/Ising_Replicas_zh.md)**　共享填充的二、三阶最优判别与多副本递推。[精确枚举](research/check_ising_replicas.py)
+
 **[从半通量的一张热迹恢复全部通量响应](research/Marked_Flux_zh.md)**　圆周非自由模型的逆谱定理、持续电流、带标记热迹与破缺开隙。[数值复算](research/check_marked_flux.py)
 
 **[BV 实现模空间中哪些冗余方向可缩](research/BV_Redundancy_zh.md)**　固定标架、相对变形复形与辅助场消元。
