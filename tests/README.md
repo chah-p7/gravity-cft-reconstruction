@@ -18,6 +18,9 @@ python -B -m unittest discover -s tests -v
 
 | 主线 | 文件 | 项数 | 检查内容 |
 |---|---|---:|---|
+| 统一主稿 | [test_crystal_rg.py](test_crystal_rg.py) | 8 | 高斯流、Wick 反项、共享边界与 Wilson 矩 |
+| 几何篇 | [test_quantum_crystal.py](test_quantum_crystal.py) | 5 | 量子晶体的几何与缝合算例 |
+| 3B | [test_relative_ward.py](test_relative_ward.py) | 4 | 相对散度、相反权重、固定点与恰当修正 |
 | 1A、3C | [test_experimental_action.py](test_experimental_action.py) | 4 | 高斯分部积分与收缩、三站点条件缝合、稳定子角色 |
 | 1、3 | [test_intrinsic_sewing.py](test_intrinsic_sewing.py) | 3 | Čech 收缩、绕数与扭转闭合 |
 | 1、2 | [test_stack_bv.py](test_stack_bv.py) | 6 | Pro 截断、Gaussian 收缩与交叉积 |
@@ -36,7 +39,7 @@ python -B -m unittest discover -s tests -v
 | 6 | [test_filling_trace.py](test_filling_trace.py) | 6 | 有限商、填充归一化及真空支撑 |
 | 6 | [test_q_gravity.py](test_q_gravity.py) | 4 | Q 流形、有限主方程与 Massey 积 |
 
-当前共 17 个测试文件、87 项检验。
+自动发现共 20 个测试文件、104 项检验。另有 5 个独立脚本，详见[完整复算记录](../RESULTS_zh.md#复算与证据范围)。
 
 ## 猜想 A 的独立算例
 

@@ -2,6 +2,8 @@
 
 **Universal traces in quantum field theory · 研究草稿**
 
+**[研究成果总览](RESULTS_zh.md)**　按十个主题检索主要结论、适用条件、反例与待复核问题，附论文版本对照和复算记录。
+
 **[统一主稿 · 量子晶体、相对万有迹与重整化](QUANTUM_THEORY_zh.md)**　从非数值作用量到协变过程、BV 线性实现、尺度消元与正读出。第 7 节用同一个模型检验空间缝合和尺度消元，第 8–9 节处理二维四次场和 Yang–Mills。[复算程序](tests/test_crystal_rg.py)
 
 [六篇主线证明](proofs/README.md)　·　[40 篇详证与专题](notes/README.md)　·　[统一记号](proofs/README.md#统一记号)　·　[测试](tests/README.md)
