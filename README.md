@@ -2,7 +2,7 @@
 
 **Universal traces in quantum field theory · 研究草稿**
 
-**[Einstein 尺度消元与 BDiff 收缩障碍](research/Einstein_Scale_zh.md)**　不反演 ℏ 的等变收缩、剩余作用量及缝合条件。[复算](research/check_einstein_scale.py)
+**[Einstein 尺度消元与 BDiff 收缩障碍](research/Einstein_Scale_zh.md)**　区分整体尺度的链同伦等价与只对尺度取微分时的一次类。对全部普通光滑形式，[每个有限次数的上同调均为零](research/Einstein_Scale_Cohomology_zh.md)。[符号复算](research/check_einstein_scale.py) · [粘合测试](tests/test_einstein_scale.py)
 
 **[三维 Einstein 晶体的形式 Cartan 约化](research/Einstein_Cartan_zh.md)**　局部收缩、几何相对迹与角点荷反例。[复算](research/check_cartan_reduction.py)
 

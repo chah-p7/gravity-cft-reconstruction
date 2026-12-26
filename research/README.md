@@ -6,6 +6,8 @@
 
 ## 物理路线
 
+[Einstein 尺度消元](Einstein_Scale_zh.md) · [有限次上同调消失](Einstein_Scale_Cohomology_zh.md)。保留形状微分的复形正合，只对尺度取微分的相对复形则可有非零一次类。
+
 [统一主稿 · 量子晶体、相对万有迹与重整化](../QUANTUM_THEORY_zh.md) 从场叠和作用量出发，依次构造几何相对迹、尺度流、BV 实现及实验读出。第 10 节汇总各定理的适用范围。
 
 [量子晶体与几何相对迹](Quantum_Crystal_Geometric_Trace_zh.md) · [计算检验](../tests/test_quantum_crystal.py)。从两态链、有限群和二阶规范场到导出交与连续 Yang–Mills。

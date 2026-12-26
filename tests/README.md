@@ -18,6 +18,8 @@ python -B -m unittest discover -s tests -v
 
 | 主线 | 文件 | 项数 | 检查内容 |
 |---|---|---:|---|
+| Einstein 尺度 | [test_einstein_scale.py](test_einstein_scale.py) | 5 | 移位、局部与过渡带同伦、错误对照、相对类 |
+| Einstein 上同调 | [test_einstein_koszul.py](test_einstein_koszul.py) | 2 | 有限方向反交换子、顶次例外与混合项下降 |
 | 统一主稿 | [test_crystal_rg.py](test_crystal_rg.py) | 8 | 高斯流、Wick 反项、共享边界与 Wilson 矩 |
 | 几何篇 | [test_quantum_crystal.py](test_quantum_crystal.py) | 5 | 量子晶体的几何与缝合算例 |
 | 3B | [test_relative_ward.py](test_relative_ward.py) | 4 | 相对散度、相反权重、固定点与恰当修正 |
@@ -39,7 +41,16 @@ python -B -m unittest discover -s tests -v
 | 6 | [test_filling_trace.py](test_filling_trace.py) | 6 | 有限商、填充归一化及真空支撑 |
 | 6 | [test_q_gravity.py](test_q_gravity.py) | 4 | Q 流形、有限主方程与 Massey 积 |
 
-自动发现共 20 个测试文件、104 项检验。另有 5 个独立脚本，详见[完整复算记录](../RESULTS_zh.md#复算与证据范围)。
+自动发现共 22 个测试文件、111 项检验。`tests/` 另有 5 个独立脚本，不计入此数。[早期基线记录](../RESULTS_zh.md#复算与证据范围)保留新增测试前的统计。
+
+## Einstein 尺度消元
+
+```sh
+python -B -m unittest discover -s tests -p 'test_einstein_*.py' -v
+python -B research/check_einstein_scale.py
+```
+
+第一条只用标准库。过渡带测试用局部 Laurent 多项式，驻点平台另测；不能把过渡带的截断函数喷射送去做驻点投影。有限方向测试包含 31,744 个基输入以及其中 24 个顶次常数例外。第二条需 SymPy，另检验带符号坐标、Jacobian、共享尺度和共形 Hessian。两种检查都不替代[无穷维证明](../research/Einstein_Scale_Cohomology_zh.md)。
 
 ## 猜想 A 的独立算例
 
